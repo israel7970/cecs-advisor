@@ -1,0 +1,2515 @@
+{
+  "catalog_year": "2026-2027",
+  "courses": [
+    {
+      "course_id": "CIT 101/L",
+      "subject": "CIT",
+      "number": 101,
+      "title": "CIT Fundamentals and Lab",
+      "units_text": "2/1",
+      "units_kind": "lecture_lab",
+      "lecture_units": 2.0,
+      "lab_units": 1.0,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "lower_division",
+      "requirements_text": "Corequisite: CIT 101L.",
+      "referenced_courses": [],
+      "description": "The course provides an introduction to the computer hardware and software skills needed to help meet the growing demand for information technology (IT) professionals. The lecture portion of the course introduces the fundamentals of computer hardware and software management, and introduces key IT concepts including security, networking, and professional responsibilities. The lab portion of the course provides hands-on practice in the management of computing systems and the troubleshooting of technical problems. Two hour lecture and three hour laboratory per week.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/cit-101l/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "CIT 160/L",
+      "subject": "CIT",
+      "number": 160,
+      "title": "Internet Technologies and Lab",
+      "units_text": "2/1",
+      "units_kind": "lecture_lab",
+      "lecture_units": 2.0,
+      "lab_units": 1.0,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "lower_division",
+      "requirements_text": "Corequisite: CIT 160L.",
+      "referenced_courses": [],
+      "description": "Architecture of the Internet; Internet protocols, including http, ftp, telnet; browser technologies; current developments in Internet technologies and usage characteristics; Hypertext; self descriptive text; webpage design; website design; ADA compliance; commercialization of the Internet; role of the Internet in CIT. Lab: 3 hours per week.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/cit-160l/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "CIT 210/L",
+      "subject": "CIT",
+      "number": 210,
+      "title": "Deployment and Management of Operating Systems and Lab",
+      "units_text": "3/1",
+      "units_kind": "lecture_lab",
+      "lecture_units": 3.0,
+      "lab_units": 1.0,
+      "units_min": 4.0,
+      "units_max": 4.0,
+      "level_band": "lower_division",
+      "requirements_text": "Prerequisites: Grade of “C-” or better in CIT 101/L and COMP 122/L; Lower division writing requirement. Corequisite: CIT 210L.",
+      "referenced_courses": [
+        "CIT 101/L",
+        "COMP 122/L"
+      ],
+      "description": "Introduction to the basic components of CIT systems, including networking, web systems, databases, scripting, system administration and maintenance, and system integration. A deeper study of operating system principles, network architecture and resource management, including shared resources.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/cit-210l/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "CIT 256",
+      "subject": "CIT",
+      "number": 256,
+      "title": "Discrete Structures for Information Technology",
+      "units_text": "3",
+      "units_kind": "fixed",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "lower_division",
+      "requirements_text": "Prerequisites: Grade of “C-” or better in each of COMP 182/L and (MATH 103 or MATH 150A or MATH 255A).",
+      "referenced_courses": [
+        "COMP 182/L",
+        "MATH 103",
+        "MATH 150A",
+        "MATH 255A"
+      ],
+      "description": "Study of discrete mathematics and formal proof techniques as used in information technology. This course introduces formal logic and discrete structures, including truth tables, functions, relations, sets, graphs, and trees. Proof techniques are presented, such as proof by induction, proof by contradiction and proof by cases. Counting techniques and complexity theory are discussed.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/cit-256/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "CIT 270/L",
+      "subject": "CIT",
+      "number": 270,
+      "title": "Integrative Programming and Lab",
+      "units_text": "3/1",
+      "units_kind": "lecture_lab",
+      "lecture_units": 3.0,
+      "lab_units": 1.0,
+      "units_min": 4.0,
+      "units_max": 4.0,
+      "level_band": "lower_division",
+      "requirements_text": "Prerequisites: Grade of “C-” or better in CIT 160/L and COMP 182/L; Grade of “C-” or better in MATH 103, MATH 150A or MATH 255A. Corequisite: CIT 270L.",
+      "referenced_courses": [
+        "CIT 160/L",
+        "COMP 182/L",
+        "MATH 103",
+        "MATH 150A",
+        "MATH 255A"
+      ],
+      "description": "Role of integrative programming in information technology: operating systems, system management, application reuse. Tools and techniques for integrative programming, such as Perl, TCL/tk, VBscript and Python. Script programming development environments. Role of scripting in system installation and management. Client-server architecture. Interface management, wrappers, facades, brokers and proxies. XML and XML-related technologies, with emphasis on data exchange for application/system integration. Integration technologies, such as web services, Ruby on Rails, CORBA and DCOM. Integration platforms, such as .net and J2EE. Lab: 3 hours per week.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/cit-270l/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "CIT 360/L",
+      "subject": "CIT",
+      "number": 360,
+      "title": "CIT System Management and Lab",
+      "units_text": "2/1",
+      "units_kind": "lecture_lab",
+      "lecture_units": 2.0,
+      "lab_units": 1.0,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "upper_division",
+      "requirements_text": "Prerequisites: Grade of “C-” or better in CIT 210/L and CIT 270/L. Corequisite: CIT 360L.",
+      "referenced_courses": [
+        "CIT 210/L",
+        "CIT 270/L"
+      ],
+      "description": "Overview of enterprise system architecture, principles and practices of systems administration and system management including firewalls and proxy servers; networked file systems; user account management; resources allocation, installation and configuration of operating systems, startup and shutdown, booting, performance monitoring, storage backup and restore; system administration tools; system maintenance, user support issues, web administration; integration of network, storage, system resources to meet user needs and enterprise goals and objectives, roles and responsibilities of a system administrator. Lab portion of the course will provide hands-on implementation and troubleshooting exercises. 2 hours of lecture and 3 hours of laboratory per week.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/cit-360l/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "CIT 384/L",
+      "subject": "CIT",
+      "number": 384,
+      "title": "Web Development and Hosting and Lab",
+      "units_text": "2/1",
+      "units_kind": "lecture_lab",
+      "lecture_units": 2.0,
+      "lab_units": 1.0,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "upper_division",
+      "requirements_text": "Prerequisites: Grade of “C-” or better in CIT 270/L and CIT 360/L. Corequisite: CIT 384L.",
+      "referenced_courses": [
+        "CIT 270/L",
+        "CIT 360/L"
+      ],
+      "description": "High-level understanding of TCP/IP protocol stack as it exists in practice, including example protocols. Packet capture and traffic analysis. System and software architectures for web applications, including hosting and horizontal scaling of web and database servers. Principles of website design at front-end, back-end and database tiers. Web service technology using AJAX and JSON. Security, privacy and reliability issues. 2 hours of lecture and 3 hours of laboratory per week. Credit not allowed for both CIT 384/L and COMP 484/L.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/cit-384l/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "CIT 425/L",
+      "subject": "CIT",
+      "number": 425,
+      "title": "Information and Systems Security and Lab",
+      "units_text": "2/1",
+      "units_kind": "lecture_lab",
+      "lecture_units": 2.0,
+      "lab_units": 1.0,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "upper_division",
+      "requirements_text": "Prerequisites: Grade of “C-” or better in CIT 360/L and IS 435. Corequisite: CIT 425L.",
+      "referenced_courses": [
+        "CIT 360/L",
+        "IS 435",
+        "CIT 425L"
+      ],
+      "description": "This course will provide a comprehensive introduction and study into a broad selection of contemporary information systems security issues, concepts and policies, including the survey of state-of-the art technology used to address security problems. Topics of study include the basic principles of information systems security, including cryptography, identifications and authentications, access control models and mechanisms, multilevel database security, Internet security, planning and administering security, risk analysis, social issues such as individual privacy, and the role of public policy. The students will gain an understanding of the threats to information resources and learn about counter measurements and their limitations. 2 hours of lecture and 3 hours of laboratory per week. Credit not allowed for both CIT 425/L and COMP 524.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/cit-425l/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "CIT 480/L",
+      "subject": "CIT",
+      "number": 480,
+      "title": "CIT System Design and Implementation I and Lab",
+      "units_text": "2/1",
+      "units_kind": "lecture_lab",
+      "lecture_units": 2.0,
+      "lab_units": 1.0,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "upper_division",
+      "requirements_text": "Prerequisites: Grade of “C-” or better in CIT 360/L and IS 431 and IS 435. Corequisite: CIT 480L.",
+      "referenced_courses": [
+        "CIT 360/L",
+        "IS 431",
+        "IS 435"
+      ],
+      "description": "CIT senior project first semester includes project proposal, methods and processes, feasibility studies, teamwork, CASE tools, work breakdown structure, estimating and budgeting, schedule planning, peer reviews and inspections, and technical presentation. Professional communication. Teamwork concepts and issues. Organizational context. Professional and ethical issues, roles and responsibilities. Two hour lecture and three hour laboratory per week.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/cit-480l/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "CIT 481/L",
+      "subject": "CIT",
+      "number": 481,
+      "title": "CIT System Design and Implementation II and Lab",
+      "units_text": "2/1",
+      "units_kind": "lecture_lab",
+      "lecture_units": 2.0,
+      "lab_units": 1.0,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "upper_division",
+      "requirements_text": "Prerequisites: Grade of “C-” or better in CIT 480/L. Corequisite: CIT 481L.",
+      "referenced_courses": [
+        "CIT 480/L"
+      ],
+      "description": "CIT senior project second semester includes system/software design, functional and non-functional testing, system and acceptance testing, schedule management and tracking, delivery and deployment planning, social contexts of computing, standards and certification issues such as ISO, CMMI, technical presentation, technical documentation, legal issues in computing, intellectual property. Lab: 3 hours per week.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/cit-481l/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "CIT 488",
+      "subject": "CIT",
+      "number": 488,
+      "title": "Advanced Practicum in Information Technology",
+      "units_text": "2-2-2",
+      "units_kind": "other",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": null,
+      "units_max": null,
+      "level_band": "upper_division",
+      "requirements_text": "Prerequisite: Department consent.",
+      "referenced_courses": [],
+      "description": "This is a practicum designed to extend and enhance the information and concepts within the CIT curriculum. The focus of this course is to provide students with hands-on experience in the design, deployment, maintenance, and ongoing support of IT-based systems. Students will design scalable web applications, manage user and system configurations, and troubleshoot and benchmark deployed systems. Lab exercises will team students with application programmers in a dev-ops scenario. Opportunities to manage campus-based computing systems, under faculty supervision, are provided. 6 lab hours per week. May be taken three times for credit. (Cross-listed with COMP 488.)",
+      "url": "https://catalog.csun.edu/academics/comp/courses/cit-488/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 100",
+      "subject": "COMP",
+      "number": 100,
+      "title": "Computers: Their Impact and Use",
+      "units_text": "3",
+      "units_kind": "fixed",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "lower_division",
+      "requirements_text": "Not open to Computer Science majors.",
+      "referenced_courses": [],
+      "description": "Introduction to the uses, concepts, techniques and terminology of computing. Places the possibilities and problems of computer use in historical, economic and social contexts. Shows how computers can assist in a wide range of personal, commercial and organizational activities. Typical computer applications, including word processing, spreadsheets and databases. Meets the Lifelong Learning requirement. (I.C.)",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-100/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 102/L",
+      "subject": "COMP",
+      "number": 102,
+      "title": "Programming for Data Applications and Lab",
+      "units_text": "2/1",
+      "units_kind": "lecture_lab",
+      "lecture_units": 2.0,
+      "lab_units": 1.0,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "lower_division",
+      "requirements_text": "Prerequisite: Multiple Measures Placement in GE-level Mathematics, or credit in MATH 093 or MATH 196QR or MATH 196S or equivalent. Corequisite: COMP 102L.",
+      "referenced_courses": [],
+      "description": "Programming, using the Python programming language, with a focus on data manipulation and processing in contexts outside of traditional computing. No prior programming experience is required. Lab: 3 hours per week. Available for General Education, Basic Skills Area 2 Mathematical Concepts and Quantitative Reasoning.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-102l/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 108",
+      "subject": "COMP",
+      "number": 108,
+      "title": "Orientation to Computer Science",
+      "units_text": "3",
+      "units_kind": "fixed",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "lower_division",
+      "requirements_text": "Prerequisite: Multiple Measures Placement in GE-level Mathematics, or credit in MATH 093 or MATH 196QR or MATH 196S or equivalent",
+      "referenced_courses": [],
+      "description": ". Not a required course in the major. Recommended for incoming Computer Science majors with limited computing experience as well as those considering a major in Computer Science. Introduction to the Computer Science major and profession. Main focus on developing problem solving, algorithm development and programming skills, and acquiring critical thinking abilities, especially when applied to computer science. Additional emphasis on orientation to the university, campus resources, study skills, motivation and career awareness.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-108/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 110/L",
+      "subject": "COMP",
+      "number": 110,
+      "title": "Introduction to Algorithms and Programming and Lab",
+      "units_text": "3/1",
+      "units_kind": "lecture_lab",
+      "lecture_units": 3.0,
+      "lab_units": 1.0,
+      "units_min": 4.0,
+      "units_max": 4.0,
+      "level_band": "lower_division",
+      "requirements_text": "Prerequisite: Grade of “C-” or better in MATH 102, MATH 103, MATH 104, MATH 105, MATH 150A or MATH 255A. Corequisite: COMP 110L.",
+      "referenced_courses": [
+        "MATH 102",
+        "MATH 103",
+        "MATH 105",
+        "MATH 150A",
+        "MATH 255A"
+      ],
+      "description": "Introduction to algorithms, their representation, design, structuring, analysis and optimization. Implementation of algorithms as structured programs in a high level language. Lab: 3 hours per week.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-110l/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 111A/L",
+      "subject": "COMP",
+      "number": 111,
+      "title": "Introduction to Algorithms and Programming A and Lab",
+      "units_text": "2/1",
+      "units_kind": "lecture_lab",
+      "lecture_units": 2.0,
+      "lab_units": 1.0,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "lower_division",
+      "requirements_text": "Prerequisite: Multiple Measures Placement in GE-level Mathematics, or credit in MATH 093 or MATH 196QR or MATH 196S or equivalent. Corequisite: COMP 111AL.",
+      "referenced_courses": [],
+      "description": "Recommended for incoming Computer Science majors with minimal prior experience programming in a high level language. Introduction to the Computer Science major and profession with a focus on developing problem solving, algorithm development and programming skills, and acquiring critical thinking abilities, especially when applied to computer science. The first of a two-course sequence for those not ready to enroll in COMP 110/L. Completion of COMP 111A/L and COMP 111B/L will provide credit equivalent to COMP 110/L. Not available for course credit if grade of “C” or better has been received for COMP 108 or COMP 110/L. Lab: 3 hours per week.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-111al/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 111B/L",
+      "subject": "COMP",
+      "number": 111,
+      "title": "Introduction to Algorithms and Programming B and Lab",
+      "units_text": "2/1",
+      "units_kind": "lecture_lab",
+      "lecture_units": 2.0,
+      "lab_units": 1.0,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "lower_division",
+      "requirements_text": "Prerequisites: COMP 111A/L; Grade of “C-” or better in MATH 102, MATH 103, MATH 104, MATH 105, MATH 150A or MATH 255A. Corequisite: COMP 111BL.",
+      "referenced_courses": [
+        "COMP 111A/L",
+        "MATH 102",
+        "MATH 103",
+        "MATH 105",
+        "MATH 150A",
+        "MATH 255A"
+      ],
+      "description": "Introduction to algorithms, their representation, design, structuring, analysis and optimization. Implementation of algorithms as structured programs in a high level language. The second of a two-course sequence for those not ready to enroll in COMP 110/L. Completion of COMP 111A/L and COMP 111B/L will provide credit equivalent to COMP 110/L. Not available for course credit if grade of “C” or better has been received for COMP 108 or COMP 110/L. Lab: 3 hours per week.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-111bl/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 122/L",
+      "subject": "COMP",
+      "number": 122,
+      "title": "Computer Architecture and Assembly Language and Lab",
+      "units_text": "3/1",
+      "units_kind": "lecture_lab",
+      "lecture_units": 3.0,
+      "lab_units": 1.0,
+      "units_min": 4.0,
+      "units_max": 4.0,
+      "level_band": "lower_division",
+      "requirements_text": "Prerequisites: Grade of “C-” or better in COMP 110/L or COMP 111B/L; Grade of “C-” or better in MATH 103, MATH 104, MATH 105, MATH 150A or MATH 255A; Lower division writing requirement. Corequisite: COMP 122L.",
+      "referenced_courses": [
+        "COMP 110/L",
+        "COMP 111B/L",
+        "MATH 103",
+        "MATH 105",
+        "MATH 150A",
+        "MATH 255A"
+      ],
+      "description": "Introduction to computer architecture, assembly language programming, system software and computer applications. Number systems and data representation. Internal organization of a computer. Primitive instructions and operations. Assembly language. Integrated lecture/lab environment. Lab: 3 hours per week.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-122l/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 182/L",
+      "subject": "COMP",
+      "number": 182,
+      "title": "Data Structures and Program Design and Lab",
+      "units_text": "3/1",
+      "units_kind": "lecture_lab",
+      "lecture_units": 3.0,
+      "lab_units": 1.0,
+      "units_min": 4.0,
+      "units_max": 4.0,
+      "level_band": "lower_division",
+      "requirements_text": "Prerequisites: Grade of “C-” or better in COMP 110/L or COMP 111B/L; MATH 103, MATH 104, MATH 105, MATH 150A or MATH 255A; Lower division writing requirement. Corequisite: COMP 182L.",
+      "referenced_courses": [
+        "COMP 110/L",
+        "COMP 111B/L",
+        "MATH 103",
+        "MATH 105",
+        "MATH 150A",
+        "MATH 255A"
+      ],
+      "description": "Introduction to data structures and the algorithms that use them. Review of composite data types, such as arrays, records, strings and sets. Role of the abstract data type in program design. Definition, implementation and application of data structures, such as stacks, queues, linked lists, trees and graphs. Recursion. Use of time complexity expressions in evaluating algorithms. Comparative study of sorting and searching algorithms. Lab: 3 hours per week.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-182l/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 196A-Z",
+      "subject": "COMP",
+      "number": 196,
+      "title": "Experimental Topics Courses in Computer Science",
+      "units_text": "1-4",
+      "units_kind": "range",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 1.0,
+      "units_max": 4.0,
+      "level_band": "lower_division",
+      "requirements_text": "",
+      "referenced_courses": [],
+      "description": "Course content to be determined.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-196az/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 222",
+      "subject": "COMP",
+      "number": 222,
+      "title": "Computer Organization",
+      "units_text": "3",
+      "units_kind": "fixed",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "lower_division",
+      "requirements_text": "Prerequisites: Grade of “C-” or better in COMP 122/L and COMP 182/L.",
+      "referenced_courses": [
+        "COMP 122/L",
+        "COMP 182/L"
+      ],
+      "description": "Extension of basic addressing concepts to more advanced addressability, such as base register and self-relative addressing. Comparative computer architecture focusing on such organizations as multiple register processors and stack machines. Basics of virtual memory input-output. Introduction to the concept of microprogrammable systems. Low-level language translation process associated with assemblers. System functions such as relocatable loading and memory management. Application of data structure and hashing techniques to the above. Other related topics.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-222/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 256/L",
+      "subject": "COMP",
+      "number": 256,
+      "title": "Discrete Structures for Computer Science and Lab",
+      "units_text": "3/1",
+      "units_kind": "lecture_lab",
+      "lecture_units": 3.0,
+      "lab_units": 1.0,
+      "units_min": 4.0,
+      "units_max": 4.0,
+      "level_band": "lower_division",
+      "requirements_text": "Prerequisites: Grade of “C-” or better in each of COMP 182/L, MATH 150A, and PHIL 230. Corequisite: COMP 256L.",
+      "referenced_courses": [
+        "COMP 182/L",
+        "MATH 150A",
+        "PHIL 230"
+      ],
+      "description": "Study of discrete mathematical structures and proof techniques as used in computer science. Discrete structures, such as functions, relations, sets, graphs and trees. Proof techniques, such as proof by induction, proof by contradiction and proof by cases. Counting techniques. Lab: 3 hours per week.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-256l/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 282",
+      "subject": "COMP",
+      "number": 282,
+      "title": "Advanced Data Structures",
+      "units_text": "3",
+      "units_kind": "fixed",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "lower_division",
+      "requirements_text": "Prerequisites: Grade of “C-” or better in COMP 182/L and MATH 150A.",
+      "referenced_courses": [
+        "COMP 182/L",
+        "MATH 150A"
+      ],
+      "description": "Introduction to advanced data structures (particularly persistent structures) using object-oriented design. Main memory structures, hash tables and trees. Architectural foundations for files. Large-scale sorting. Hash-based persistent structures. Indexed files. Introduction to databases.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-282/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 296A-Z",
+      "subject": "COMP",
+      "number": 296,
+      "title": "Experimental Topics Courses in Computer Science",
+      "units_text": "1-4",
+      "units_kind": "range",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 1.0,
+      "units_max": 4.0,
+      "level_band": "lower_division",
+      "requirements_text": "",
+      "referenced_courses": [],
+      "description": "Course content to be determined.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-296az/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 310",
+      "subject": "COMP",
+      "number": 310,
+      "title": "Automata, Languages and Computation",
+      "units_text": "3",
+      "units_kind": "fixed",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "upper_division",
+      "requirements_text": "Prerequisite: Grade of “C-” or better in either COMP 256/L or MATH 326.",
+      "referenced_courses": [
+        "COMP 256/L",
+        "MATH 326"
+      ],
+      "description": "Study of the relation of languages (defined as sets of strings) and machines for processing these languages, with emphasis on classes of languages and corresponding classes of machines. Phrase structure languages and grammar. Types of grammar and classes of languages. Regular languages and finite state automata. Context-free languages and pushdown automata. Unrestricted languages and Turing Machines. Computability models of Turing, Church, Markov and McCarthy. Applications to programming languages, compiler design, and program design and testing.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-310/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 322/L",
+      "subject": "COMP",
+      "number": 322,
+      "title": "Introduction to Operating Systems and System Architecture and Lab",
+      "units_text": "3/1",
+      "units_kind": "lecture_lab",
+      "lecture_units": 3.0,
+      "lab_units": 1.0,
+      "units_min": 4.0,
+      "units_max": 4.0,
+      "level_band": "upper_division",
+      "requirements_text": "Prerequisite: “C-” or better in COMP 222 or CIT 210/L, or ECE 422 and ECE 425/L. Corequisite: COMP 322L.",
+      "referenced_courses": [
+        "COMP 222",
+        "CIT 210/L",
+        "ECE 422",
+        "ECE 425/L"
+      ],
+      "description": "Examination of the principal types of systems, including batch, multi-programming and time-sharing. Discusses networked system. Considers the salient problems associated with implementing systems, including interrupt of event driven systems, multitasking, storage and database management and input-output. Emphasizes some of the simple algorithms used to solve common problems encountered, such as deadlocks, queue service and multiple access to data. Projects are implemented to reinforce the lectures. One 3-hour lab per week.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-322l/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 324",
+      "subject": "COMP",
+      "number": 324,
+      "title": "Computer Networking and Security",
+      "units_text": "3",
+      "units_kind": "fixed",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "upper_division",
+      "requirements_text": "Prerequisite: Grade of “C-” or better in COMP 282.",
+      "referenced_courses": [
+        "COMP 282"
+      ],
+      "description": "Architecture of networks and the Internet, Internet protocols, network layers. Analysis of the need for computer system and network security, operating system and network security techniques. Societal issues related to securing computers and networks.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-324/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 333",
+      "subject": "COMP",
+      "number": 333,
+      "title": "Concepts of Programming Languages",
+      "units_text": "3",
+      "units_kind": "fixed",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "upper_division",
+      "requirements_text": "Prerequisite: Grade of “C-” or better in COMP 282.",
+      "referenced_courses": [
+        "COMP 282"
+      ],
+      "description": "Discussion of issues in the design, implementation and use of high-level programming languages through a historical framework, including how languages reflect different design philosophies and use requirements and the technical issues in the design of main abstraction constructs of programming languages. Other approaches to imperative or object-oriented programming, functional programming, logical programming and parallel programming.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-333/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 380/L",
+      "subject": "COMP",
+      "number": 380,
+      "title": "Introduction to Software Engineering and Lab",
+      "units_text": "2/1",
+      "units_kind": "lecture_lab",
+      "lecture_units": 2.0,
+      "lab_units": 1.0,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "upper_division",
+      "requirements_text": "Prerequisites: “C-” or better in CIT 270/L or COMP 282; “C-” or better in PHIL 230 or ECE 220/L; and GE Basic Skills Section A1 Oral Communication. Corequisite: COMP 380L.",
+      "referenced_courses": [
+        "CIT 270/L",
+        "COMP 282",
+        "PHIL 230",
+        "ECE 220/L"
+      ],
+      "description": "Concepts and techniques for systems engineering, requirements analysis, design, implementation and testing of large-scale computer systems. Principles of software engineering for production of reliable, maintainable and portable software products. Emphasis on object-oriented analysis and design techniques. Topics include unit, integration and systems testing, configuration management, software quality assurance practices and an introduction to Computer Aided Software Engineering (CASE). This is a lecture portion of a course in software engineering involving the design and partial implementation of a software system as a group project. Lab: 3 hours per week.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-380l/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 396A-Z",
+      "subject": "COMP",
+      "number": 396,
+      "title": "Experimental Topics Courses in Computer Science",
+      "units_text": "1-4",
+      "units_kind": "range",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 1.0,
+      "units_max": 4.0,
+      "level_band": "upper_division",
+      "requirements_text": "",
+      "referenced_courses": [],
+      "description": "Course content to be determined.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-396az/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 410",
+      "subject": "COMP",
+      "number": 410,
+      "title": "Logic Programming",
+      "units_text": "3",
+      "units_kind": "fixed",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "upper_division",
+      "requirements_text": "Prerequisites: Grade of “C-” or better in COMP 380/L.",
+      "referenced_courses": [
+        "COMP 380/L"
+      ],
+      "description": "Programming techniques in the logic programming language PROLOG. Prenex conjunctive normal form and grammatical algorithms. Tableaux, sequenzen, resolution and other semi-decision procedures. Closures of relations, fixed point theory, control mechanisms, relationship to functional programming. Available for graduate credit.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-410/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 429",
+      "subject": "COMP",
+      "number": 429,
+      "title": "Computer Network Software",
+      "units_text": "3",
+      "units_kind": "fixed",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "upper_division",
+      "requirements_text": "Prerequisite: Grade of “C-” or better in COMP 324.",
+      "referenced_courses": [
+        "COMP 324"
+      ],
+      "description": "Basic software design and analysis considerations in networking computers into coherent, cooperating systems capable of processing computational tasks in a distributed manner. Network topology, routing procedures, message multiplexing and process scheduling techniques. Available for graduate credit.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-429/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 430",
+      "subject": "COMP",
+      "number": 430,
+      "title": "Language Design and Compilers",
+      "units_text": "3",
+      "units_kind": "fixed",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "upper_division",
+      "requirements_text": "Prerequisites: Grade of “C-” or better in COMP 310 and COMP 380/L.",
+      "referenced_courses": [
+        "COMP 310",
+        "COMP 380/L"
+      ],
+      "description": "Examination of the issues involved in the design and subsequent implementation of programming languages. Considerations of implementation difficulties, including various features in a programming language. Tools and techniques to facilitate both the processing of programming languages and the building of programming processors. Available for graduate credit.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-430/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 440",
+      "subject": "COMP",
+      "number": 440,
+      "title": "Database Design",
+      "units_text": "3",
+      "units_kind": "fixed",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "upper_division",
+      "requirements_text": "Prerequisites: Grade of “C-” or better in COMP 380/L",
+      "referenced_courses": [
+        "COMP 380/L"
+      ],
+      "description": ". Database structure, including: structure definition, data models, semantics of relations and operation on data models. Database schemas, including element definition and use and manipulation of the schema. Elements of implementation. Algebra of relations on a database. Hierarchical databases. Discussion of information retrieval, reliability, protection and integrity of databases. Available for graduate credit.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-440/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 442",
+      "subject": "COMP",
+      "number": 442,
+      "title": "Machine Learning Principles",
+      "units_text": "3",
+      "units_kind": "fixed",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "upper_division",
+      "requirements_text": "Prerequisites: Grades of “C-” or better in COMP 380/L and MATH 340. For Data Science Minors, Prerequisite: COMP 182/L, Pre/Corequisite: MATH 444.",
+      "referenced_courses": [
+        "COMP 380/L",
+        "MATH 340",
+        "COMP 182/L",
+        "MATH 444"
+      ],
+      "description": "A study of the concepts, principles, techniques, and applications of machine learning. Topics include concept-based learning, information-based learning (decision trees and ID3 algorithms), rule-based learning (association rules, learning ordered rules, learning unordered rules, and descriptive rule learning), distance-based learning (nearest neighbor algorithms), probability-based learning (Bayesian classifiers and networks), and error-based learning (perceptron, multivariable linear regression with gradient descent, nonlinear and multidimensional models, artificial neural networks, and support vector machines). Model ensembles learning and reinforcement learning are also discussed. Available for graduate credit. Graduate students will be required to complete advanced projects.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-442/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 465/L",
+      "subject": "COMP",
+      "number": 465,
+      "title": "Computer Graphic Systems and Design and Lab",
+      "units_text": "2/1",
+      "units_kind": "lecture_lab",
+      "lecture_units": 2.0,
+      "lab_units": 1.0,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "upper_division",
+      "requirements_text": "Prerequisite: Grade of “C-” or better in MATH 262. Corequisite: COMP 465L.",
+      "referenced_courses": [
+        "MATH 262"
+      ],
+      "description": "Fundamental concepts of computer graphics. Graphics devices; graphics languages; interactive systems. Applications to art, science, engineering and business. Trade-offs between hardware devices and software support. Lab: 3 hours per week. Available for graduate credit.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-465l/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 467",
+      "subject": "COMP",
+      "number": 467,
+      "title": "Multimedia Systems Design",
+      "units_text": "3",
+      "units_kind": "fixed",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "upper_division",
+      "requirements_text": "Prerequisites: Grade of “C-” or better in COMP 380/L.",
+      "referenced_courses": [
+        "COMP 380/L"
+      ],
+      "description": "Study of fundamentals of multimedia storage, processing, communication, presentation and display by digital means with emphasis on audio, still images and video media. Includes sampling theory, compression techniques and synchronization. Discussion of hypermedia and methodology issues. Multimedia programming; software tools for authoring multimedia applications and interfaces. Available for graduate credit.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-467/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 482",
+      "subject": "COMP",
+      "number": 482,
+      "title": "Algorithm Design and Analysis",
+      "units_text": "3",
+      "units_kind": "fixed",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "upper_division",
+      "requirements_text": "Prerequisites: Grade of “C-” or better in COMP 282; Grade of “C-” or better in any of COMP 256/L, MATH 320, or MATH 326.",
+      "referenced_courses": [
+        "COMP 282",
+        "COMP 256/L",
+        "MATH 326"
+      ],
+      "description": "The analysis of algorithms, in terms of time and space complexity for best/average/worst case execution using asymptotic notation; the application of standard algorithmic approaches, including greedy, divide and conquer, and dynamic programming, to algorithm design; and a review of classical algorithms, including sorting, searching, and graph algorithms.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-482/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 484/L",
+      "subject": "COMP",
+      "number": 484,
+      "title": "Web Engineering I and Lab",
+      "units_text": "2/1",
+      "units_kind": "lecture_lab",
+      "lecture_units": 2.0,
+      "lab_units": 1.0,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "upper_division",
+      "requirements_text": "Prerequisites: Grade of “C-” or better in any of COMP 322/L, COMP 380/L, or CIT 360. Corequisite: COMP 484L.",
+      "referenced_courses": [
+        "COMP 322/L",
+        "COMP 380/L",
+        "CIT 360"
+      ],
+      "description": "Internet infrastructure and the underlying networking technologies. Study of system and software architectures for web applications, e-business and e-commerce systems. Principles of website design. Advances in web-engineering technologies. Principles of web-based based transaction processing. XML and the associated technologies. Web service technology. Security and privacy issues. Study of the emerging Internet technologies. Available for graduate credit. 2 hours of lecture and three hours of lab per week.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-484l/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 485",
+      "subject": "COMP",
+      "number": 485,
+      "title": "Human-Computer Interaction",
+      "units_text": "3",
+      "units_kind": "fixed",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "upper_division",
+      "requirements_text": "Prerequisites: Grade of “C-” or better in either COMP 380/L or CIT 360.",
+      "referenced_courses": [
+        "COMP 380/L",
+        "CIT 360"
+      ],
+      "description": "Examines the information exchange between humans and computer systems. Discusses aspects of input/output devices, software engineering and human factors with respect to human-computer interactions. Topics include text and graphic display; user modeling; program design, debugging, complexity and comprehension; and current research studies and methodologies. Available for graduate credit.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-485/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 488",
+      "subject": "COMP",
+      "number": 488,
+      "title": "Advanced Practicum in Information Technology",
+      "units_text": "2-2-2",
+      "units_kind": "other",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": null,
+      "units_max": null,
+      "level_band": "upper_division",
+      "requirements_text": "Prerequisite: Department consent.",
+      "referenced_courses": [],
+      "description": "This is a practicum designed to extend and enhance the information and concepts within the COMP curriculum. The focus of this course is to provide students with hands-on experience in the design, development, and deployment of IT-based systems. Students will gain practice in the development of web applications deployed at scale, as well as directly interface with IT infrastructure support in a dev-ops scenario. Opportunities to develop and manage campus-based computing systems, under faculty supervision, are provided. 6 lab hours per week. May be taken three times for credit. (Cross-listed with CIT 488.)",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-488/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 490/L",
+      "subject": "COMP",
+      "number": 490,
+      "title": "Senior Design Project I and Lab",
+      "units_text": "2/1",
+      "units_kind": "lecture_lab",
+      "lecture_units": 2.0,
+      "lab_units": 1.0,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "upper_division",
+      "requirements_text": "Prerequisites: Grade of “C-” or better in COMP 380/L. Corequisite: COMP 490L.",
+      "referenced_courses": [
+        "COMP 380/L"
+      ],
+      "description": "Project-oriented course to allow students to apply their knowledge of software engineering to the design and implementation of a system to solve a real-world problem. Students select and specify a suitable problem, investigate design alternatives and select an appropriate one, implement a solution and verify and validate the result, all as part of a team effort. The role of digital computers in modern society are investigated, including the dangers of computer misuse, as well as the proper and intelligent use of computers. Ethical concerns of software professionals are studied. Lab: 3 hours per week.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-490l/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 491/L",
+      "subject": "COMP",
+      "number": 491,
+      "title": "Senior Design Project II and Lab",
+      "units_text": "2/1",
+      "units_kind": "lecture_lab",
+      "lecture_units": 2.0,
+      "lab_units": 1.0,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "upper_division",
+      "requirements_text": "Prerequisites: Grade of “C-” or better in COMP 490/L. Corequisite: COMP 491L",
+      "referenced_courses": [
+        "COMP 490/L"
+      ],
+      "description": ". Project-oriented course to allow students to apply their knowledge of software engineering to complete the implementation and testing of the team-based senior design project they proposed and designed in COMP 490/L. Topics in this course include Agile software development process, software project management and risk management, verification and validation of software requirements, user documentation, effective communication through technical writing and oral presentation. Ethical concerns of software professionals and social issues are also discussed. Lab: 3 hours per week.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-491l/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 492",
+      "subject": "COMP",
+      "number": 492,
+      "title": "Projects in Data Science",
+      "units_text": "3",
+      "units_kind": "fixed",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "upper_division",
+      "requirements_text": "Prerequisite: Grade of “C-” or better in COMP 442. Corequisite: MATH 445.",
+      "referenced_courses": [
+        "COMP 442",
+        "MATH 445"
+      ],
+      "description": "Students will gain practical experience in the field of data science by applying their knowledge of software engineering and statistical data analysis to one or more real datasets. Students select and specify a suitable data analysis problem, investigate questions and hypotheses that arise from the real dataset(s), and use programming, system implementation, and statistical analysis to find answers to those hypotheses. The projects are conducted in groups and each group is required to produce a written project report at the end of the semester as well as an oral presentation to the departments and/or their peers. This course synthesizes concepts introduced in both Computer Science and Math coursework.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-492/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 494A-C",
+      "subject": "COMP",
+      "number": 494,
+      "title": "Academic Internship",
+      "units_text": "1-3",
+      "units_kind": "range",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 1.0,
+      "units_max": 3.0,
+      "level_band": "upper_division",
+      "requirements_text": "Prerequisites: Junior standing or above in major; Prior approval of the department.",
+      "referenced_courses": [],
+      "description": "Academic internship training program. Supervised off-campus professional computing experience for selected computer science students. Academic internship units do not count toward General Education units or major requirements. Maximum of 6 units of enrollment is allowed. Only one enrollment per semester permitted. (Credit/No Credit only)",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-494ac/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 496A-Z",
+      "subject": "COMP",
+      "number": 496,
+      "title": "Experimental Topics Courses in Computer Science",
+      "units_text": "1-4",
+      "units_kind": "range",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 1.0,
+      "units_max": 4.0,
+      "level_band": "upper_division",
+      "requirements_text": "",
+      "referenced_courses": [],
+      "description": "Course content to be determined.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-496az/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 499A-C",
+      "subject": "COMP",
+      "number": 499,
+      "title": "Independent Study",
+      "units_text": "1-3",
+      "units_kind": "range",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 1.0,
+      "units_max": 3.0,
+      "level_band": "upper_division",
+      "requirements_text": "",
+      "referenced_courses": [],
+      "description": "Independent Study",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-499ac/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 502",
+      "subject": "COMP",
+      "number": 502,
+      "title": "Programming for Data Science and Analytics",
+      "units_text": "3",
+      "units_kind": "fixed",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "level_500",
+      "requirements_text": "Prerequisite: Admission to M.S. in Data Science, or admission to M.S. in Engineering Management, or instructor consent.",
+      "referenced_courses": [],
+      "description": "A study of fundamental concepts and techniques of programming and problem-solving techniques for data science in Python. Topics include Python basics, data visualization in Python, and the use of Python libraries to perform data manipulation and analysis. Does not provide credit toward the Minor in Computer Science, B.S. in Computer Science, M.S. in Computer Science, or M.S. in Software Engineering.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-502/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 505",
+      "subject": "COMP",
+      "number": 505,
+      "title": "Research Methods in Computer Science",
+      "units_text": "1",
+      "units_kind": "fixed",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 1.0,
+      "units_max": 1.0,
+      "level_band": "level_500",
+      "requirements_text": "Prerequisite: COMP 380/L or CIT 360/L or admission to a Computer Science department M.S. program or instructor consent.",
+      "referenced_courses": [
+        "COMP 380/L",
+        "CIT 360/L"
+      ],
+      "description": "Introduction to computer science research, including academic publication, the research process, and the presentation of results. Discussion of academic honesty in regards to research publication preparation. Presentation of current Computer Science research areas and potential research projects. Guidance for finding a research advisor and preparing a research proposal.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-505/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 521/L",
+      "subject": "COMP",
+      "number": 521,
+      "title": "Advanced Operating Systems and Lab",
+      "units_text": "2/1",
+      "units_kind": "lecture_lab",
+      "lecture_units": 2.0,
+      "lab_units": 1.0,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "level_500",
+      "requirements_text": "Prerequisite: COMP 322/L. Corequisite: COMP 521L",
+      "referenced_courses": [
+        "COMP 322/L"
+      ],
+      "description": ". In-depth discussion of selected issues related to the study of operating systems. Areas of coverage may include concurrency issues, resource allocation, storage management and multiprocessor environments. Discusses underlying theory and algorithms related to the issues.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-521l/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 522",
+      "subject": "COMP",
+      "number": 522,
+      "title": "Embedded Applications",
+      "units_text": "3",
+      "units_kind": "fixed",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "level_500",
+      "requirements_text": "Prerequisites: COMP 322/L.",
+      "referenced_courses": [
+        "COMP 322/L"
+      ],
+      "description": "Embedded systems present cost effective, challenging and flexible computational platforms. Instruction in the unique aspects of embedded systems including architectures, instruction sets, development environments, concurrent programming, networking, applications of embedded platforms, data acquisition from sensors and interaction with surrounding environment.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-522/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 524",
+      "subject": "COMP",
+      "number": 524,
+      "title": "Cryptography and Computer System Security",
+      "units_text": "3",
+      "units_kind": "fixed",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "level_500",
+      "requirements_text": "Prerequisites: Grade of “C-” or better in COMP 324, or IS 435.",
+      "referenced_courses": [
+        "COMP 324",
+        "IS 435"
+      ],
+      "description": "Analysis of the need for computer system security and the security techniques in operating systems, databases and computer networks. Supporting techniques, such as auditing, risk analysis and cost-benefit tradeoffs, are discussed. Advanced topics in cryptography and computer system security are also discussed.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-524/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 528",
+      "subject": "COMP",
+      "number": 528,
+      "title": "Mobile Computing",
+      "units_text": "3",
+      "units_kind": "fixed",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "level_500",
+      "requirements_text": "Prerequisites: COMP 322/L or COMP 380/L.",
+      "referenced_courses": [
+        "COMP 322/L",
+        "COMP 380/L"
+      ],
+      "description": "Issues related to the design, development, networking, and deployment of mobile computing system for pervasive and mobile applications.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-528/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 528L",
+      "subject": "COMP",
+      "number": 528,
+      "title": "Mobile Computing Laboratory",
+      "units_text": "1",
+      "units_kind": "fixed",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 1.0,
+      "units_max": 1.0,
+      "level_band": "level_500",
+      "requirements_text": "Prerequisites: COMP 322/L or COMP 380/L.",
+      "referenced_courses": [
+        "COMP 322/L",
+        "COMP 380/L"
+      ],
+      "description": "Issues related to the design, development, networking, and deployment of mobile computing system for pervasive and mobile applications. 3 hours of laboratory per week.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-528l/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 529/L",
+      "subject": "COMP",
+      "number": 529,
+      "title": "Advanced Network Topics and Lab",
+      "units_text": "2/1",
+      "units_kind": "lecture_lab",
+      "lecture_units": 2.0,
+      "lab_units": 1.0,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "level_500",
+      "requirements_text": "Prerequisites: COMP 429; MATH 340. Corequisite: COMP 529L.",
+      "referenced_courses": [
+        "COMP 429",
+        "MATH 340"
+      ],
+      "description": "Architectural principles: naming, addressing, routing; congestion control, traffic management, QoS; wireless networks; overlay networks and virtualization; queueing theory; measurements; network security; switching and routing; content distribution; and proposals for future Internet structures.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-529l/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 535/L",
+      "subject": "COMP",
+      "number": 535,
+      "title": "Parallel and Distributed Computing and Lab",
+      "units_text": "2/1",
+      "units_kind": "lecture_lab",
+      "lecture_units": 2.0,
+      "lab_units": 1.0,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "level_500",
+      "requirements_text": "Prerequisites: COMP 282 and COMP 322/L. Corequisite: COMP 535L.",
+      "referenced_courses": [
+        "COMP 282",
+        "COMP 322/L"
+      ],
+      "description": "A study of the concepts, principles, techniques and applications of parallel and distributed computing. Topics include system architectures, parallel programming patterns, computer cluster architectures, job scheduling and resource management, GPU architecture and programming, virtual machine and virtualization, distributed storage and file systems, cloud computing, with focus on the state-of-the-art tools and technologies. Lab portion of this course provides hands-on implementation of parallel and distributed programs. Lab: 3 hours per week.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-535l/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 539",
+      "subject": "COMP",
+      "number": 539,
+      "title": "Network Infrastructure",
+      "units_text": "3",
+      "units_kind": "fixed",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "level_500",
+      "requirements_text": "Prerequisite: COMP 524 or COMP 429.",
+      "referenced_courses": [
+        "COMP 524",
+        "COMP 429"
+      ],
+      "description": "Topics regarding the implementation and administration of network and information infrastructure components will be presented. Issues covered include security administration, packet filtering, proxy services and virus protection. Fundamentals of administering information services such as SMTP, DNS, LDAP and HTTP will be investigated. Internet infrastructure administration and routing protocols such as RIP, BGP and link redundancy will also be explored.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-539/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 541",
+      "subject": "COMP",
+      "number": 541,
+      "title": "Data Mining",
+      "units_text": "3",
+      "units_kind": "fixed",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "level_500",
+      "requirements_text": "Prerequisites: COMP 380/L or equivalent; MATH 340 or MATH 341 or equivalent. Recommended Preparatory: Knowledge of Python programming",
+      "referenced_courses": [
+        "COMP 380/L",
+        "MATH 340"
+      ],
+      "description": ". A study of the concepts, theories, techniques, and applications of data mining. Topics include data collection, data exploration, data preprocessing, data warehousing, OLAP, data modeling, model evaluation and deployment. Various data mining modeling techniques such as frequent pattern mining and clustering methods are addressed. Students will apply data mining techniques to solve problems in different applications (such as healthcare, science, engineering, manufacturing, energy, transportation, agriculture, government, and education).",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-541/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 542",
+      "subject": "COMP",
+      "number": 542,
+      "title": "Machine Learning",
+      "units_text": "3",
+      "units_kind": "fixed",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "level_500",
+      "requirements_text": "Prerequisites: COMP 380/L or equivalent; MATH 262 or equivalent; MATH 340 or MATH 341 or equivalent. Recommended Preparatory: Knowledge of Python programming",
+      "referenced_courses": [
+        "COMP 380/L",
+        "MATH 262",
+        "MATH 340"
+      ],
+      "description": ". A study of the concepts, theories, techniques, and applications of machine learning. Students will get exposure to a broad range of machine learning methods and hands on practice on real data. Topics may include feature selection, feature transformation, dimensionality reduction, concept-based learning, distance-based learning, Bayesian classification and networks, regression analysis, kernel methods, support vector machines, decision trees, explainable AI, basic neural networks, and machine learning on the cloud.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-542/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 545",
+      "subject": "COMP",
+      "number": 545,
+      "title": "Cloud Computing",
+      "units_text": "3",
+      "units_kind": "fixed",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "level_500",
+      "requirements_text": "Prerequisite: COMP 322/L",
+      "referenced_courses": [
+        "COMP 322/L"
+      ],
+      "description": ". A study of the concepts, principles, techniques and applications of cloud computing. Topics include cloud infrastructures, cloud mechanisms, cloud architectures, cloud-base storage, and cloud delivery models, with focus on state-of-the-art tools and technologies. Students will gain hands-on experience through projects utilizing public cloud infrastructures.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-545/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 560",
+      "subject": "COMP",
+      "number": 560,
+      "title": "Expert Systems",
+      "units_text": "3",
+      "units_kind": "fixed",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "level_500",
+      "requirements_text": "Prerequisite: COMP 569",
+      "referenced_courses": [
+        "COMP 569"
+      ],
+      "description": ". Extensive introduction to the concepts and techniques of expert systems. Rationale for such systems, including evaluation of prospective domains. Explores existing systems, those under development and likely future areas. Basic architecture is demonstrated using both example and rule-based systems. Commercial tools for building expert systems are surveyed and evaluated. Knowledge acquisition methods. Guidelines given for planning and managing development projects.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-560/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 565",
+      "subject": "COMP",
+      "number": 565,
+      "title": "Advanced Computer Graphics",
+      "units_text": "3",
+      "units_kind": "fixed",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "level_500",
+      "requirements_text": "Prerequisites: COMP 322/L.",
+      "referenced_courses": [
+        "COMP 322/L"
+      ],
+      "description": "This course will cover the theory, design, implementation and application of advanced computer graphics environments. Accelerated 3D graphics APIs; the modeling and simulation of light, sound, physical objects, motion and collisions; and user interaction in single- and multi-user virtual environments will be studied. The application domain for this class is interactive 3D computer games, scientific visualization and virtual reality.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-565/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 569",
+      "subject": "COMP",
+      "number": 569,
+      "title": "Artificial Intelligence",
+      "units_text": "3",
+      "units_kind": "fixed",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "level_500",
+      "requirements_text": "Prerequisites: COMP 380/L or equivalent; MATH 262 or equivalent; MATH 340 or MATH 341 or equivalent.",
+      "referenced_courses": [
+        "COMP 380/L",
+        "MATH 262",
+        "MATH 340"
+      ],
+      "description": "A study of concepts, theories, and techniques of artificial intelligence. Focus is on complex problem-solving strategies for real world applications. Topics may include knowledge representation, logic and reasoning methods, state space search, heuristic search, game playing, question answering, symbol-based learning, reinforcement learning, evolutionary computing, probabilistic methods, introductory machine learning, and programming in AI environments.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-569/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 582",
+      "subject": "COMP",
+      "number": 582,
+      "title": "Software Requirements Analysis and Specification",
+      "units_text": "3",
+      "units_kind": "fixed",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "level_500",
+      "requirements_text": "Prerequisites: COMP 380/L.",
+      "referenced_courses": [
+        "COMP 380/L"
+      ],
+      "description": "An in-depth study of the early phases of the software development life cycle commonly called software requirements analysis and specification. Topics include the gathering of both functional and nonfunctional requirements, customer communication, requirements prototyping, requirements modeling, requirements validation, the documentation of requirements in terms of a formal software requirements specification, and the management of software requirements.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-582/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 583",
+      "subject": "COMP",
+      "number": 583,
+      "title": "Software Engineering Management",
+      "units_text": "3",
+      "units_kind": "fixed",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "level_500",
+      "requirements_text": "Prerequisites: COMP 380/L.",
+      "referenced_courses": [
+        "COMP 380/L"
+      ],
+      "description": "Provides a framework for understanding software engineering management models, technologies, trends, tools and planning processes. Emphasizes the development of an individualized approach to managing software teams, projects and systems. The role of management as an increasingly critical factor in software engineering is examined.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-583/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 584",
+      "subject": "COMP",
+      "number": 584,
+      "title": "Advanced Web Engineering",
+      "units_text": "3",
+      "units_kind": "fixed",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "level_500",
+      "requirements_text": "Prerequisites: COMP 380/L.",
+      "referenced_courses": [
+        "COMP 380/L"
+      ],
+      "description": "A study of the concepts, principles, techniques and methods of Web engineering. Topics include requirements engineering, modeling and architectures, design and technologies, testing, operation and maintenance, Web project management, application development process, usability, and performance and security of Web applications. Technologies, business models and strategies and societal issues of Web 2.0 and Semantic Web also are discussed.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-584/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 585",
+      "subject": "COMP",
+      "number": 585,
+      "title": "Graphical User Interfaces",
+      "units_text": "3",
+      "units_kind": "fixed",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "level_500",
+      "requirements_text": "Prerequisites: COMP 322/L, COMP 380/L.",
+      "referenced_courses": [
+        "COMP 322/L",
+        "COMP 380/L"
+      ],
+      "description": "The design, development and analysis of programs requiring graphical, direct manipulation and user interfaces (GUIs) will be examined. The majority of modern software includes a GUI. The development tools, environments and style guides for common GUIs will be used in course assignments and discussed in lecture. The course involves the design and development of several GUI programs. The aesthetic and human computer interaction aspects and future trends in GUIs design and development also will be reviewed.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-585/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 586",
+      "subject": "COMP",
+      "number": 586,
+      "title": "Object-Oriented Software Development",
+      "units_text": "3",
+      "units_kind": "fixed",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "level_500",
+      "requirements_text": "Prerequisites: COMP 322/L, COMP 380/L.",
+      "referenced_courses": [
+        "COMP 322/L",
+        "COMP 380/L"
+      ],
+      "description": "Review of object-oriented concepts. Comparison with functional methods. Benefits and pitfalls of object orientation. Fundamentals of object-oriented modeling—associations, links and states. Survey of object-oriented development methods. In-depth study of a current object-oriented method. Object-oriented software requirements analysis and modeling. Object-oriented preliminary design. Designing concurrent and multiprocessor systems. Object-oriented detailed design. Object-oriented and object-based implementations. Object-oriented testing.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-586/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 587",
+      "subject": "COMP",
+      "number": 587,
+      "title": "Software Verification and Validation",
+      "units_text": "3",
+      "units_kind": "fixed",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "level_500",
+      "requirements_text": "Prerequisites: COMP 380/L.",
+      "referenced_courses": [
+        "COMP 380/L"
+      ],
+      "description": "An-in depth study of verification and validation strategies and techniques as they apply to the development of quality software. Topics include test planning and management, testing tools, technical reviews, formal methods and the economics of software testing. The relationship of testing to other quality assurance activities as well as the integration of verification and validation into the overall software development process are also discussed.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-587/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 589",
+      "subject": "COMP",
+      "number": 589,
+      "title": "Software Metrics",
+      "units_text": "3",
+      "units_kind": "fixed",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "level_500",
+      "requirements_text": "Prerequisites: COMP 380/L; MATH 340.",
+      "referenced_courses": [
+        "COMP 380/L",
+        "MATH 340"
+      ],
+      "description": "The role of metrics and quantitative models in software development. Product metrics, process metrics, measurement models and techniques for empirical validation. Measurement and analysis. Implementation of a metrics program. Measuring software size, complexity and functionality at different stages of software development. Use of measures to predict effort and schedule required for software projects. Measures of software quality. Analyzing defect data to predict software reliability. Performance measures. Management applications for metrics. Tools that support metrics collection, analysis, summary and presentation.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-589/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 595A-Z",
+      "subject": "COMP",
+      "number": 595,
+      "title": "Experimental Topics Courses",
+      "units_text": "3",
+      "units_kind": "fixed",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "level_500",
+      "requirements_text": "",
+      "referenced_courses": [],
+      "description": "Course content to be determined.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-595az/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 598A-Z",
+      "subject": "COMP",
+      "number": 598,
+      "title": "Advanced Selected Topics",
+      "units_text": "1-4",
+      "units_kind": "range",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 1.0,
+      "units_max": 4.0,
+      "level_band": "level_500",
+      "requirements_text": "Prerequisite: Instructor consent.",
+      "referenced_courses": [],
+      "description": "",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-598az/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 610",
+      "subject": "COMP",
+      "number": 610,
+      "title": "Data Structures and Algorithms",
+      "units_text": "3",
+      "units_kind": "fixed",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "level_600",
+      "requirements_text": "Prerequisites: COMP 310; MATH 482.",
+      "referenced_courses": [
+        "COMP 310",
+        "MATH 482"
+      ],
+      "description": "Topics include design strategies for data structures and algorithms, theoretical limits to space and time requirements time/space trade offs, and open problems in the field.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-610/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 615",
+      "subject": "COMP",
+      "number": 615,
+      "title": "Advanced Topics in Computation Theory",
+      "units_text": "3",
+      "units_kind": "fixed",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "level_600",
+      "requirements_text": "Prerequisites: COMP 310; MATH 482.",
+      "referenced_courses": [
+        "COMP 310",
+        "MATH 482"
+      ],
+      "description": "Languages and the theory of computation are studied in depth. Covers advanced material concerning regular and context free languages. Study of deterministic context-free languages, context sensitive languages, recursive and recursively enumerable sets. Investigation of current areas of interest.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-615/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 620",
+      "subject": "COMP",
+      "number": 620,
+      "title": "Computer System Architecture",
+      "units_text": "3",
+      "units_kind": "fixed",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "level_600",
+      "requirements_text": "Prerequisites: COMP 322/L, COMP 380/L.",
+      "referenced_courses": [
+        "COMP 322/L",
+        "COMP 380/L"
+      ],
+      "description": "Analysis and evaluation of individual computers, networks of computers and the programs that support their operation and use. Emphasis on comparison of architectures and the risks and benefits associated with various approaches and configurations.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-620/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 630",
+      "subject": "COMP",
+      "number": 630,
+      "title": "Formal Semantics of Programming Languages",
+      "units_text": "3",
+      "units_kind": "fixed",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "level_600",
+      "requirements_text": "Prerequisites: COMP 310, COMP 380/L.",
+      "referenced_courses": [
+        "COMP 310",
+        "COMP 380/L"
+      ],
+      "description": "Rigorous verification and formal proofs of correctness. Denotational semantics, models of axiomatic systems and fixpoint theory of computation. Soundness and completeness of programming logics. Abstract data types and other issues in the formal definition of programming languages.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-630/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 639",
+      "subject": "COMP",
+      "number": 639,
+      "title": "Probability and Statistics for Data Science",
+      "units_text": "3",
+      "units_kind": "fixed",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "level_600",
+      "requirements_text": "Prerequisites: Completion of MATH 340 or MATH 341 with a grade of “C” or better; COMP 502. Recommended Preparatory: Knowledge of Python programming",
+      "referenced_courses": [
+        "MATH 340",
+        "COMP 502"
+      ],
+      "description": ". A study of fundamental concepts in probability and statistics from a data science perspective. Topics in probability include probability spaces, random variables, multivariate random variables, expectation, convergence of random variables. Topics in statistics include descriptive, frequentist and Bayesian statistics, estimation, hypothesis testing, goodness of fit, analysis of variance, and least squares regression model. Programming will be used to apply the theory to examples and real-world datasets.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-639/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 640",
+      "subject": "COMP",
+      "number": 640,
+      "title": "Database System Design",
+      "units_text": "3",
+      "units_kind": "fixed",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "level_600",
+      "requirements_text": "Prerequisites: COMP 282; COMP 502. Recommended Preparatory: Knowledge of Python programming",
+      "referenced_courses": [
+        "COMP 282",
+        "COMP 502"
+      ],
+      "description": ". A study of the concepts, theories, techniques of database system design and database programming. Topics include the relational database model, formal and commercial database languages (relational algebra and SQL), database design, query processing and optimization, formal database design (normalization), active database, cloud database, transaction processing, and concurrency control.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-640/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 641",
+      "subject": "COMP",
+      "number": 641,
+      "title": "Fundamentals of Data Science",
+      "units_text": "3",
+      "units_kind": "fixed",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "level_600",
+      "requirements_text": "Prerequisites: MATH 262 or equivalent; COMP 639 or MATH 340 or MATH 341 or equivalent; COMP 282 or equivalent; COMP 502. Recommended Preparatory: Knowledge of Python programming.",
+      "referenced_courses": [
+        "MATH 262",
+        "COMP 639",
+        "MATH 340",
+        "COMP 282",
+        "COMP 502"
+      ],
+      "description": "A study of fundamental concepts, theories, techniques, and applications of data science. The focus is on the use of data science methods to improve decision making. Topics include framing business and analytics problems, process model, programming for data science applications, data wrangling, data analysis, basic machine learning techniques, data visualization, text analysis, data privacy, and ethics.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-641/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 642",
+      "subject": "COMP",
+      "number": 642,
+      "title": "Advanced Databases and Data Visualization",
+      "units_text": "3",
+      "units_kind": "fixed",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "level_600",
+      "requirements_text": "Prerequisites: COMP 440 or COMP 640; COMP 502. Recommended Preparatory: Knowledge of Python programming",
+      "referenced_courses": [
+        "COMP 440",
+        "COMP 640",
+        "COMP 502"
+      ],
+      "description": ". A study of the advanced concepts, theories, techniques, and applications of advanced databases and data visualization. Topics include data models, storage, management, query processing, and analytics. Databases may include NoSQL, columnar, document, key-value, in-memory, and graph. Apply visualization techniques to represent and interpret data in various visual forms. Data visualization topics may include data such as relational, graph, temporal, hierarchical, network, geospatial, and text. Students will learn how to design and implement advanced database applications. Students will apply data visualization techniques on real-world data with state-of-the-art technologies and software tools.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-642/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 643",
+      "subject": "COMP",
+      "number": 643,
+      "title": "Deep Learning",
+      "units_text": "3",
+      "units_kind": "fixed",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "level_600",
+      "requirements_text": "Prerequisites: COMP 442 or COMP 641 or COMP 542; COMP 502. Recommended Preparatory: Knowledge of Python programming.",
+      "referenced_courses": [
+        "COMP 442",
+        "COMP 641",
+        "COMP 542",
+        "COMP 502"
+      ],
+      "description": "A study of the advanced concepts, theories, techniques, and applications of deep learning. Topics may include feedforward nets, optimization of neural models, supervised and unsupervised neural architectures, advanced convolutional nets, generative learning, neural reinforcement learning, neural sequence learning, energy-based models, and advanced methods, with applications to computer vision, natural language processing, information retrieval, and deep learning on the cloud. Students will design and implement advanced learning methods.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-643/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 644",
+      "subject": "COMP",
+      "number": 644,
+      "title": "Big Data",
+      "units_text": "3",
+      "units_kind": "fixed",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "level_600",
+      "requirements_text": "Prerequisites: COMP 442 or COMP 542; COMP 440 or COMP 640; COMP 502. Recommended Preparatory: Knowledge of Python programming.",
+      "referenced_courses": [
+        "COMP 442",
+        "COMP 542",
+        "COMP 440",
+        "COMP 640",
+        "COMP 502"
+      ],
+      "description": "A study of the advanced concepts, theories, techniques, and applications of big data. Topics may include big data characteristics and challenges, generation, integration, storage, management, retrieval, and analytics with machine learning techniques for large-scale data clusters. Real-world big data applications and workflows in various domains for emerging big data-oriented solutions. Distributed file system and storage frameworks such as Apache Hadoop and Apache Spark. Columnar database, real-time streaming databases, big data programming, with a focus on state-of-the-art technologies and tools.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-644/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 646",
+      "subject": "COMP",
+      "number": 646,
+      "title": "Generative AI",
+      "units_text": "3",
+      "units_kind": "fixed",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "level_600",
+      "requirements_text": "Prerequisites: COMP 442 or COMP 542 or COMP 643; MATH 340 or equivalent; or instructor’s consent. Recommended Preparatory: COMP 643.",
+      "referenced_courses": [
+        "COMP 442",
+        "COMP 542",
+        "COMP 643",
+        "MATH 340"
+      ],
+      "description": "Generative artificial intelligence (AI), a rapidly advancing subfield of machine learning, focuses on creating models capable of generating data such as images, text, and audio. This course covers mathematical and computational foundations of generative modeling, as well as applications in engineering, design, science, and the arts. Specific topics include generative adversarial network (GANs), autoencoders (AE), variational autoencoders (VAEs), transformer-based model, diffusion model, autoregressive model, information lattice learning (ILL), normalized flow model, neural text decoding and prompt programming. It will also explore ethical considerations, societal impacts, and the implications of AI-generated content, with a focus on issues such as intellectual property, authenticity, bias, and safety. This course is designed to provide graduate-level students with a comprehensive understanding of the methodologies, technologies, mathematical foundations, and algorithms essential for applying generative AI to a wide range of applications.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-646/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 680",
+      "subject": "COMP",
+      "number": 680,
+      "title": "Advanced Topics in Software Engineering",
+      "units_text": "3",
+      "units_kind": "fixed",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "level_600",
+      "requirements_text": "Prerequisites: COMP 322/L, COMP 380/L.",
+      "referenced_courses": [
+        "COMP 322/L",
+        "COMP 380/L"
+      ],
+      "description": "New and emerging software engineering technologies and practices covering: principles, concepts, methods, notations, formalisms, techniques, and tools. Study of these technologies and practices from a practical as well as from a theoretical perspective. Explore current problems underlying the development of large software systems and approaches for dealing with them.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-680/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 684",
+      "subject": "COMP",
+      "number": 684,
+      "title": "Software Architecture and Design",
+      "units_text": "3",
+      "units_kind": "fixed",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "level_600",
+      "requirements_text": "Prerequisites: COMP 380/L, COMP 582",
+      "referenced_courses": [
+        "COMP 380/L",
+        "COMP 582"
+      ],
+      "description": ". Techniques, methods and tools for designing, building, analyzing and evaluating the structural, architectural and behavioral properties of software systems. It includes the study of the fundamental concepts and principles of software architectural design, structured design, object-oriented design, component-level design and design for reuse.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-684/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 695A-Z",
+      "subject": "COMP",
+      "number": 695,
+      "title": "Experimental Topics Courses",
+      "units_text": "3",
+      "units_kind": "fixed",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "level_600",
+      "requirements_text": "",
+      "referenced_courses": [],
+      "description": "Course content to be determined.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-695az/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 696A,C",
+      "subject": "COMP",
+      "number": 696,
+      "title": "Directed Graduate Research",
+      "units_text": "1,3",
+      "units_kind": "choice",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 1.0,
+      "units_max": 3.0,
+      "level_band": "level_600",
+      "requirements_text": "Prerequisite: Permission of project/thesis committee chair.",
+      "referenced_courses": [],
+      "description": "(Credit/No Credit only)",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-696ac/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 698C",
+      "subject": "COMP",
+      "number": 698,
+      "title": "Thesis",
+      "units_text": "3",
+      "units_kind": "fixed",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "level_600",
+      "requirements_text": "",
+      "referenced_courses": [],
+      "description": "Thesis",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-698c/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 698DS",
+      "subject": "COMP",
+      "number": 698,
+      "title": "Graduate Project",
+      "units_text": "3",
+      "units_kind": "fixed",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 3.0,
+      "units_max": 3.0,
+      "level_band": "level_600",
+      "requirements_text": "Prerequisites: Advisor approval.",
+      "referenced_courses": [],
+      "description": "By completing a graduate project, students will get an opportunity to apply the knowledge and skills gained throughout the Data Science program to a real-world problem. During the project, students engage in the entire process of collecting and processing data, applying suitable and appropriate analytical and computational principles as well as methods to solve large-scale real-world problems. Problem statements for the project and associated datasets originate from real-world domains. Graduate projects typically cover a wide range of interests, including healthcare, science, agriculture, energy, transportation, manufacturing, management, retail, urban planning, marketing, finance, government, entertainment, education, etc. The faculty advisor supervises students with an interactive student mentoring relationship while the graduate project committee and faculty advisor oversee the development of the project providing valuable input to the student. The graduate project is completed in teams of two to four students. This course satisfies the Culminating Experience requirement for an M.S. degree.",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-698ds/",
+      "catalog_year": "2026-2027"
+    },
+    {
+      "course_id": "COMP 699A-C",
+      "subject": "COMP",
+      "number": 699,
+      "title": "Independent Study",
+      "units_text": "1-3",
+      "units_kind": "range",
+      "lecture_units": null,
+      "lab_units": null,
+      "units_min": 1.0,
+      "units_max": 3.0,
+      "level_band": "level_600",
+      "requirements_text": "",
+      "referenced_courses": [],
+      "description": "Independent Study",
+      "url": "https://catalog.csun.edu/academics/comp/courses/comp-699ac/",
+      "catalog_year": "2026-2027"
+    }
+  ],
+  "programs": [
+    {
+      "program_key": "bs_computer_science",
+      "program_title": "Computer Science",
+      "overview": "The B.S. in Computer Science program requires a total of 120 units, including General Education requirements, major core courses and a 15-unit senior electives package. To graduate, a student must complete a minimum of 18 residency units from the list of upper division required courses listed below, in addition to all other institutional residency requirements.",
+      "grade_requirements": [
+        "Carefully check course prerequisites, as many courses in the major require grades of “C” or better in prerequisite courses.",
+        "No grade lower than a “C” will be accepted on transfer from another institution to satisfy Computer Science requirements. Where specific grade requirements are not specified, no CSUN grade lower than a “C-” will be accepted for courses required in the Computer Science program."
+      ],
+      "sections": [
+        {
+          "heading": "1. Lower Division Required Courses (38-40 units)",
+          "stated_units": "38-40",
+          "policy_notes": [],
+          "course_groups": [
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "COMP 110/L"
+                ],
+                [
+                  "COMP 111A/L",
+                  "COMP 111B/L"
+                ]
+              ],
+              "raw_lines": [
+                "COMP 110/L Introduction to Algorithms and Programming and Lab (3/1)",
+                "or COMP 111A/L and COMP 111B/L Introduction to Algorithms and Programming and Lab (2/1, 2/1)"
+              ]
+            },
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "COMP 122/L"
+                ]
+              ],
+              "raw_lines": [
+                "COMP 122/L Computer Architecture and Assembly Language and Lab (3/1)"
+              ]
+            },
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "COMP 182/L"
+                ]
+              ],
+              "raw_lines": [
+                "COMP 182/L Data Structures and Program Design and Lab (3/1)"
+              ]
+            },
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "COMP 222"
+                ]
+              ],
+              "raw_lines": [
+                "COMP 222 Computer Organization (3)"
+              ]
+            },
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "COMP 256/L"
+                ]
+              ],
+              "raw_lines": [
+                "COMP 256/L Discrete Structures for Computer Science and Lab (3/1)"
+              ]
+            },
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "COMP 282"
+                ]
+              ],
+              "raw_lines": [
+                "COMP 282 Advanced Data Structures (3)"
+              ]
+            },
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "MATH 150A"
+                ]
+              ],
+              "raw_lines": [
+                "MATH 150A Calculus I (5)"
+              ]
+            },
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "MATH 150B"
+                ]
+              ],
+              "raw_lines": [
+                "MATH 150B Calculus II (5)"
+              ]
+            },
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "MATH 262"
+                ]
+              ],
+              "raw_lines": [
+                "MATH 262 Introduction to Linear Algebra (3)"
+              ]
+            },
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "PHIL 230"
+                ]
+              ],
+              "raw_lines": [
+                "PHIL 230 Introduction to Formal Logic (3)"
+              ]
+            }
+          ],
+          "numbered_options": []
+        },
+        {
+          "heading": "2. Lower Division Science Electives (8-9 units)",
+          "stated_units": "8-9",
+          "policy_notes": [],
+          "course_groups": [
+            {
+              "sub_heading": "Select one of the following life science courses with lab (4 units):",
+              "alternatives": [
+                [
+                  "BIOL 106",
+                  "BIOL 106L"
+                ],
+                [
+                  "BIOL 107",
+                  "BIOL 107L"
+                ],
+                [
+                  "GEOL 110",
+                  "GEOL 112"
+                ]
+              ],
+              "raw_lines": [
+                "BIOL 106 and BIOL 106L Biological Principles I and Lab (3/1)",
+                "BIOL 107 and BIOL 107L Biological Principles II and Lab (3/1)",
+                "GEOL 110 and GEOL 112 The Fossil Record of Ancient Life on Earth and Lab (3/1)*"
+              ]
+            },
+            {
+              "sub_heading": "Select one of the following physical science courses with lab (4-5 units):",
+              "alternatives": [
+                [
+                  "CHEM 101",
+                  "CHEM 101D",
+                  "CHEM 101L"
+                ],
+                [
+                  "GEOG 101",
+                  "GEOG 102"
+                ],
+                [
+                  "GEOG 103",
+                  "GEOG 105"
+                ],
+                [
+                  "GEOL 101",
+                  "GEOL 102"
+                ],
+                [
+                  "GEOL 110",
+                  "GEOL 112"
+                ],
+                [
+                  "PHYS 220A"
+                ]
+              ],
+              "raw_lines": [
+                "CHEM 101 and CHEM 101D and CHEM 101L General Chemistry I and Discussion and Lab (3/1/1)",
+                "GEOG 101 and GEOG 102 The Physical Environment and Lab (3/1)",
+                "GEOG 103 and GEOG 105 Weather and Lab (3/1)",
+                "GEOL 101 and GEOL 102 Geology of Planet Earth and Lab (3/1)",
+                "GEOL 110 and GEOL 112 The Fossil Record of Ancient Life on Earth and Lab (3/1)*",
+                "PHYS 220A and PHYS 220AL Mechanics and Lab (3/1)"
+              ]
+            }
+          ],
+          "numbered_options": []
+        },
+        {
+          "heading": "3. Upper Division Required Courses (29 units)",
+          "stated_units": "29",
+          "policy_notes": [
+            "Before taking upper division courses in Computer Science, students must be admitted to the Computer Science major/minor programs, the Computer Information Technology major program, the Data Science minor program, the Computer Engineering major program or the Information Systems/Information Technology major program."
+          ],
+          "course_groups": [
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "COMP 310"
+                ]
+              ],
+              "raw_lines": [
+                "COMP 310 Automata, Languages and Computation (3)"
+              ]
+            },
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "COMP 322/L"
+                ]
+              ],
+              "raw_lines": [
+                "COMP 322/L Introduction to Operating Systems and System Architecture and Lab (3/1)"
+              ]
+            },
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "COMP 324"
+                ]
+              ],
+              "raw_lines": [
+                "COMP 324 Computer Networking and Security (3)"
+              ]
+            },
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "COMP 333"
+                ]
+              ],
+              "raw_lines": [
+                "COMP 333 Concepts of Programming Languages (3)"
+              ]
+            },
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "COMP 380/L"
+                ]
+              ],
+              "raw_lines": [
+                "COMP 380/L Introduction to Software Engineering and Lab (2/1)"
+              ]
+            },
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "COMP 482"
+                ],
+                [
+                  "MATH 482"
+                ]
+              ],
+              "raw_lines": [
+                "COMP 482 Algorithm Design and Analysis (3)",
+                "or MATH 482 Combinatorial Algorithms (3)"
+              ]
+            },
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "COMP 490/L"
+                ]
+              ],
+              "raw_lines": [
+                "COMP 490/L Senior Design Project I and Lab (2/1)"
+              ]
+            },
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "COMP 491/L"
+                ]
+              ],
+              "raw_lines": [
+                "COMP 491/L Senior Design Project II and Lab (2/1)"
+              ]
+            },
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "MATH 340"
+                ]
+              ],
+              "raw_lines": [
+                "MATH 340 Introduction to Probability and Statistics (4)"
+              ]
+            }
+          ],
+          "numbered_options": []
+        },
+        {
+          "heading": "4. Upper Division Electives (15 units)",
+          "stated_units": "15",
+          "policy_notes": [
+            "Computer Science majors are required to take 15 units of senior electives.",
+            "Requests for taking a 400- or 500-level course as a senior elective that does not meet the requirements stated above must be approved by the student’s faculty advisor and by the department chair prior to enrollment in the course.",
+            "It is strongly recommended that students discuss their career goals with an advisor prior to selecting their senior electives. The advisor will suggest appropriate courses for the student to consider."
+          ],
+          "course_groups": [
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "COMP 482",
+                  "MATH 481A"
+                ]
+              ],
+              "raw_lines": [
+                "The senior electives must consist of 15 units of 400- or 500-level courses in Computer Science (not COMP 482, 490/L, 491/L, 492, 494, 499, 502, or 505). The electives may include MATH 481A (Numerical Analysis) as 3 of the 15 units."
+              ]
+            }
+          ],
+          "numbered_options": []
+        },
+        {
+          "heading": "5. General Education (43 units)",
+          "stated_units": "43",
+          "policy_notes": [
+            "Undergraduate students must complete 43 units of General Education as described in this Catalog, including 3 units of coursework meeting the Ethnic Studies (E.S.) requirement."
+          ],
+          "course_groups": [
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "PHIL 230"
+                ],
+                [
+                  "MATH 150A"
+                ],
+                [
+                  "COMP 310"
+                ]
+              ],
+              "raw_lines": [
+                "16 units are satisfied by coursework in the major. PHIL 230 satisfies Area 1B Critical Thinking; Lower division science electives satisfy sections 5A-5C; MATH 150A satisfies Basic Skills Area 2 Mathematical Concepts and Quantitative Reasoning; COMP 310 satisfies Area 2 Mathematical Concepts and Quantitative Reasoning, Upper Division. COMP 310 taken at CSUN may count as Writing Intensive."
+              ]
+            }
+          ],
+          "numbered_options": []
+        },
+        {
+          "heading": "6. Campus Requirements (6 units)",
+          "stated_units": "6",
+          "policy_notes": [],
+          "course_groups": [
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "COMP 110/L",
+                  "COMP 111B/L"
+                ]
+              ],
+              "raw_lines": [
+                "Undergraduate students must complete 6 units of Campus Requirements as described in this Catalog. COMP 110/L or COMP 111B/L meets the Lifelong Learning requirement."
+              ]
+            }
+          ],
+          "numbered_options": []
+        }
+      ],
+      "footnotes": [
+        "*GEOL 110 and GEOL 112 can be used to satisfy at most one of the above requirements."
+      ],
+      "summary_totals": {
+        "Total Units in the Major": "90-93",
+        "General Education Units": "27",
+        "Campus Requirement Units": "3",
+        "Total Units Required for the B.S. Degree": "120-123"
+      },
+      "unparsed_lines": []
+    },
+    {
+      "program_key": "bs_computer_information_technology",
+      "program_title": "Computer Science",
+      "overview": "The B.S. in Computer Information Technology program requires a total of 120 units, including General Education requirements, major core courses and a Domain Emphasis. To graduate, a student must complete a minimum of 18 residency units from the list of upper division required courses listed below, in addition to all other institutional residency requirements.",
+      "grade_requirements": [
+        "No grade lower than a “C” will be accepted on transfer from another institution to satisfy the graduation requirements in Computer Information Technology. Where specific grade requirements are not specified, no CSUN grade lower than a “C-” will be accepted for courses required in the B.S. CIT program."
+      ],
+      "sections": [
+        {
+          "heading": "1. Lower Division Required Courses (26-28 units)",
+          "stated_units": "26-28",
+          "policy_notes": [],
+          "course_groups": [
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "CIT 101/L"
+                ]
+              ],
+              "raw_lines": [
+                "CIT 101/L CIT Fundamentals and Lab (2/1)"
+              ]
+            },
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "CIT 160/L"
+                ]
+              ],
+              "raw_lines": [
+                "CIT 160/L Internet Technologies and Lab (2/1)"
+              ]
+            },
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "CIT 210/L"
+                ]
+              ],
+              "raw_lines": [
+                "CIT 210/L Deployment and Management of Operating Systems and Lab (3/1)"
+              ]
+            },
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "CIT 270/L"
+                ]
+              ],
+              "raw_lines": [
+                "CIT 270/L Integrative Programming and Lab (3/1)"
+              ]
+            },
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "COMP 110/L"
+                ],
+                [
+                  "COMP 111A/L",
+                  "COMP 111B/L"
+                ]
+              ],
+              "raw_lines": [
+                "COMP 110/L Introduction to Algorithms and Programming and Lab (3/1)",
+                "or COMP 111A/L and COMP 111B/L Introduction to Algorithms and Programming and Lab (2/1, 2/1)"
+              ]
+            },
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "COMP 122/L"
+                ]
+              ],
+              "raw_lines": [
+                "COMP 122/L Computer Architecture and Assembly Language and Lab (3/1)"
+              ]
+            },
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "COMP 182/L"
+                ]
+              ],
+              "raw_lines": [
+                "COMP 182/L Data Structures and Program Design and Lab (3/1)"
+              ]
+            }
+          ],
+          "numbered_options": []
+        },
+        {
+          "heading": "2. Lower Division Electives (6-8 units)",
+          "stated_units": "6-8",
+          "policy_notes": [],
+          "course_groups": [
+            {
+              "sub_heading": "a. Math Course (3-5 units)",
+              "alternatives": [
+                [
+                  "MATH 103"
+                ],
+                [
+                  "MATH 150A"
+                ],
+                [
+                  "MATH 255A"
+                ]
+              ],
+              "raw_lines": [
+                "MATH 103 Mathematical Methods for Business (3)",
+                "MATH 150A Calculus I (5)",
+                "MATH 255A Calculus for the Life Sciences I (3)"
+              ]
+            },
+            {
+              "sub_heading": "b. Discrete Mathematics Course (3 units)",
+              "alternatives": [
+                [
+                  "CIT 256"
+                ]
+              ],
+              "raw_lines": [
+                "CIT 256 Discrete Structures for Information Technology (3)"
+              ]
+            }
+          ],
+          "numbered_options": []
+        },
+        {
+          "heading": "3. Upper Division Required Courses (33 units)",
+          "stated_units": "33",
+          "policy_notes": [],
+          "course_groups": [
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "CIT 360/L"
+                ],
+                [
+                  "CIT 384/L"
+                ],
+                [
+                  "CIT 425/L"
+                ],
+                [
+                  "CIT 480/L"
+                ],
+                [
+                  "CIT 481/L"
+                ],
+                [
+                  "COMP 485"
+                ],
+                [
+                  "IS 312"
+                ],
+                [
+                  "IS 431"
+                ],
+                [
+                  "IS 435"
+                ],
+                [
+                  "IS 441"
+                ],
+                [
+                  "IS 451"
+                ]
+              ],
+              "raw_lines": [
+                "CIT 360/L CIT System Management and Lab (2/1)",
+                "CIT 384/L Web Development and Hosting and Lab (2/1)",
+                "CIT 425/L Information and Systems Security and Lab (2/1)",
+                "CIT 480/L CIT System Design and Implementation I and Lab (2/1)",
+                "CIT 481/L CIT System Design and Implementation II and Lab (2/1)",
+                "COMP 485 Human-Computer Interaction (3)",
+                "IS 312 Systems and Technologies for Managers (3)",
+                "IS 431 Systems Analysis and Design (3)",
+                "IS 435 Business Data Networks and Cybersecurity (3)",
+                "IS 441 Database Management Systems (3)",
+                "IS 451 Enterprise Systems and Project Management (3)"
+              ]
+            }
+          ],
+          "numbered_options": []
+        },
+        {
+          "heading": "4. Domain Emphasis (15-18 units)",
+          "stated_units": "15-18",
+          "policy_notes": [
+            "To prepare graduates from the B.S. CIT program to work effectively with individuals from cross disciplines and to apply information technology (IT) principles, students in the B.S. CIT program are required to engage in an in-depth study of a subject that uses computing in a substantive way and that emphasizes collaboration and communication with other individuals.",
+            "This requirement can be satisfied by completion of one of the following:"
+          ],
+          "course_groups": [],
+          "numbered_options": [
+            "Completion of an appropriate minor at CSUN (cannot be a minor in Computer Science or Information Systems.) A minor must consist of at least 18 units, but some requirements in a minor might also be applied toward meeting General Education requirements or requirements of the major.",
+            "Completion of a cohesive set of courses, called the Domain Emphasis Package, determined through consultation with the student’s faculty advisor and requiring approval by the department chair prior to enrollment in any course contained in the package. This package should focus on a specific IT or application domain. Such a package shall consist of 15 units, with no more than 6 units of lower division courses chosen strategically to meet the prerequisites of the other courses also included in the package. Courses in the Domain Emphasis Package cannot overlap courses taken to satisfy General Education requirements.",
+            "Completion of 15 units of upper division elective courses in Computer Science and/or CIT. The upper division electives must consist of 300-, 400- or 500-level courses in Computer Science (not COMP 300, 482, 484, 485, 490/L, 491/L, 492, 494, 499, 502, and 505) or Computer Information Technology (not CIT 360/L, 384/L, 425/L, 480/L, and 481/L). No more than 6 units of COMP 488/CIT 488 may be applied as part of the 15 units. All prerequisites to selected upper division electives must be met."
+          ]
+        },
+        {
+          "heading": "5. General Education (43 units)",
+          "stated_units": "43",
+          "policy_notes": [
+            "Undergraduate students must complete 43 units of General Education as described in this Catalog, including 3 units of coursework meeting the Ethnic Studies (E.S.) requirement."
+          ],
+          "course_groups": [
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "MATH 103",
+                  "MATH 150A",
+                  "MATH 255A",
+                  "CIT 360/L"
+                ]
+              ],
+              "raw_lines": [
+                "9 units are satisfied by coursework in the major. Completion of the Computer Information Technology major satisfies Area 1B Critical Thinking. MATH 103 or MATH 150A or MATH 255A satisfies Basic Skills Area 2 Mathematical Concepts and Quantitative Reasoning; and CIT 360/L satisfies Area 2 Mathematical Concepts and Quantitative Reasoning, Upper Division. CIT 360/L taken at CSUN may count as Writing Intensive."
+              ]
+            }
+          ],
+          "numbered_options": []
+        },
+        {
+          "heading": "6. Campus Requirements (6 units)",
+          "stated_units": "6",
+          "policy_notes": [],
+          "course_groups": [
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "COMP 110/L",
+                  "COMP 111B/L"
+                ]
+              ],
+              "raw_lines": [
+                "Undergraduate students must complete 6 units of Campus Requirements as described in this Catalog. COMP 110/L or COMP 111B/L meets the Lifelong Learning requirement."
+              ]
+            }
+          ],
+          "numbered_options": []
+        }
+      ],
+      "footnotes": [],
+      "summary_totals": {
+        "Total Units in the Major": "80-87",
+        "General Education Units": "34",
+        "Campus Requirement Units": "3",
+        "Additional Units": "0-3",
+        "Total Units Required for the B.S. Degree": "120-124"
+      },
+      "unparsed_lines": []
+    }
+  ]
+}

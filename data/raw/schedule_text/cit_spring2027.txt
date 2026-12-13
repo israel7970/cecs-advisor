@@ -1,0 +1,503 @@
+	
+Course List	
+First 1-18 of 18
+										
+Computer Information Tech
+Library Resources
+Close Section List
+Department URL
+Library Resources
+CIT 101 - CIT FUNDAMENTALS ( LEC  2 Units )
+( 2 Sections )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+01
+Textbooks (Follett)
+16036
+6
+Open
+LEC
+JD1538
+MoWe
+08:30am-09:20am
+Staff
+ 
+ 
+Details
+1
+02
+Textbooks (Follett)
+16166
+8
+Open
+LEC
+JD1538
+TuTh
+08:30am-09:20am
+Staff
+ 
+ 
+Close Section List
+CIT 101L - CIT FUND LAB ( LAB  1 Unit )
+( 2 Sections )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+01
+Textbooks (Follett)
+16037
+6
+Open
+LAB
+JD1600B
+MoWe
+09:30am-10:45am
+Staff
+ 
+ 
+Details
+1
+02
+Textbooks (Follett)
+16167
+8
+Open
+LAB
+JD1600B
+TuTh
+09:30am-10:45am
+Staff
+ 
+ 
+Close Section List
+CIT 160 - INTERNET TECH ( LEC  2 Units )
+( 1 Section )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+10
+Textbooks (Follett)
+16387
+11
+Open
+LEC
+JD1600
+Mo
+05:00pm-06:40pm
+Staff
+ 
+ 
+Close Section List
+CIT 160L - INTERNET TECH LAB ( LAB  1 Unit )
+( 2 Sections )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+10
+Textbooks (Follett)
+16388
+0
+Closed
+LAB
+JD1602
+Mo
+07:00pm-09:45pm
+Staff
+ 
+ 
+Details
+1
+11
+Textbooks (Follett)
+16389
+11
+Open
+LAB
+JD1602
+We
+05:00pm-07:45pm
+Staff
+ 
+ 
+Close Section List
+CIT 210 - OP SYS MANAG ( LEC  3 Units )
+( 1 Section )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+05
+Textbooks (Follett)
+16289
+0
+Closed
+LEC
+JD1600
+MoWe
+02:30pm-03:45pm
+Staff
+ 
+ 
+Close Section List
+CIT 210L - OP SYS MANAG LAB ( LAB  1 Unit )
+( 1 Section )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+05
+Textbooks (Follett)
+16290
+0
+Closed
+LAB
+JD1600A
+MoWe
+04:00pm-05:15pm
+Staff
+ 
+ 
+Close Section List
+CIT 256 - DISC STRUCT INFOTECH ( LEC  3 Units )
+( 1 Section )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Online Type	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+01
+Textbooks (Follett)
+16712
+Campus Online
+0
+Closed
+LEC
+ONLINE
+Fr
+09:30am-12:15pm
+Tasrin,Tasmia
+ 
+ 
+Close Section List
+CIT 270 - INTEGRATIVE PROG ( LEC  3 Units )
+( 1 Section )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+07
+Textbooks (Follett)
+20847
+0
+Closed
+LEC
+SG100
+TuTh
+11:30am-12:45pm
+Modarresi,Alex
+ 
+ 
+Close Section List
+CIT 270L - INTG PROG LAB ( LAB  1 Unit )
+( 1 Section )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+07
+Textbooks (Follett)
+16294
+2
+Open
+LAB
+BB1206
+TuTh
+01:00pm-02:15pm
+Modarresi,Alex
+ 
+ 
+Close Section List
+CIT 360 - CIT SYS MGMT ( LEC  2 Units )
+( 1 Section )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+15
+Textbooks (Follett)
+16465
+0
+Closed
+LEC
+JD1600
+Fr
+05:00pm-06:40pm
+Staff
+ 
+ 
+Close Section List
+CIT 360L - CIT SYS MGMT LAB ( LAB  1 Unit )
+( 2 Sections )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+15
+Textbooks (Follett)
+16466
+0
+Closed
+LAB
+JD1602
+Fr
+07:00pm-09:45pm
+Staff
+ 
+ 
+Details
+1
+16
+Textbooks (Follett)
+16467
+0
+Closed
+LAB
+JD1602
+Sa
+08:00am-10:45am
+Staff
+ 
+ 
+Close Section List
+CIT 384 - WEB DEV AND HOSTING ( LEC  2 Units )
+( 1 Section )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Online Type	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+01
+Textbooks (Follett)
+20675
+Fully Online
+1
+Open
+LEC
+ONLINE
+MoWe
+07:00pm-07:50pm
+Staff
+ 
+ 
+Close Section List
+CIT 384L - WEB DEV AND HOST LAB ( LAB  1 Unit )
+( 1 Section )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Online Type	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+01
+Textbooks (Follett)
+20677
+Fully Online
+1
+Open
+LAB
+ONLINE
+MoWe
+08:00pm-09:15pm
+Staff
+ 
+ 
+Close Section List
+CIT 425 - INFO SYS SEC ( LEC  2 Units )
+( 1 Section )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+01
+Textbooks (Follett)
+16384
+0
+Closed
+LEC
+JD1602
+Sa
+12:00pm-01:40pm
+Staff
+ 
+ 
+Close Section List
+CIT 425L - INFO SYS SEC LAB ( LAB  1 Unit )
+( 1 Section )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+01
+Textbooks (Follett)
+16385
+0
+Closed
+LAB
+JD1602
+Sa
+02:00pm-04:45pm
+Staff
+ 
+ 
+Close Section List
+CIT 481 - CIT DESIGN II ( LEC  2 Units )
+( 3 Sections )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+01
+Textbooks (Follett)
+16179
+0
+Closed
+LEC
+JD2217
+MoWe
+10:00am-10:50am
+Staff
+ 
+ 
+Details
+1
+02
+Textbooks (Follett)
+16278
+5
+Open
+LEC
+JD1104
+TuTh
+07:00pm-07:50pm
+Staff
+ 
+ 
+Details
+1
+03
+Textbooks (Follett)
+16334
+0
+Closed
+LEC
+JD2213
+Fr
+01:00pm-02:40pm
+Staff
+ 
+ 
+Close Section List
+CIT 481L - CIT DESIGN II LAB ( LAB  1 Unit )
+( 3 Sections )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+01
+Textbooks (Follett)
+16180
+0
+Closed
+LAB
+JD2217
+MoWe
+11:00am-12:15pm
+Staff
+ 
+ 
+Details
+1
+02
+Textbooks (Follett)
+16279
+5
+Open
+LAB
+JD1104
+TuTh
+08:00pm-09:15pm
+Staff
+ 
+ 
+Details
+1
+03
+Textbooks (Follett)
+16335
+0
+Closed
+LAB
+JD2213
+Fr
+03:00pm-05:45pm
+Staff
+ 
+ 
+Close Section List
+CIT 488 - ADV PRAC INFO TECH ( LEC  2 Units )
+( 1 Section )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+01
+Textbooks (Follett)
+16582
+18
+Open
+LEC
+JD1600A
+TuTh
+06:00pm-08:45pm
+Staff
+ 
+ 
+View Course Catalog
+GoTo Top of The Page

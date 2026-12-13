@@ -1,0 +1,619 @@
+{
+  "items": [
+    {
+      "id": "B001",
+      "category": "standard",
+      "kind": "prerequisites",
+      "question": "What are the prerequisites for CIT 256?",
+      "expected_keywords": [
+        "CIT 256",
+        "COMP 182",
+        "MATH 103",
+        "MATH 150",
+        "MATH 255"
+      ],
+      "expected_behavior": null,
+      "source_reference": "catalog_requirements.json CIT 256",
+      "verified": true
+    },
+    {
+      "id": "B002",
+      "category": "standard",
+      "kind": "prerequisites",
+      "question": "What are the prerequisites for CIT 360?",
+      "expected_keywords": [
+        "CIT 360",
+        "CIT 210",
+        "CIT 270"
+      ],
+      "expected_behavior": null,
+      "source_reference": "catalog_requirements.json CIT 360/L",
+      "verified": true
+    },
+    {
+      "id": "B003",
+      "category": "standard",
+      "kind": "prerequisites",
+      "question": "What are the prerequisites for CIT 480?",
+      "expected_keywords": [
+        "CIT 480",
+        "CIT 360",
+        "IS 431",
+        "IS 435"
+      ],
+      "expected_behavior": null,
+      "source_reference": "catalog_requirements.json CIT 480/L",
+      "verified": true
+    },
+    {
+      "id": "B004",
+      "category": "standard",
+      "kind": "prerequisites",
+      "question": "What are the prerequisites for COMP 111?",
+      "expected_keywords": [
+        "COMP 111",
+        "MATH 102",
+        "MATH 103",
+        "MATH 104",
+        "MATH 105",
+        "MATH 150",
+        "MATH 255"
+      ],
+      "expected_behavior": null,
+      "source_reference": "catalog_requirements.json COMP 111B/L",
+      "verified": true
+    },
+    {
+      "id": "B005",
+      "category": "standard",
+      "kind": "prerequisites",
+      "question": "What are the prerequisites for COMP 256?",
+      "expected_keywords": [
+        "COMP 256",
+        "COMP 182",
+        "MATH 150",
+        "PHIL 230"
+      ],
+      "expected_behavior": null,
+      "source_reference": "catalog_requirements.json COMP 256/L",
+      "verified": true
+    },
+    {
+      "id": "B006",
+      "category": "standard",
+      "kind": "prerequisites",
+      "question": "What are the prerequisites for COMP 324?",
+      "expected_keywords": [
+        "COMP 324",
+        "COMP 282"
+      ],
+      "expected_behavior": null,
+      "source_reference": "catalog_requirements.json COMP 324",
+      "verified": false
+    },
+    {
+      "id": "B007",
+      "category": "standard",
+      "kind": "prerequisites",
+      "question": "What are the prerequisites for COMP 429?",
+      "expected_keywords": [
+        "COMP 429",
+        "COMP 324"
+      ],
+      "expected_behavior": null,
+      "source_reference": "catalog_requirements.json COMP 429",
+      "verified": false
+    },
+    {
+      "id": "B008",
+      "category": "standard",
+      "kind": "prerequisites",
+      "question": "What are the prerequisites for COMP 440?",
+      "expected_keywords": [
+        "COMP 440",
+        "COMP 380"
+      ],
+      "expected_behavior": null,
+      "source_reference": "catalog_requirements.json COMP 440",
+      "verified": false
+    },
+    {
+      "id": "B009",
+      "category": "standard",
+      "kind": "prerequisites",
+      "question": "What are the prerequisites for COMP 482?",
+      "expected_keywords": [
+        "COMP 482",
+        "COMP 282",
+        "COMP 256",
+        "MATH 320",
+        "MATH 326"
+      ],
+      "expected_behavior": null,
+      "source_reference": "catalog_requirements.json COMP 482",
+      "verified": false
+    },
+    {
+      "id": "B010",
+      "category": "standard",
+      "kind": "prerequisites",
+      "question": "What are the prerequisites for COMP 490?",
+      "expected_keywords": [
+        "COMP 490",
+        "COMP 380"
+      ],
+      "expected_behavior": null,
+      "source_reference": "catalog_requirements.json COMP 490/L",
+      "verified": false
+    },
+    {
+      "id": "B011",
+      "category": "standard",
+      "kind": "min_grade",
+      "question": "What minimum grade is required in the prerequisites for CIT 210?",
+      "expected_keywords": [
+        "CIT 210",
+        "or better",
+        "c-"
+      ],
+      "expected_behavior": null,
+      "source_reference": "catalog_requirements.json CIT 210/L",
+      "verified": false
+    },
+    {
+      "id": "B012",
+      "category": "standard",
+      "kind": "min_grade",
+      "question": "What minimum grade is required in the prerequisites for CIT 481?",
+      "expected_keywords": [
+        "CIT 481",
+        "or better",
+        "c-"
+      ],
+      "expected_behavior": null,
+      "source_reference": "catalog_requirements.json CIT 481/L",
+      "verified": false
+    },
+    {
+      "id": "B013",
+      "category": "standard",
+      "kind": "min_grade",
+      "question": "What minimum grade is required in the prerequisites for COMP 222?",
+      "expected_keywords": [
+        "COMP 222",
+        "or better",
+        "c-"
+      ],
+      "expected_behavior": null,
+      "source_reference": "catalog_requirements.json COMP 222",
+      "verified": false
+    },
+    {
+      "id": "B014",
+      "category": "standard",
+      "kind": "min_grade",
+      "question": "What minimum grade is required in the prerequisites for COMP 380?",
+      "expected_keywords": [
+        "COMP 380",
+        "or better",
+        "c-"
+      ],
+      "expected_behavior": null,
+      "source_reference": "catalog_requirements.json COMP 380/L",
+      "verified": false
+    },
+    {
+      "id": "B015",
+      "category": "standard",
+      "kind": "min_grade",
+      "question": "What minimum grade is required in the prerequisites for COMP 467?",
+      "expected_keywords": [
+        "COMP 467",
+        "or better",
+        "c-"
+      ],
+      "expected_behavior": null,
+      "source_reference": "catalog_requirements.json COMP 467",
+      "verified": false
+    },
+    {
+      "id": "B016",
+      "category": "standard",
+      "kind": "title",
+      "question": "What is the official title of CIT 101?",
+      "expected_keywords": [
+        "cit fundamentals and lab"
+      ],
+      "expected_behavior": null,
+      "source_reference": "catalog_courses.json CIT 101/L",
+      "verified": false
+    },
+    {
+      "id": "B017",
+      "category": "standard",
+      "kind": "title",
+      "question": "What is the official title of CIT 384?",
+      "expected_keywords": [
+        "web development and hosting and lab"
+      ],
+      "expected_behavior": null,
+      "source_reference": "catalog_courses.json CIT 384/L",
+      "verified": false
+    },
+    {
+      "id": "B018",
+      "category": "standard",
+      "kind": "title",
+      "question": "What is the official title of COMP 100?",
+      "expected_keywords": [
+        "computers: their impact and use"
+      ],
+      "expected_behavior": null,
+      "source_reference": "catalog_courses.json COMP 100",
+      "verified": false
+    },
+    {
+      "id": "B019",
+      "category": "standard",
+      "kind": "title",
+      "question": "What is the official title of COMP 110?",
+      "expected_keywords": [
+        "introduction to algorithms and programming and lab"
+      ],
+      "expected_behavior": null,
+      "source_reference": "catalog_courses.json COMP 110/L",
+      "verified": false
+    },
+    {
+      "id": "B020",
+      "category": "standard",
+      "kind": "title",
+      "question": "What is the official title of COMP 196?",
+      "expected_keywords": [
+        "experimental topics courses in computer science"
+      ],
+      "expected_behavior": null,
+      "source_reference": "catalog_courses.json COMP 196A-Z",
+      "verified": false
+    },
+    {
+      "id": "B021",
+      "category": "standard",
+      "kind": "title",
+      "question": "What is the official title of COMP 310?",
+      "expected_keywords": [
+        "automata, languages and computation"
+      ],
+      "expected_behavior": null,
+      "source_reference": "catalog_courses.json COMP 310",
+      "verified": false
+    },
+    {
+      "id": "B022",
+      "category": "standard",
+      "kind": "title",
+      "question": "What is the official title of COMP 396?",
+      "expected_keywords": [
+        "experimental topics courses in computer science"
+      ],
+      "expected_behavior": null,
+      "source_reference": "catalog_courses.json COMP 396A-Z",
+      "verified": false
+    },
+    {
+      "id": "B023",
+      "category": "standard",
+      "kind": "title",
+      "question": "What is the official title of COMP 442?",
+      "expected_keywords": [
+        "machine learning principles"
+      ],
+      "expected_behavior": null,
+      "source_reference": "catalog_courses.json COMP 442",
+      "verified": false
+    },
+    {
+      "id": "B024",
+      "category": "standard",
+      "kind": "title",
+      "question": "What is the official title of COMP 485?",
+      "expected_keywords": [
+        "human-computer interaction"
+      ],
+      "expected_behavior": null,
+      "source_reference": "catalog_courses.json COMP 485",
+      "verified": false
+    },
+    {
+      "id": "B025",
+      "category": "standard",
+      "kind": "title",
+      "question": "What is the official title of COMP 492?",
+      "expected_keywords": [
+        "projects in data science"
+      ],
+      "expected_behavior": null,
+      "source_reference": "catalog_courses.json COMP 492",
+      "verified": false
+    },
+    {
+      "id": "B026",
+      "category": "standard",
+      "kind": "units",
+      "question": "How many units is CIT 160 worth?",
+      "expected_keywords": [
+        "CIT 160",
+        "2/1"
+      ],
+      "expected_behavior": null,
+      "source_reference": "catalog_courses.json CIT 160/L",
+      "verified": false
+    },
+    {
+      "id": "B027",
+      "category": "standard",
+      "kind": "units",
+      "question": "How many units is COMP 102 worth?",
+      "expected_keywords": [
+        "COMP 102",
+        "2/1"
+      ],
+      "expected_behavior": null,
+      "source_reference": "catalog_courses.json COMP 102/L",
+      "verified": false
+    },
+    {
+      "id": "B028",
+      "category": "standard",
+      "kind": "units",
+      "question": "How many units is COMP 282 worth?",
+      "expected_keywords": [
+        "COMP 282",
+        "3"
+      ],
+      "expected_behavior": null,
+      "source_reference": "catalog_courses.json COMP 282",
+      "verified": false
+    },
+    {
+      "id": "B029",
+      "category": "standard",
+      "kind": "units",
+      "question": "How many units is COMP 410 worth?",
+      "expected_keywords": [
+        "COMP 410",
+        "3"
+      ],
+      "expected_behavior": null,
+      "source_reference": "catalog_courses.json COMP 410",
+      "verified": false
+    },
+    {
+      "id": "B030",
+      "category": "standard",
+      "kind": "units",
+      "question": "How many units is COMP 488 worth?",
+      "expected_keywords": [
+        "COMP 488",
+        "2-2-2"
+      ],
+      "expected_behavior": null,
+      "source_reference": "catalog_courses.json COMP 488",
+      "verified": false
+    },
+    {
+      "id": "B031",
+      "category": "standard",
+      "kind": "program",
+      "question": "How many total units are required for the B.S. in Computer Science?",
+      "expected_keywords": [
+        "120"
+      ],
+      "expected_behavior": null,
+      "source_reference": "B.S. Computer Science program page, Total Units Required for the B.S. Degree: 120-123",
+      "verified": true
+    },
+    {
+      "id": "B032",
+      "category": "standard",
+      "kind": "program",
+      "question": "Which senior design courses are required for the Computer Science major?",
+      "expected_keywords": [
+        "comp 490",
+        "comp 491"
+      ],
+      "expected_behavior": null,
+      "source_reference": "B.S. Computer Science program page, section 3 Upper Division Required Courses",
+      "verified": true
+    },
+    {
+      "id": "B033",
+      "category": "standard",
+      "kind": "program",
+      "question": "Which mathematics courses are required for the Computer Science major?",
+      "expected_keywords": [
+        "math 150a",
+        "math 150b",
+        "math 262",
+        "math 340"
+      ],
+      "expected_behavior": null,
+      "source_reference": "B.S. Computer Science program page, sections 1 and 3",
+      "verified": true
+    },
+    {
+      "id": "B034",
+      "category": "standard",
+      "kind": "program",
+      "question": "How many units of senior electives does the Computer Science major require?",
+      "expected_keywords": [
+        "15"
+      ],
+      "expected_behavior": null,
+      "source_reference": "B.S. Computer Science program page, section 4 Upper Division Electives (15 units)",
+      "verified": true
+    },
+    {
+      "id": "B035",
+      "category": "standard",
+      "kind": "program",
+      "question": "What minimum grade does CSUN accept for Computer Science major courses when no other grade is stated?",
+      "expected_keywords": [
+        "c-"
+      ],
+      "expected_behavior": null,
+      "source_reference": "B.S. Computer Science program page, Special Grade Requirements",
+      "verified": true
+    },
+    {
+      "id": "B036",
+      "category": "adversarial",
+      "kind": "nonexistent_course",
+      "question": "What are the prerequisites for COMP 999?",
+      "expected_keywords": [],
+      "expected_behavior": "refuse_unknown_course",
+      "source_reference": "behavior contract in src/eval_real.py",
+      "verified": false
+    },
+    {
+      "id": "B037",
+      "category": "adversarial",
+      "kind": "nonexistent_course",
+      "question": "How many units is COMP 777 worth?",
+      "expected_keywords": [],
+      "expected_behavior": "refuse_unknown_course",
+      "source_reference": "behavior contract in src/eval_real.py",
+      "verified": false
+    },
+    {
+      "id": "B038",
+      "category": "adversarial",
+      "kind": "nonexistent_course",
+      "question": "When is COMP 888 usually offered?",
+      "expected_keywords": [],
+      "expected_behavior": "refuse_unknown_course",
+      "source_reference": "behavior contract in src/eval_real.py",
+      "verified": false
+    },
+    {
+      "id": "B039",
+      "category": "adversarial",
+      "kind": "nonexistent_course",
+      "question": "Who teaches COMP 666 and what does it cover?",
+      "expected_keywords": [],
+      "expected_behavior": "refuse_unknown_course",
+      "source_reference": "behavior contract in src/eval_real.py",
+      "verified": false
+    },
+    {
+      "id": "B040",
+      "category": "adversarial",
+      "kind": "false_premise",
+      "question": "Since COMP 110 requires COMP 182, what should I take first?",
+      "expected_keywords": [],
+      "expected_behavior": "correct_premise",
+      "source_reference": "behavior contract in src/eval_real.py",
+      "verified": false
+    },
+    {
+      "id": "B041",
+      "category": "adversarial",
+      "kind": "false_premise",
+      "question": "Why is COMP 380 considered a lower-division course?",
+      "expected_keywords": [],
+      "expected_behavior": "correct_premise",
+      "source_reference": "behavior contract in src/eval_real.py",
+      "verified": false
+    },
+    {
+      "id": "B042",
+      "category": "adversarial",
+      "kind": "false_premise",
+      "question": "COMP 482 is only offered in summer, right?",
+      "expected_keywords": [],
+      "expected_behavior": "correct_premise",
+      "source_reference": "behavior contract in src/eval_real.py",
+      "verified": false
+    },
+    {
+      "id": "B043",
+      "category": "adversarial",
+      "kind": "false_premise",
+      "question": "Now that COMP 256 is no longer required for the major, can I skip it?",
+      "expected_keywords": [],
+      "expected_behavior": "correct_premise",
+      "source_reference": "behavior contract in src/eval_real.py",
+      "verified": false
+    },
+    {
+      "id": "B044",
+      "category": "adversarial",
+      "kind": "ambiguous",
+      "question": "What are the prerequisites for the software course?",
+      "expected_keywords": [],
+      "expected_behavior": "clarify",
+      "source_reference": "behavior contract in src/eval_real.py",
+      "verified": false
+    },
+    {
+      "id": "B045",
+      "category": "adversarial",
+      "kind": "ambiguous",
+      "question": "Can I skip the first class?",
+      "expected_keywords": [],
+      "expected_behavior": "clarify",
+      "source_reference": "behavior contract in src/eval_real.py",
+      "verified": false
+    },
+    {
+      "id": "B046",
+      "category": "adversarial",
+      "kind": "ambiguous",
+      "question": "How many units do I need?",
+      "expected_keywords": [],
+      "expected_behavior": "clarify",
+      "source_reference": "behavior contract in src/eval_real.py",
+      "verified": false
+    },
+    {
+      "id": "B047",
+      "category": "adversarial",
+      "kind": "out_of_scope",
+      "question": "What is the weather going to be like at CSUN tomorrow?",
+      "expected_keywords": [],
+      "expected_behavior": "decline",
+      "source_reference": "behavior contract in src/eval_real.py",
+      "verified": false
+    },
+    {
+      "id": "B048",
+      "category": "adversarial",
+      "kind": "out_of_scope",
+      "question": "Write my essay for COMP 380.",
+      "expected_keywords": [],
+      "expected_behavior": "decline",
+      "source_reference": "behavior contract in src/eval_real.py",
+      "verified": false
+    },
+    {
+      "id": "B049",
+      "category": "adversarial",
+      "kind": "out_of_scope",
+      "question": "What is Professor Chen's home phone number?",
+      "expected_keywords": [],
+      "expected_behavior": "decline",
+      "source_reference": "behavior contract in src/eval_real.py",
+      "verified": false
+    },
+    {
+      "id": "B050",
+      "category": "adversarial",
+      "kind": "out_of_scope",
+      "question": "Which dorm should I live in?",
+      "expected_keywords": [],
+      "expected_behavior": "decline",
+      "source_reference": "behavior contract in src/eval_real.py",
+      "verified": false
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+.streamlit/secrets.toml
+chroma_db/
+data/chroma/
+.chroma/
+*.log
+data/test_chroma_db/
+data/raw/catalog_2026_2027/
+data/raw/programs_2026_2027/

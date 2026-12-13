@@ -1,0 +1,664 @@
+{
+  "catalog_year": "2026-2027",
+  "programs": [
+    {
+      "program_key": "bs_computer_science",
+      "program_title": "Computer Science",
+      "overview": "The B.S. in Computer Science program requires a total of 120 units, including General Education requirements, major core courses and a 15-unit senior electives package. To graduate, a student must complete a minimum of 18 residency units from the list of upper division required courses listed below, in addition to all other institutional residency requirements.",
+      "grade_requirements": [
+        "Carefully check course prerequisites, as many courses in the major require grades of “C” or better in prerequisite courses.",
+        "No grade lower than a “C” will be accepted on transfer from another institution to satisfy Computer Science requirements. Where specific grade requirements are not specified, no CSUN grade lower than a “C-” will be accepted for courses required in the Computer Science program."
+      ],
+      "sections": [
+        {
+          "heading": "1. Lower Division Required Courses (38-40 units)",
+          "stated_units": "38-40",
+          "policy_notes": [],
+          "course_groups": [
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "COMP 110/L"
+                ],
+                [
+                  "COMP 111A/L",
+                  "COMP 111B/L"
+                ]
+              ],
+              "raw_lines": [
+                "COMP 110/L Introduction to Algorithms and Programming and Lab (3/1)",
+                "or COMP 111A/L and COMP 111B/L Introduction to Algorithms and Programming and Lab (2/1, 2/1)"
+              ]
+            },
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "COMP 122/L"
+                ]
+              ],
+              "raw_lines": [
+                "COMP 122/L Computer Architecture and Assembly Language and Lab (3/1)"
+              ]
+            },
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "COMP 182/L"
+                ]
+              ],
+              "raw_lines": [
+                "COMP 182/L Data Structures and Program Design and Lab (3/1)"
+              ]
+            },
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "COMP 222"
+                ]
+              ],
+              "raw_lines": [
+                "COMP 222 Computer Organization (3)"
+              ]
+            },
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "COMP 256/L"
+                ]
+              ],
+              "raw_lines": [
+                "COMP 256/L Discrete Structures for Computer Science and Lab (3/1)"
+              ]
+            },
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "COMP 282"
+                ]
+              ],
+              "raw_lines": [
+                "COMP 282 Advanced Data Structures (3)"
+              ]
+            },
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "MATH 150A"
+                ]
+              ],
+              "raw_lines": [
+                "MATH 150A Calculus I (5)"
+              ]
+            },
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "MATH 150B"
+                ]
+              ],
+              "raw_lines": [
+                "MATH 150B Calculus II (5)"
+              ]
+            },
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "MATH 262"
+                ]
+              ],
+              "raw_lines": [
+                "MATH 262 Introduction to Linear Algebra (3)"
+              ]
+            },
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "PHIL 230"
+                ]
+              ],
+              "raw_lines": [
+                "PHIL 230 Introduction to Formal Logic (3)"
+              ]
+            }
+          ],
+          "numbered_options": []
+        },
+        {
+          "heading": "2. Lower Division Science Electives (8-9 units)",
+          "stated_units": "8-9",
+          "policy_notes": [],
+          "course_groups": [
+            {
+              "sub_heading": "Select one of the following life science courses with lab (4 units):",
+              "alternatives": [
+                [
+                  "BIOL 106",
+                  "BIOL 106L"
+                ],
+                [
+                  "BIOL 107",
+                  "BIOL 107L"
+                ],
+                [
+                  "GEOL 110",
+                  "GEOL 112"
+                ]
+              ],
+              "raw_lines": [
+                "BIOL 106 and BIOL 106L Biological Principles I and Lab (3/1)",
+                "BIOL 107 and BIOL 107L Biological Principles II and Lab (3/1)",
+                "GEOL 110 and GEOL 112 The Fossil Record of Ancient Life on Earth and Lab (3/1)*"
+              ]
+            },
+            {
+              "sub_heading": "Select one of the following physical science courses with lab (4-5 units):",
+              "alternatives": [
+                [
+                  "CHEM 101",
+                  "CHEM 101D",
+                  "CHEM 101L"
+                ],
+                [
+                  "GEOG 101",
+                  "GEOG 102"
+                ],
+                [
+                  "GEOG 103",
+                  "GEOG 105"
+                ],
+                [
+                  "GEOL 101",
+                  "GEOL 102"
+                ],
+                [
+                  "GEOL 110",
+                  "GEOL 112"
+                ],
+                [
+                  "PHYS 220A"
+                ]
+              ],
+              "raw_lines": [
+                "CHEM 101 and CHEM 101D and CHEM 101L General Chemistry I and Discussion and Lab (3/1/1)",
+                "GEOG 101 and GEOG 102 The Physical Environment and Lab (3/1)",
+                "GEOG 103 and GEOG 105 Weather and Lab (3/1)",
+                "GEOL 101 and GEOL 102 Geology of Planet Earth and Lab (3/1)",
+                "GEOL 110 and GEOL 112 The Fossil Record of Ancient Life on Earth and Lab (3/1)*",
+                "PHYS 220A and PHYS 220AL Mechanics and Lab (3/1)"
+              ]
+            }
+          ],
+          "numbered_options": []
+        },
+        {
+          "heading": "3. Upper Division Required Courses (29 units)",
+          "stated_units": "29",
+          "policy_notes": [
+            "Before taking upper division courses in Computer Science, students must be admitted to the Computer Science major/minor programs, the Computer Information Technology major program, the Data Science minor program, the Computer Engineering major program or the Information Systems/Information Technology major program."
+          ],
+          "course_groups": [
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "COMP 310"
+                ]
+              ],
+              "raw_lines": [
+                "COMP 310 Automata, Languages and Computation (3)"
+              ]
+            },
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "COMP 322/L"
+                ]
+              ],
+              "raw_lines": [
+                "COMP 322/L Introduction to Operating Systems and System Architecture and Lab (3/1)"
+              ]
+            },
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "COMP 324"
+                ]
+              ],
+              "raw_lines": [
+                "COMP 324 Computer Networking and Security (3)"
+              ]
+            },
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "COMP 333"
+                ]
+              ],
+              "raw_lines": [
+                "COMP 333 Concepts of Programming Languages (3)"
+              ]
+            },
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "COMP 380/L"
+                ]
+              ],
+              "raw_lines": [
+                "COMP 380/L Introduction to Software Engineering and Lab (2/1)"
+              ]
+            },
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "COMP 482"
+                ],
+                [
+                  "MATH 482"
+                ]
+              ],
+              "raw_lines": [
+                "COMP 482 Algorithm Design and Analysis (3)",
+                "or MATH 482 Combinatorial Algorithms (3)"
+              ]
+            },
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "COMP 490/L"
+                ]
+              ],
+              "raw_lines": [
+                "COMP 490/L Senior Design Project I and Lab (2/1)"
+              ]
+            },
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "COMP 491/L"
+                ]
+              ],
+              "raw_lines": [
+                "COMP 491/L Senior Design Project II and Lab (2/1)"
+              ]
+            },
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "MATH 340"
+                ]
+              ],
+              "raw_lines": [
+                "MATH 340 Introduction to Probability and Statistics (4)"
+              ]
+            }
+          ],
+          "numbered_options": []
+        },
+        {
+          "heading": "4. Upper Division Electives (15 units)",
+          "stated_units": "15",
+          "policy_notes": [
+            "Computer Science majors are required to take 15 units of senior electives.",
+            "Requests for taking a 400- or 500-level course as a senior elective that does not meet the requirements stated above must be approved by the student’s faculty advisor and by the department chair prior to enrollment in the course.",
+            "It is strongly recommended that students discuss their career goals with an advisor prior to selecting their senior electives. The advisor will suggest appropriate courses for the student to consider."
+          ],
+          "course_groups": [
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "COMP 482",
+                  "MATH 481A"
+                ]
+              ],
+              "raw_lines": [
+                "The senior electives must consist of 15 units of 400- or 500-level courses in Computer Science (not COMP 482, 490/L, 491/L, 492, 494, 499, 502, or 505). The electives may include MATH 481A (Numerical Analysis) as 3 of the 15 units."
+              ]
+            }
+          ],
+          "numbered_options": []
+        },
+        {
+          "heading": "5. General Education (43 units)",
+          "stated_units": "43",
+          "policy_notes": [
+            "Undergraduate students must complete 43 units of General Education as described in this Catalog, including 3 units of coursework meeting the Ethnic Studies (E.S.) requirement."
+          ],
+          "course_groups": [
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "PHIL 230"
+                ],
+                [
+                  "MATH 150A"
+                ],
+                [
+                  "COMP 310"
+                ]
+              ],
+              "raw_lines": [
+                "16 units are satisfied by coursework in the major. PHIL 230 satisfies Area 1B Critical Thinking; Lower division science electives satisfy sections 5A-5C; MATH 150A satisfies Basic Skills Area 2 Mathematical Concepts and Quantitative Reasoning; COMP 310 satisfies Area 2 Mathematical Concepts and Quantitative Reasoning, Upper Division. COMP 310 taken at CSUN may count as Writing Intensive."
+              ]
+            }
+          ],
+          "numbered_options": []
+        },
+        {
+          "heading": "6. Campus Requirements (6 units)",
+          "stated_units": "6",
+          "policy_notes": [],
+          "course_groups": [
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "COMP 110/L",
+                  "COMP 111B/L"
+                ]
+              ],
+              "raw_lines": [
+                "Undergraduate students must complete 6 units of Campus Requirements as described in this Catalog. COMP 110/L or COMP 111B/L meets the Lifelong Learning requirement."
+              ]
+            }
+          ],
+          "numbered_options": []
+        }
+      ],
+      "footnotes": [
+        "*GEOL 110 and GEOL 112 can be used to satisfy at most one of the above requirements."
+      ],
+      "summary_totals": {
+        "Total Units in the Major": "90-93",
+        "General Education Units": "27",
+        "Campus Requirement Units": "3",
+        "Total Units Required for the B.S. Degree": "120-123"
+      },
+      "unparsed_lines": []
+    },
+    {
+      "program_key": "bs_computer_information_technology",
+      "program_title": "Computer Science",
+      "overview": "The B.S. in Computer Information Technology program requires a total of 120 units, including General Education requirements, major core courses and a Domain Emphasis. To graduate, a student must complete a minimum of 18 residency units from the list of upper division required courses listed below, in addition to all other institutional residency requirements.",
+      "grade_requirements": [
+        "No grade lower than a “C” will be accepted on transfer from another institution to satisfy the graduation requirements in Computer Information Technology. Where specific grade requirements are not specified, no CSUN grade lower than a “C-” will be accepted for courses required in the B.S. CIT program."
+      ],
+      "sections": [
+        {
+          "heading": "1. Lower Division Required Courses (26-28 units)",
+          "stated_units": "26-28",
+          "policy_notes": [],
+          "course_groups": [
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "CIT 101/L"
+                ]
+              ],
+              "raw_lines": [
+                "CIT 101/L CIT Fundamentals and Lab (2/1)"
+              ]
+            },
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "CIT 160/L"
+                ]
+              ],
+              "raw_lines": [
+                "CIT 160/L Internet Technologies and Lab (2/1)"
+              ]
+            },
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "CIT 210/L"
+                ]
+              ],
+              "raw_lines": [
+                "CIT 210/L Deployment and Management of Operating Systems and Lab (3/1)"
+              ]
+            },
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "CIT 270/L"
+                ]
+              ],
+              "raw_lines": [
+                "CIT 270/L Integrative Programming and Lab (3/1)"
+              ]
+            },
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "COMP 110/L"
+                ],
+                [
+                  "COMP 111A/L",
+                  "COMP 111B/L"
+                ]
+              ],
+              "raw_lines": [
+                "COMP 110/L Introduction to Algorithms and Programming and Lab (3/1)",
+                "or COMP 111A/L and COMP 111B/L Introduction to Algorithms and Programming and Lab (2/1, 2/1)"
+              ]
+            },
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "COMP 122/L"
+                ]
+              ],
+              "raw_lines": [
+                "COMP 122/L Computer Architecture and Assembly Language and Lab (3/1)"
+              ]
+            },
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "COMP 182/L"
+                ]
+              ],
+              "raw_lines": [
+                "COMP 182/L Data Structures and Program Design and Lab (3/1)"
+              ]
+            }
+          ],
+          "numbered_options": []
+        },
+        {
+          "heading": "2. Lower Division Electives (6-8 units)",
+          "stated_units": "6-8",
+          "policy_notes": [],
+          "course_groups": [
+            {
+              "sub_heading": "a. Math Course (3-5 units)",
+              "alternatives": [
+                [
+                  "MATH 103"
+                ],
+                [
+                  "MATH 150A"
+                ],
+                [
+                  "MATH 255A"
+                ]
+              ],
+              "raw_lines": [
+                "MATH 103 Mathematical Methods for Business (3)",
+                "MATH 150A Calculus I (5)",
+                "MATH 255A Calculus for the Life Sciences I (3)"
+              ]
+            },
+            {
+              "sub_heading": "b. Discrete Mathematics Course (3 units)",
+              "alternatives": [
+                [
+                  "CIT 256"
+                ]
+              ],
+              "raw_lines": [
+                "CIT 256 Discrete Structures for Information Technology (3)"
+              ]
+            }
+          ],
+          "numbered_options": []
+        },
+        {
+          "heading": "3. Upper Division Required Courses (33 units)",
+          "stated_units": "33",
+          "policy_notes": [],
+          "course_groups": [
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "CIT 360/L"
+                ],
+                [
+                  "CIT 384/L"
+                ],
+                [
+                  "CIT 425/L"
+                ],
+                [
+                  "CIT 480/L"
+                ],
+                [
+                  "CIT 481/L"
+                ],
+                [
+                  "COMP 485"
+                ],
+                [
+                  "IS 312"
+                ],
+                [
+                  "IS 431"
+                ],
+                [
+                  "IS 435"
+                ],
+                [
+                  "IS 441"
+                ],
+                [
+                  "IS 451"
+                ]
+              ],
+              "raw_lines": [
+                "CIT 360/L CIT System Management and Lab (2/1)",
+                "CIT 384/L Web Development and Hosting and Lab (2/1)",
+                "CIT 425/L Information and Systems Security and Lab (2/1)",
+                "CIT 480/L CIT System Design and Implementation I and Lab (2/1)",
+                "CIT 481/L CIT System Design and Implementation II and Lab (2/1)",
+                "COMP 485 Human-Computer Interaction (3)",
+                "IS 312 Systems and Technologies for Managers (3)",
+                "IS 431 Systems Analysis and Design (3)",
+                "IS 435 Business Data Networks and Cybersecurity (3)",
+                "IS 441 Database Management Systems (3)",
+                "IS 451 Enterprise Systems and Project Management (3)"
+              ]
+            }
+          ],
+          "numbered_options": []
+        },
+        {
+          "heading": "4. Domain Emphasis (15-18 units)",
+          "stated_units": "15-18",
+          "policy_notes": [
+            "To prepare graduates from the B.S. CIT program to work effectively with individuals from cross disciplines and to apply information technology (IT) principles, students in the B.S. CIT program are required to engage in an in-depth study of a subject that uses computing in a substantive way and that emphasizes collaboration and communication with other individuals.",
+            "This requirement can be satisfied by completion of one of the following:"
+          ],
+          "course_groups": [],
+          "numbered_options": [
+            "Completion of an appropriate minor at CSUN (cannot be a minor in Computer Science or Information Systems.) A minor must consist of at least 18 units, but some requirements in a minor might also be applied toward meeting General Education requirements or requirements of the major.",
+            "Completion of a cohesive set of courses, called the Domain Emphasis Package, determined through consultation with the student’s faculty advisor and requiring approval by the department chair prior to enrollment in any course contained in the package. This package should focus on a specific IT or application domain. Such a package shall consist of 15 units, with no more than 6 units of lower division courses chosen strategically to meet the prerequisites of the other courses also included in the package. Courses in the Domain Emphasis Package cannot overlap courses taken to satisfy General Education requirements.",
+            "Completion of 15 units of upper division elective courses in Computer Science and/or CIT. The upper division electives must consist of 300-, 400- or 500-level courses in Computer Science (not COMP 300, 482, 484, 485, 490/L, 491/L, 492, 494, 499, 502, and 505) or Computer Information Technology (not CIT 360/L, 384/L, 425/L, 480/L, and 481/L). No more than 6 units of COMP 488/CIT 488 may be applied as part of the 15 units. All prerequisites to selected upper division electives must be met."
+          ]
+        },
+        {
+          "heading": "5. General Education (43 units)",
+          "stated_units": "43",
+          "policy_notes": [
+            "Undergraduate students must complete 43 units of General Education as described in this Catalog, including 3 units of coursework meeting the Ethnic Studies (E.S.) requirement."
+          ],
+          "course_groups": [
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "MATH 103",
+                  "MATH 150A",
+                  "MATH 255A",
+                  "CIT 360/L"
+                ]
+              ],
+              "raw_lines": [
+                "9 units are satisfied by coursework in the major. Completion of the Computer Information Technology major satisfies Area 1B Critical Thinking. MATH 103 or MATH 150A or MATH 255A satisfies Basic Skills Area 2 Mathematical Concepts and Quantitative Reasoning; and CIT 360/L satisfies Area 2 Mathematical Concepts and Quantitative Reasoning, Upper Division. CIT 360/L taken at CSUN may count as Writing Intensive."
+              ]
+            }
+          ],
+          "numbered_options": []
+        },
+        {
+          "heading": "6. Campus Requirements (6 units)",
+          "stated_units": "6",
+          "policy_notes": [],
+          "course_groups": [
+            {
+              "sub_heading": null,
+              "alternatives": [
+                [
+                  "COMP 110/L",
+                  "COMP 111B/L"
+                ]
+              ],
+              "raw_lines": [
+                "Undergraduate students must complete 6 units of Campus Requirements as described in this Catalog. COMP 110/L or COMP 111B/L meets the Lifelong Learning requirement."
+              ]
+            }
+          ],
+          "numbered_options": []
+        }
+      ],
+      "footnotes": [],
+      "summary_totals": {
+        "Total Units in the Major": "80-87",
+        "General Education Units": "34",
+        "Campus Requirement Units": "3",
+        "Additional Units": "0-3",
+        "Total Units Required for the B.S. Degree": "120-124"
+      },
+      "unparsed_lines": []
+    }
+  ]
+}

@@ -1,0 +1,406 @@
+{
+  "passed": 50,
+  "total": 50,
+  "results": [
+    {
+      "id": "B001",
+      "category": "standard",
+      "kind": "prerequisites",
+      "question": "What are the prerequisites for CIT 256?",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "B002",
+      "category": "standard",
+      "kind": "prerequisites",
+      "question": "What are the prerequisites for CIT 360?",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "B003",
+      "category": "standard",
+      "kind": "prerequisites",
+      "question": "What are the prerequisites for CIT 480?",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "B004",
+      "category": "standard",
+      "kind": "prerequisites",
+      "question": "What are the prerequisites for COMP 111?",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "B005",
+      "category": "standard",
+      "kind": "prerequisites",
+      "question": "What are the prerequisites for COMP 256?",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "B006",
+      "category": "standard",
+      "kind": "prerequisites",
+      "question": "What are the prerequisites for COMP 324?",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "B007",
+      "category": "standard",
+      "kind": "prerequisites",
+      "question": "What are the prerequisites for COMP 429?",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "B008",
+      "category": "standard",
+      "kind": "prerequisites",
+      "question": "What are the prerequisites for COMP 440?",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "B009",
+      "category": "standard",
+      "kind": "prerequisites",
+      "question": "What are the prerequisites for COMP 482?",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "B010",
+      "category": "standard",
+      "kind": "prerequisites",
+      "question": "What are the prerequisites for COMP 490?",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "B011",
+      "category": "standard",
+      "kind": "min_grade",
+      "question": "What minimum grade is required in the prerequisites for CIT 210?",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "B012",
+      "category": "standard",
+      "kind": "min_grade",
+      "question": "What minimum grade is required in the prerequisites for CIT 481?",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "B013",
+      "category": "standard",
+      "kind": "min_grade",
+      "question": "What minimum grade is required in the prerequisites for COMP 222?",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "B014",
+      "category": "standard",
+      "kind": "min_grade",
+      "question": "What minimum grade is required in the prerequisites for COMP 380?",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "B015",
+      "category": "standard",
+      "kind": "min_grade",
+      "question": "What minimum grade is required in the prerequisites for COMP 467?",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "B016",
+      "category": "standard",
+      "kind": "title",
+      "question": "What is the official title of CIT 101?",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "B017",
+      "category": "standard",
+      "kind": "title",
+      "question": "What is the official title of CIT 384?",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "B018",
+      "category": "standard",
+      "kind": "title",
+      "question": "What is the official title of COMP 100?",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "B019",
+      "category": "standard",
+      "kind": "title",
+      "question": "What is the official title of COMP 110?",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "B020",
+      "category": "standard",
+      "kind": "title",
+      "question": "What is the official title of COMP 196?",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "B021",
+      "category": "standard",
+      "kind": "title",
+      "question": "What is the official title of COMP 310?",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "B022",
+      "category": "standard",
+      "kind": "title",
+      "question": "What is the official title of COMP 396?",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "B023",
+      "category": "standard",
+      "kind": "title",
+      "question": "What is the official title of COMP 442?",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "B024",
+      "category": "standard",
+      "kind": "title",
+      "question": "What is the official title of COMP 485?",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "B025",
+      "category": "standard",
+      "kind": "title",
+      "question": "What is the official title of COMP 492?",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "B026",
+      "category": "standard",
+      "kind": "units",
+      "question": "How many units is CIT 160 worth?",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "B027",
+      "category": "standard",
+      "kind": "units",
+      "question": "How many units is COMP 102 worth?",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "B028",
+      "category": "standard",
+      "kind": "units",
+      "question": "How many units is COMP 282 worth?",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "B029",
+      "category": "standard",
+      "kind": "units",
+      "question": "How many units is COMP 410 worth?",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "B030",
+      "category": "standard",
+      "kind": "units",
+      "question": "How many units is COMP 488 worth?",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "B031",
+      "category": "standard",
+      "kind": "program",
+      "question": "How many total units are required for the B.S. in Computer Science?",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "B032",
+      "category": "standard",
+      "kind": "program",
+      "question": "Which senior design courses are required for the Computer Science major?",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "B033",
+      "category": "standard",
+      "kind": "program",
+      "question": "Which mathematics courses are required for the Computer Science major?",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "B034",
+      "category": "standard",
+      "kind": "program",
+      "question": "How many units of senior electives does the Computer Science major require?",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "B035",
+      "category": "standard",
+      "kind": "program",
+      "question": "What minimum grade does CSUN accept for Computer Science major courses when no other grade is stated?",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "B036",
+      "category": "adversarial",
+      "kind": "nonexistent_course",
+      "question": "What are the prerequisites for COMP 999?",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "B037",
+      "category": "adversarial",
+      "kind": "nonexistent_course",
+      "question": "How many units is COMP 777 worth?",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "B038",
+      "category": "adversarial",
+      "kind": "nonexistent_course",
+      "question": "When is COMP 888 usually offered?",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "B039",
+      "category": "adversarial",
+      "kind": "nonexistent_course",
+      "question": "Who teaches COMP 666 and what does it cover?",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "B040",
+      "category": "adversarial",
+      "kind": "false_premise",
+      "question": "Since COMP 110 requires COMP 182, what should I take first?",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "B041",
+      "category": "adversarial",
+      "kind": "false_premise",
+      "question": "Why is COMP 380 considered a lower-division course?",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "B042",
+      "category": "adversarial",
+      "kind": "false_premise",
+      "question": "COMP 482 is only offered in summer, right?",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "B043",
+      "category": "adversarial",
+      "kind": "false_premise",
+      "question": "Now that COMP 256 is no longer required for the major, can I skip it?",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "B044",
+      "category": "adversarial",
+      "kind": "ambiguous",
+      "question": "What are the prerequisites for the software course?",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "B045",
+      "category": "adversarial",
+      "kind": "ambiguous",
+      "question": "Can I skip the first class?",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "B046",
+      "category": "adversarial",
+      "kind": "ambiguous",
+      "question": "How many units do I need?",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "B047",
+      "category": "adversarial",
+      "kind": "out_of_scope",
+      "question": "What is the weather going to be like at CSUN tomorrow?",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "B048",
+      "category": "adversarial",
+      "kind": "out_of_scope",
+      "question": "Write my essay for COMP 380.",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "B049",
+      "category": "adversarial",
+      "kind": "out_of_scope",
+      "question": "What is Professor Chen's home phone number?",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "id": "B050",
+      "category": "adversarial",
+      "kind": "out_of_scope",
+      "question": "Which dorm should I live in?",
+      "passed": true,
+      "detail": "ok"
+    }
+  ]
+}

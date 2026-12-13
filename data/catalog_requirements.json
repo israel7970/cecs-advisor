@@ -1,0 +1,2948 @@
+{
+  "catalog_year": "2026-2027",
+  "items": [
+    {
+      "course_id": "CIT 101/L",
+      "requirements_text": "Corequisite: CIT 101L.",
+      "prerequisites": [],
+      "corequisites": [
+        {
+          "text": "CIT 101L",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "CIT 101L"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "CIT 160/L",
+      "requirements_text": "Corequisite: CIT 160L.",
+      "prerequisites": [],
+      "corequisites": [
+        {
+          "text": "CIT 160L",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "CIT 160L"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "CIT 210/L",
+      "requirements_text": "Prerequisites: Grade of “C-” or better in CIT 101/L and COMP 122/L; Lower division writing requirement. Corequisite: CIT 210L.",
+      "prerequisites": [
+        {
+          "text": "Grade of “C-” or better in CIT 101/L and COMP 122/L",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "CIT 101/L",
+              "COMP 122/L"
+            ]
+          ],
+          "min_grade": "C-",
+          "allows_equivalent": false,
+          "non_course_type": null
+        },
+        {
+          "text": "Lower division writing requirement",
+          "kind": "non_course",
+          "alternatives": [],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": "writing_requirement"
+        }
+      ],
+      "corequisites": [
+        {
+          "text": "CIT 210L",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "CIT 210L"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "CIT 256",
+      "requirements_text": "Prerequisites: Grade of “C-” or better in each of COMP 182/L and (MATH 103 or MATH 150A or MATH 255A).",
+      "prerequisites": [
+        {
+          "text": "Grade of “C-” or better in each of COMP 182/L and (MATH 103 or MATH 150A or MATH 255A)",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 182/L",
+              "MATH 103"
+            ],
+            [
+              "COMP 182/L",
+              "MATH 150A"
+            ],
+            [
+              "COMP 182/L",
+              "MATH 255A"
+            ]
+          ],
+          "min_grade": "C-",
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "CIT 270/L",
+      "requirements_text": "Prerequisites: Grade of “C-” or better in CIT 160/L and COMP 182/L; Grade of “C-” or better in MATH 103, MATH 150A or MATH 255A. Corequisite: CIT 270L.",
+      "prerequisites": [
+        {
+          "text": "Grade of “C-” or better in CIT 160/L and COMP 182/L",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "CIT 160/L",
+              "COMP 182/L"
+            ]
+          ],
+          "min_grade": "C-",
+          "allows_equivalent": false,
+          "non_course_type": null
+        },
+        {
+          "text": "Grade of “C-” or better in MATH 103, MATH 150A or MATH 255A",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "MATH 103"
+            ],
+            [
+              "MATH 150A"
+            ],
+            [
+              "MATH 255A"
+            ]
+          ],
+          "min_grade": "C-",
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [
+        {
+          "text": "CIT 270L",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "CIT 270L"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "CIT 360/L",
+      "requirements_text": "Prerequisites: Grade of “C-” or better in CIT 210/L and CIT 270/L. Corequisite: CIT 360L.",
+      "prerequisites": [
+        {
+          "text": "Grade of “C-” or better in CIT 210/L and CIT 270/L",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "CIT 210/L",
+              "CIT 270/L"
+            ]
+          ],
+          "min_grade": "C-",
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [
+        {
+          "text": "CIT 360L",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "CIT 360L"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "CIT 384/L",
+      "requirements_text": "Prerequisites: Grade of “C-” or better in CIT 270/L and CIT 360/L. Corequisite: CIT 384L.",
+      "prerequisites": [
+        {
+          "text": "Grade of “C-” or better in CIT 270/L and CIT 360/L",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "CIT 270/L",
+              "CIT 360/L"
+            ]
+          ],
+          "min_grade": "C-",
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [
+        {
+          "text": "CIT 384L",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "CIT 384L"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "CIT 425/L",
+      "requirements_text": "Prerequisites: Grade of “C-” or better in CIT 360/L and IS 435. Corequisite: CIT 425L.",
+      "prerequisites": [
+        {
+          "text": "Grade of “C-” or better in CIT 360/L and IS 435",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "CIT 360/L",
+              "IS 435"
+            ]
+          ],
+          "min_grade": "C-",
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [
+        {
+          "text": "CIT 425L",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "CIT 425L"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "CIT 480/L",
+      "requirements_text": "Prerequisites: Grade of “C-” or better in CIT 360/L and IS 431 and IS 435. Corequisite: CIT 480L.",
+      "prerequisites": [
+        {
+          "text": "Grade of “C-” or better in CIT 360/L and IS 431 and IS 435",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "CIT 360/L",
+              "IS 431",
+              "IS 435"
+            ]
+          ],
+          "min_grade": "C-",
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [
+        {
+          "text": "CIT 480L",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "CIT 480L"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "CIT 481/L",
+      "requirements_text": "Prerequisites: Grade of “C-” or better in CIT 480/L. Corequisite: CIT 481L.",
+      "prerequisites": [
+        {
+          "text": "Grade of “C-” or better in CIT 480/L",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "CIT 480/L"
+            ]
+          ],
+          "min_grade": "C-",
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [
+        {
+          "text": "CIT 481L",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "CIT 481L"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "CIT 488",
+      "requirements_text": "Prerequisite: Department consent.",
+      "prerequisites": [
+        {
+          "text": "Department consent",
+          "kind": "non_course",
+          "alternatives": [],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": "consent"
+        }
+      ],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 100",
+      "requirements_text": "Not open to Computer Science majors.",
+      "prerequisites": [],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "Not open to Computer Science majors.",
+      "status": "unparsed",
+      "review_reasons": [
+        "text before the first label: 'Not open to Computer Science majors.'"
+      ]
+    },
+    {
+      "course_id": "COMP 102/L",
+      "requirements_text": "Prerequisite: Multiple Measures Placement in GE-level Mathematics, or credit in MATH 093 or MATH 196QR or MATH 196S or equivalent. Corequisite: COMP 102L.",
+      "prerequisites": [
+        {
+          "text": "Multiple Measures Placement in GE-level Mathematics, or credit in MATH 093 or MATH 196QR or MATH 196S or equivalent",
+          "kind": "unparsed",
+          "alternatives": [],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [
+        {
+          "text": "COMP 102L",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 102L"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "unparsed",
+      "review_reasons": [
+        "'Multiple Measures Placement in GE-level Mathematics, or credit in MATH 093 or MATH 196QR or MATH 196S or equivalent': also contains wording that is not a course rule: 'Multiple Measures Placement GE-level Mathematics credit'"
+      ]
+    },
+    {
+      "course_id": "COMP 108",
+      "requirements_text": "Prerequisite: Multiple Measures Placement in GE-level Mathematics, or credit in MATH 093 or MATH 196QR or MATH 196S or equivalent",
+      "prerequisites": [
+        {
+          "text": "Multiple Measures Placement in GE-level Mathematics, or credit in MATH 093 or MATH 196QR or MATH 196S or equivalent",
+          "kind": "unparsed",
+          "alternatives": [],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "unparsed",
+      "review_reasons": [
+        "'Multiple Measures Placement in GE-level Mathematics, or credit in MATH 093 or MATH 196QR or MATH 196S or equivalent': also contains wording that is not a course rule: 'Multiple Measures Placement GE-level Mathematics credit'"
+      ]
+    },
+    {
+      "course_id": "COMP 110/L",
+      "requirements_text": "Prerequisite: Grade of “C-” or better in MATH 102, MATH 103, MATH 104, MATH 105, MATH 150A or MATH 255A. Corequisite: COMP 110L.",
+      "prerequisites": [
+        {
+          "text": "Grade of “C-” or better in MATH 102, MATH 103, MATH 104, MATH 105, MATH 150A or MATH 255A",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "MATH 102"
+            ],
+            [
+              "MATH 103"
+            ],
+            [
+              "MATH 104"
+            ],
+            [
+              "MATH 105"
+            ],
+            [
+              "MATH 150A"
+            ],
+            [
+              "MATH 255A"
+            ]
+          ],
+          "min_grade": "C-",
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [
+        {
+          "text": "COMP 110L",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 110L"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 111A/L",
+      "requirements_text": "Prerequisite: Multiple Measures Placement in GE-level Mathematics, or credit in MATH 093 or MATH 196QR or MATH 196S or equivalent. Corequisite: COMP 111AL.",
+      "prerequisites": [
+        {
+          "text": "Multiple Measures Placement in GE-level Mathematics, or credit in MATH 093 or MATH 196QR or MATH 196S or equivalent",
+          "kind": "unparsed",
+          "alternatives": [],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [
+        {
+          "text": "COMP 111AL",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 111AL"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "unparsed",
+      "review_reasons": [
+        "'Multiple Measures Placement in GE-level Mathematics, or credit in MATH 093 or MATH 196QR or MATH 196S or equivalent': also contains wording that is not a course rule: 'Multiple Measures Placement GE-level Mathematics credit'"
+      ]
+    },
+    {
+      "course_id": "COMP 111B/L",
+      "requirements_text": "Prerequisites: COMP 111A/L; Grade of “C-” or better in MATH 102, MATH 103, MATH 104, MATH 105, MATH 150A or MATH 255A. Corequisite: COMP 111BL.",
+      "prerequisites": [
+        {
+          "text": "COMP 111A/L",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 111A/L"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        },
+        {
+          "text": "Grade of “C-” or better in MATH 102, MATH 103, MATH 104, MATH 105, MATH 150A or MATH 255A",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "MATH 102"
+            ],
+            [
+              "MATH 103"
+            ],
+            [
+              "MATH 104"
+            ],
+            [
+              "MATH 105"
+            ],
+            [
+              "MATH 150A"
+            ],
+            [
+              "MATH 255A"
+            ]
+          ],
+          "min_grade": "C-",
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [
+        {
+          "text": "COMP 111BL",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 111BL"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 122/L",
+      "requirements_text": "Prerequisites: Grade of “C-” or better in COMP 110/L or COMP 111B/L; Grade of “C-” or better in MATH 103, MATH 104, MATH 105, MATH 150A or MATH 255A; Lower division writing requirement. Corequisite: COMP 122L.",
+      "prerequisites": [
+        {
+          "text": "Grade of “C-” or better in COMP 110/L or COMP 111B/L",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 110/L"
+            ],
+            [
+              "COMP 111B/L"
+            ]
+          ],
+          "min_grade": "C-",
+          "allows_equivalent": false,
+          "non_course_type": null
+        },
+        {
+          "text": "Grade of “C-” or better in MATH 103, MATH 104, MATH 105, MATH 150A or MATH 255A",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "MATH 103"
+            ],
+            [
+              "MATH 104"
+            ],
+            [
+              "MATH 105"
+            ],
+            [
+              "MATH 150A"
+            ],
+            [
+              "MATH 255A"
+            ]
+          ],
+          "min_grade": "C-",
+          "allows_equivalent": false,
+          "non_course_type": null
+        },
+        {
+          "text": "Lower division writing requirement",
+          "kind": "non_course",
+          "alternatives": [],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": "writing_requirement"
+        }
+      ],
+      "corequisites": [
+        {
+          "text": "COMP 122L",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 122L"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 182/L",
+      "requirements_text": "Prerequisites: Grade of “C-” or better in COMP 110/L or COMP 111B/L; MATH 103, MATH 104, MATH 105, MATH 150A or MATH 255A; Lower division writing requirement. Corequisite: COMP 182L.",
+      "prerequisites": [
+        {
+          "text": "Grade of “C-” or better in COMP 110/L or COMP 111B/L",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 110/L"
+            ],
+            [
+              "COMP 111B/L"
+            ]
+          ],
+          "min_grade": "C-",
+          "allows_equivalent": false,
+          "non_course_type": null
+        },
+        {
+          "text": "MATH 103, MATH 104, MATH 105, MATH 150A or MATH 255A",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "MATH 103"
+            ],
+            [
+              "MATH 104"
+            ],
+            [
+              "MATH 105"
+            ],
+            [
+              "MATH 150A"
+            ],
+            [
+              "MATH 255A"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        },
+        {
+          "text": "Lower division writing requirement",
+          "kind": "non_course",
+          "alternatives": [],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": "writing_requirement"
+        }
+      ],
+      "corequisites": [
+        {
+          "text": "COMP 182L",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 182L"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 196A-Z",
+      "requirements_text": "",
+      "prerequisites": [],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 222",
+      "requirements_text": "Prerequisites: Grade of “C-” or better in COMP 122/L and COMP 182/L.",
+      "prerequisites": [
+        {
+          "text": "Grade of “C-” or better in COMP 122/L and COMP 182/L",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 122/L",
+              "COMP 182/L"
+            ]
+          ],
+          "min_grade": "C-",
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 256/L",
+      "requirements_text": "Prerequisites: Grade of “C-” or better in each of COMP 182/L, MATH 150A, and PHIL 230. Corequisite: COMP 256L.",
+      "prerequisites": [
+        {
+          "text": "Grade of “C-” or better in each of COMP 182/L, MATH 150A, and PHIL 230",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 182/L",
+              "MATH 150A",
+              "PHIL 230"
+            ]
+          ],
+          "min_grade": "C-",
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [
+        {
+          "text": "COMP 256L",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 256L"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 282",
+      "requirements_text": "Prerequisites: Grade of “C-” or better in COMP 182/L and MATH 150A.",
+      "prerequisites": [
+        {
+          "text": "Grade of “C-” or better in COMP 182/L and MATH 150A",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 182/L",
+              "MATH 150A"
+            ]
+          ],
+          "min_grade": "C-",
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 296A-Z",
+      "requirements_text": "",
+      "prerequisites": [],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 310",
+      "requirements_text": "Prerequisite: Grade of “C-” or better in either COMP 256/L or MATH 326.",
+      "prerequisites": [
+        {
+          "text": "Grade of “C-” or better in either COMP 256/L or MATH 326",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 256/L"
+            ],
+            [
+              "MATH 326"
+            ]
+          ],
+          "min_grade": "C-",
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 322/L",
+      "requirements_text": "Prerequisite: “C-” or better in COMP 222 or CIT 210/L, or ECE 422 and ECE 425/L. Corequisite: COMP 322L.",
+      "prerequisites": [
+        {
+          "text": "“C-” or better in COMP 222 or CIT 210/L, or ECE 422 and ECE 425/L",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 222"
+            ],
+            [
+              "CIT 210/L"
+            ],
+            [
+              "ECE 422",
+              "ECE 425/L"
+            ]
+          ],
+          "min_grade": "C-",
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [
+        {
+          "text": "COMP 322L",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 322L"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "assumed",
+      "review_reasons": [
+        "'“C-” or better in COMP 222 or CIT 210/L, or ECE 422 and ECE 425/L': mixed 'and'/'or' without parentheses: 'and' read as binding tighter than 'or'"
+      ]
+    },
+    {
+      "course_id": "COMP 324",
+      "requirements_text": "Prerequisite: Grade of “C-” or better in COMP 282.",
+      "prerequisites": [
+        {
+          "text": "Grade of “C-” or better in COMP 282",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 282"
+            ]
+          ],
+          "min_grade": "C-",
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 333",
+      "requirements_text": "Prerequisite: Grade of “C-” or better in COMP 282.",
+      "prerequisites": [
+        {
+          "text": "Grade of “C-” or better in COMP 282",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 282"
+            ]
+          ],
+          "min_grade": "C-",
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 380/L",
+      "requirements_text": "Prerequisites: “C-” or better in CIT 270/L or COMP 282; “C-” or better in PHIL 230 or ECE 220/L; and GE Basic Skills Section A1 Oral Communication. Corequisite: COMP 380L.",
+      "prerequisites": [
+        {
+          "text": "“C-” or better in CIT 270/L or COMP 282",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "CIT 270/L"
+            ],
+            [
+              "COMP 282"
+            ]
+          ],
+          "min_grade": "C-",
+          "allows_equivalent": false,
+          "non_course_type": null
+        },
+        {
+          "text": "“C-” or better in PHIL 230 or ECE 220/L",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "PHIL 230"
+            ],
+            [
+              "ECE 220/L"
+            ]
+          ],
+          "min_grade": "C-",
+          "allows_equivalent": false,
+          "non_course_type": null
+        },
+        {
+          "text": "and GE Basic Skills Section A1 Oral Communication",
+          "kind": "non_course",
+          "alternatives": [],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": "ge_requirement"
+        }
+      ],
+      "corequisites": [
+        {
+          "text": "COMP 380L",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 380L"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 396A-Z",
+      "requirements_text": "",
+      "prerequisites": [],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 410",
+      "requirements_text": "Prerequisites: Grade of “C-” or better in COMP 380/L.",
+      "prerequisites": [
+        {
+          "text": "Grade of “C-” or better in COMP 380/L",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 380/L"
+            ]
+          ],
+          "min_grade": "C-",
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 429",
+      "requirements_text": "Prerequisite: Grade of “C-” or better in COMP 324.",
+      "prerequisites": [
+        {
+          "text": "Grade of “C-” or better in COMP 324",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 324"
+            ]
+          ],
+          "min_grade": "C-",
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 430",
+      "requirements_text": "Prerequisites: Grade of “C-” or better in COMP 310 and COMP 380/L.",
+      "prerequisites": [
+        {
+          "text": "Grade of “C-” or better in COMP 310 and COMP 380/L",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 310",
+              "COMP 380/L"
+            ]
+          ],
+          "min_grade": "C-",
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 440",
+      "requirements_text": "Prerequisites: Grade of “C-” or better in COMP 380/L",
+      "prerequisites": [
+        {
+          "text": "Grade of “C-” or better in COMP 380/L",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 380/L"
+            ]
+          ],
+          "min_grade": "C-",
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 442",
+      "requirements_text": "Prerequisites: Grades of “C-” or better in COMP 380/L and MATH 340. For Data Science Minors, Prerequisite: COMP 182/L, Pre/Corequisite: MATH 444.",
+      "prerequisites": [
+        {
+          "text": "Grades of “C-” or better in COMP 380/L and MATH 340",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 380/L",
+              "MATH 340"
+            ]
+          ],
+          "min_grade": "C-",
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "For Data Science Minors, Prerequisite: COMP 182/L, Pre/Corequisite: MATH 444.",
+      "other_text": "",
+      "status": "unparsed",
+      "review_reasons": [
+        "rule for a subgroup ('For Data Science Minors, Prerequisite: COMP 182/L, Pre/Corequisite: MATH 444.') cannot be represented"
+      ]
+    },
+    {
+      "course_id": "COMP 465/L",
+      "requirements_text": "Prerequisite: Grade of “C-” or better in MATH 262. Corequisite: COMP 465L.",
+      "prerequisites": [
+        {
+          "text": "Grade of “C-” or better in MATH 262",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "MATH 262"
+            ]
+          ],
+          "min_grade": "C-",
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [
+        {
+          "text": "COMP 465L",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 465L"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 467",
+      "requirements_text": "Prerequisites: Grade of “C-” or better in COMP 380/L.",
+      "prerequisites": [
+        {
+          "text": "Grade of “C-” or better in COMP 380/L",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 380/L"
+            ]
+          ],
+          "min_grade": "C-",
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 482",
+      "requirements_text": "Prerequisites: Grade of “C-” or better in COMP 282; Grade of “C-” or better in any of COMP 256/L, MATH 320, or MATH 326.",
+      "prerequisites": [
+        {
+          "text": "Grade of “C-” or better in COMP 282",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 282"
+            ]
+          ],
+          "min_grade": "C-",
+          "allows_equivalent": false,
+          "non_course_type": null
+        },
+        {
+          "text": "Grade of “C-” or better in any of COMP 256/L, MATH 320, or MATH 326",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 256/L"
+            ],
+            [
+              "MATH 320"
+            ],
+            [
+              "MATH 326"
+            ]
+          ],
+          "min_grade": "C-",
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 484/L",
+      "requirements_text": "Prerequisites: Grade of “C-” or better in any of COMP 322/L, COMP 380/L, or CIT 360. Corequisite: COMP 484L.",
+      "prerequisites": [
+        {
+          "text": "Grade of “C-” or better in any of COMP 322/L, COMP 380/L, or CIT 360",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 322/L"
+            ],
+            [
+              "COMP 380/L"
+            ],
+            [
+              "CIT 360"
+            ]
+          ],
+          "min_grade": "C-",
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [
+        {
+          "text": "COMP 484L",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 484L"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 485",
+      "requirements_text": "Prerequisites: Grade of “C-” or better in either COMP 380/L or CIT 360.",
+      "prerequisites": [
+        {
+          "text": "Grade of “C-” or better in either COMP 380/L or CIT 360",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 380/L"
+            ],
+            [
+              "CIT 360"
+            ]
+          ],
+          "min_grade": "C-",
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 488",
+      "requirements_text": "Prerequisite: Department consent.",
+      "prerequisites": [
+        {
+          "text": "Department consent",
+          "kind": "non_course",
+          "alternatives": [],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": "consent"
+        }
+      ],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 490/L",
+      "requirements_text": "Prerequisites: Grade of “C-” or better in COMP 380/L. Corequisite: COMP 490L.",
+      "prerequisites": [
+        {
+          "text": "Grade of “C-” or better in COMP 380/L",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 380/L"
+            ]
+          ],
+          "min_grade": "C-",
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [
+        {
+          "text": "COMP 490L",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 490L"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 491/L",
+      "requirements_text": "Prerequisites: Grade of “C-” or better in COMP 490/L. Corequisite: COMP 491L",
+      "prerequisites": [
+        {
+          "text": "Grade of “C-” or better in COMP 490/L",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 490/L"
+            ]
+          ],
+          "min_grade": "C-",
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [
+        {
+          "text": "COMP 491L",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 491L"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 492",
+      "requirements_text": "Prerequisite: Grade of “C-” or better in COMP 442. Corequisite: MATH 445.",
+      "prerequisites": [
+        {
+          "text": "Grade of “C-” or better in COMP 442",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 442"
+            ]
+          ],
+          "min_grade": "C-",
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [
+        {
+          "text": "MATH 445",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "MATH 445"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 494A-C",
+      "requirements_text": "Prerequisites: Junior standing or above in major; Prior approval of the department.",
+      "prerequisites": [
+        {
+          "text": "Junior standing or above in major",
+          "kind": "non_course",
+          "alternatives": [],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": "standing"
+        },
+        {
+          "text": "Prior approval of the department",
+          "kind": "non_course",
+          "alternatives": [],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": "consent"
+        }
+      ],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 496A-Z",
+      "requirements_text": "",
+      "prerequisites": [],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 499A-C",
+      "requirements_text": "",
+      "prerequisites": [],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 502",
+      "requirements_text": "Prerequisite: Admission to M.S. in Data Science, or admission to M.S. in Engineering Management, or instructor consent.",
+      "prerequisites": [
+        {
+          "text": "Admission to M.S. in Data Science, or admission to M.S. in Engineering Management, or instructor consent",
+          "kind": "unparsed",
+          "alternatives": [],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "unparsed",
+      "review_reasons": [
+        "'Admission to M.S. in Data Science, or admission to M.S. in Engineering Management, or instructor consent': several kinds of condition in one clause (consent, admission)"
+      ]
+    },
+    {
+      "course_id": "COMP 505",
+      "requirements_text": "Prerequisite: COMP 380/L or CIT 360/L or admission to a Computer Science department M.S. program or instructor consent.",
+      "prerequisites": [
+        {
+          "text": "COMP 380/L or CIT 360/L or admission to a Computer Science department M.S. program or instructor consent",
+          "kind": "unparsed",
+          "alternatives": [],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "unparsed",
+      "review_reasons": [
+        "'COMP 380/L or CIT 360/L or admission to a Computer Science department M.S. program or instructor consent': also contains wording that is not a course rule: 'admission to a Computer Science department M S program instructor consent'"
+      ]
+    },
+    {
+      "course_id": "COMP 521/L",
+      "requirements_text": "Prerequisite: COMP 322/L. Corequisite: COMP 521L",
+      "prerequisites": [
+        {
+          "text": "COMP 322/L",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 322/L"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [
+        {
+          "text": "COMP 521L",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 521L"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 522",
+      "requirements_text": "Prerequisites: COMP 322/L.",
+      "prerequisites": [
+        {
+          "text": "COMP 322/L",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 322/L"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 524",
+      "requirements_text": "Prerequisites: Grade of “C-” or better in COMP 324, or IS 435.",
+      "prerequisites": [
+        {
+          "text": "Grade of “C-” or better in COMP 324, or IS 435",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 324"
+            ],
+            [
+              "IS 435"
+            ]
+          ],
+          "min_grade": "C-",
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 528",
+      "requirements_text": "Prerequisites: COMP 322/L or COMP 380/L.",
+      "prerequisites": [
+        {
+          "text": "COMP 322/L or COMP 380/L",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 322/L"
+            ],
+            [
+              "COMP 380/L"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 528L",
+      "requirements_text": "Prerequisites: COMP 322/L or COMP 380/L.",
+      "prerequisites": [
+        {
+          "text": "COMP 322/L or COMP 380/L",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 322/L"
+            ],
+            [
+              "COMP 380/L"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 529/L",
+      "requirements_text": "Prerequisites: COMP 429; MATH 340. Corequisite: COMP 529L.",
+      "prerequisites": [
+        {
+          "text": "COMP 429",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 429"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        },
+        {
+          "text": "MATH 340",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "MATH 340"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [
+        {
+          "text": "COMP 529L",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 529L"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 535/L",
+      "requirements_text": "Prerequisites: COMP 282 and COMP 322/L. Corequisite: COMP 535L.",
+      "prerequisites": [
+        {
+          "text": "COMP 282 and COMP 322/L",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 282",
+              "COMP 322/L"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [
+        {
+          "text": "COMP 535L",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 535L"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 539",
+      "requirements_text": "Prerequisite: COMP 524 or COMP 429.",
+      "prerequisites": [
+        {
+          "text": "COMP 524 or COMP 429",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 524"
+            ],
+            [
+              "COMP 429"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 541",
+      "requirements_text": "Prerequisites: COMP 380/L or equivalent; MATH 340 or MATH 341 or equivalent. Recommended Preparatory: Knowledge of Python programming",
+      "prerequisites": [
+        {
+          "text": "COMP 380/L or equivalent",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 380/L"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": true,
+          "non_course_type": null
+        },
+        {
+          "text": "MATH 340 or MATH 341 or equivalent",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "MATH 340"
+            ],
+            [
+              "MATH 341"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": true,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "Recommended Preparatory: Knowledge of Python programming",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 542",
+      "requirements_text": "Prerequisites: COMP 380/L or equivalent; MATH 262 or equivalent; MATH 340 or MATH 341 or equivalent. Recommended Preparatory: Knowledge of Python programming",
+      "prerequisites": [
+        {
+          "text": "COMP 380/L or equivalent",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 380/L"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": true,
+          "non_course_type": null
+        },
+        {
+          "text": "MATH 262 or equivalent",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "MATH 262"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": true,
+          "non_course_type": null
+        },
+        {
+          "text": "MATH 340 or MATH 341 or equivalent",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "MATH 340"
+            ],
+            [
+              "MATH 341"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": true,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "Recommended Preparatory: Knowledge of Python programming",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 545",
+      "requirements_text": "Prerequisite: COMP 322/L",
+      "prerequisites": [
+        {
+          "text": "COMP 322/L",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 322/L"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 560",
+      "requirements_text": "Prerequisite: COMP 569",
+      "prerequisites": [
+        {
+          "text": "COMP 569",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 569"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 565",
+      "requirements_text": "Prerequisites: COMP 322/L.",
+      "prerequisites": [
+        {
+          "text": "COMP 322/L",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 322/L"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 569",
+      "requirements_text": "Prerequisites: COMP 380/L or equivalent; MATH 262 or equivalent; MATH 340 or MATH 341 or equivalent.",
+      "prerequisites": [
+        {
+          "text": "COMP 380/L or equivalent",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 380/L"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": true,
+          "non_course_type": null
+        },
+        {
+          "text": "MATH 262 or equivalent",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "MATH 262"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": true,
+          "non_course_type": null
+        },
+        {
+          "text": "MATH 340 or MATH 341 or equivalent",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "MATH 340"
+            ],
+            [
+              "MATH 341"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": true,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 582",
+      "requirements_text": "Prerequisites: COMP 380/L.",
+      "prerequisites": [
+        {
+          "text": "COMP 380/L",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 380/L"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 583",
+      "requirements_text": "Prerequisites: COMP 380/L.",
+      "prerequisites": [
+        {
+          "text": "COMP 380/L",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 380/L"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 584",
+      "requirements_text": "Prerequisites: COMP 380/L.",
+      "prerequisites": [
+        {
+          "text": "COMP 380/L",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 380/L"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 585",
+      "requirements_text": "Prerequisites: COMP 322/L, COMP 380/L.",
+      "prerequisites": [
+        {
+          "text": "COMP 322/L, COMP 380/L",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 322/L",
+              "COMP 380/L"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "assumed",
+      "review_reasons": [
+        "'COMP 322/L, COMP 380/L': comma-separated list with no 'and' or 'or' read as 'and'"
+      ]
+    },
+    {
+      "course_id": "COMP 586",
+      "requirements_text": "Prerequisites: COMP 322/L, COMP 380/L.",
+      "prerequisites": [
+        {
+          "text": "COMP 322/L, COMP 380/L",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 322/L",
+              "COMP 380/L"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "assumed",
+      "review_reasons": [
+        "'COMP 322/L, COMP 380/L': comma-separated list with no 'and' or 'or' read as 'and'"
+      ]
+    },
+    {
+      "course_id": "COMP 587",
+      "requirements_text": "Prerequisites: COMP 380/L.",
+      "prerequisites": [
+        {
+          "text": "COMP 380/L",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 380/L"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 589",
+      "requirements_text": "Prerequisites: COMP 380/L; MATH 340.",
+      "prerequisites": [
+        {
+          "text": "COMP 380/L",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 380/L"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        },
+        {
+          "text": "MATH 340",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "MATH 340"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 595A-Z",
+      "requirements_text": "",
+      "prerequisites": [],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 598A-Z",
+      "requirements_text": "Prerequisite: Instructor consent.",
+      "prerequisites": [
+        {
+          "text": "Instructor consent",
+          "kind": "non_course",
+          "alternatives": [],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": "consent"
+        }
+      ],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 610",
+      "requirements_text": "Prerequisites: COMP 310; MATH 482.",
+      "prerequisites": [
+        {
+          "text": "COMP 310",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 310"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        },
+        {
+          "text": "MATH 482",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "MATH 482"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 615",
+      "requirements_text": "Prerequisites: COMP 310; MATH 482.",
+      "prerequisites": [
+        {
+          "text": "COMP 310",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 310"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        },
+        {
+          "text": "MATH 482",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "MATH 482"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 620",
+      "requirements_text": "Prerequisites: COMP 322/L, COMP 380/L.",
+      "prerequisites": [
+        {
+          "text": "COMP 322/L, COMP 380/L",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 322/L",
+              "COMP 380/L"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "assumed",
+      "review_reasons": [
+        "'COMP 322/L, COMP 380/L': comma-separated list with no 'and' or 'or' read as 'and'"
+      ]
+    },
+    {
+      "course_id": "COMP 630",
+      "requirements_text": "Prerequisites: COMP 310, COMP 380/L.",
+      "prerequisites": [
+        {
+          "text": "COMP 310, COMP 380/L",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 310",
+              "COMP 380/L"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "assumed",
+      "review_reasons": [
+        "'COMP 310, COMP 380/L': comma-separated list with no 'and' or 'or' read as 'and'"
+      ]
+    },
+    {
+      "course_id": "COMP 639",
+      "requirements_text": "Prerequisites: Completion of MATH 340 or MATH 341 with a grade of “C” or better; COMP 502. Recommended Preparatory: Knowledge of Python programming",
+      "prerequisites": [
+        {
+          "text": "Completion of MATH 340 or MATH 341 with a grade of “C” or better",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "MATH 340"
+            ],
+            [
+              "MATH 341"
+            ]
+          ],
+          "min_grade": "C",
+          "allows_equivalent": false,
+          "non_course_type": null
+        },
+        {
+          "text": "COMP 502",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 502"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "Recommended Preparatory: Knowledge of Python programming",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 640",
+      "requirements_text": "Prerequisites: COMP 282; COMP 502. Recommended Preparatory: Knowledge of Python programming",
+      "prerequisites": [
+        {
+          "text": "COMP 282",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 282"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        },
+        {
+          "text": "COMP 502",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 502"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "Recommended Preparatory: Knowledge of Python programming",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 641",
+      "requirements_text": "Prerequisites: MATH 262 or equivalent; COMP 639 or MATH 340 or MATH 341 or equivalent; COMP 282 or equivalent; COMP 502. Recommended Preparatory: Knowledge of Python programming.",
+      "prerequisites": [
+        {
+          "text": "MATH 262 or equivalent",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "MATH 262"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": true,
+          "non_course_type": null
+        },
+        {
+          "text": "COMP 639 or MATH 340 or MATH 341 or equivalent",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 639"
+            ],
+            [
+              "MATH 340"
+            ],
+            [
+              "MATH 341"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": true,
+          "non_course_type": null
+        },
+        {
+          "text": "COMP 282 or equivalent",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 282"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": true,
+          "non_course_type": null
+        },
+        {
+          "text": "COMP 502",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 502"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "Recommended Preparatory: Knowledge of Python programming",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 642",
+      "requirements_text": "Prerequisites: COMP 440 or COMP 640; COMP 502. Recommended Preparatory: Knowledge of Python programming",
+      "prerequisites": [
+        {
+          "text": "COMP 440 or COMP 640",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 440"
+            ],
+            [
+              "COMP 640"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        },
+        {
+          "text": "COMP 502",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 502"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "Recommended Preparatory: Knowledge of Python programming",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 643",
+      "requirements_text": "Prerequisites: COMP 442 or COMP 641 or COMP 542; COMP 502. Recommended Preparatory: Knowledge of Python programming.",
+      "prerequisites": [
+        {
+          "text": "COMP 442 or COMP 641 or COMP 542",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 442"
+            ],
+            [
+              "COMP 641"
+            ],
+            [
+              "COMP 542"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        },
+        {
+          "text": "COMP 502",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 502"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "Recommended Preparatory: Knowledge of Python programming",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 644",
+      "requirements_text": "Prerequisites: COMP 442 or COMP 542; COMP 440 or COMP 640; COMP 502. Recommended Preparatory: Knowledge of Python programming.",
+      "prerequisites": [
+        {
+          "text": "COMP 442 or COMP 542",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 442"
+            ],
+            [
+              "COMP 542"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        },
+        {
+          "text": "COMP 440 or COMP 640",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 440"
+            ],
+            [
+              "COMP 640"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        },
+        {
+          "text": "COMP 502",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 502"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "Recommended Preparatory: Knowledge of Python programming",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 646",
+      "requirements_text": "Prerequisites: COMP 442 or COMP 542 or COMP 643; MATH 340 or equivalent; or instructor’s consent. Recommended Preparatory: COMP 643.",
+      "prerequisites": [
+        {
+          "text": "COMP 442 or COMP 542 or COMP 643",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 442"
+            ],
+            [
+              "COMP 542"
+            ],
+            [
+              "COMP 643"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        },
+        {
+          "text": "MATH 340 or equivalent",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "MATH 340"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": true,
+          "non_course_type": null
+        },
+        {
+          "text": "or instructor’s consent",
+          "kind": "unparsed",
+          "alternatives": [],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "Recommended Preparatory: COMP 643",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "unparsed",
+      "review_reasons": [
+        "'or instructor’s consent': starts with 'or', so it is an alternative to the earlier clauses"
+      ]
+    },
+    {
+      "course_id": "COMP 680",
+      "requirements_text": "Prerequisites: COMP 322/L, COMP 380/L.",
+      "prerequisites": [
+        {
+          "text": "COMP 322/L, COMP 380/L",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 322/L",
+              "COMP 380/L"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "assumed",
+      "review_reasons": [
+        "'COMP 322/L, COMP 380/L': comma-separated list with no 'and' or 'or' read as 'and'"
+      ]
+    },
+    {
+      "course_id": "COMP 684",
+      "requirements_text": "Prerequisites: COMP 380/L, COMP 582",
+      "prerequisites": [
+        {
+          "text": "COMP 380/L, COMP 582",
+          "kind": "courses",
+          "alternatives": [
+            [
+              "COMP 380/L",
+              "COMP 582"
+            ]
+          ],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": null
+        }
+      ],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "assumed",
+      "review_reasons": [
+        "'COMP 380/L, COMP 582': comma-separated list with no 'and' or 'or' read as 'and'"
+      ]
+    },
+    {
+      "course_id": "COMP 695A-Z",
+      "requirements_text": "",
+      "prerequisites": [],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 696A,C",
+      "requirements_text": "Prerequisite: Permission of project/thesis committee chair.",
+      "prerequisites": [
+        {
+          "text": "Permission of project/thesis committee chair",
+          "kind": "non_course",
+          "alternatives": [],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": "consent"
+        }
+      ],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 698C",
+      "requirements_text": "",
+      "prerequisites": [],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 698DS",
+      "requirements_text": "Prerequisites: Advisor approval.",
+      "prerequisites": [
+        {
+          "text": "Advisor approval",
+          "kind": "non_course",
+          "alternatives": [],
+          "min_grade": null,
+          "allows_equivalent": false,
+          "non_course_type": "consent"
+        }
+      ],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    },
+    {
+      "course_id": "COMP 699A-C",
+      "requirements_text": "",
+      "prerequisites": [],
+      "corequisites": [],
+      "pre_or_corequisites": [],
+      "recommended_text": "",
+      "conditional_text": "",
+      "other_text": "",
+      "status": "parsed",
+      "review_reasons": []
+    }
+  ]
+}

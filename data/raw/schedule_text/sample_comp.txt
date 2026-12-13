@@ -1,0 +1,3621 @@
+																								
+California State University, Northridge
+Class Search
+* Open New Window
+Term:
+
+ Submit
+Session:
+
+Subject/Department:
+
+Legend:
+																
+See Class Sections
+Department URL
+Expand
+Dept/Library Website
+Close Class Sections
+Multiple Meeting
+Close
+Mult Mtg Patterns
+Enroll
+Multiple Instructors
+Enroll
+Mult Instructors
+See Class Details
+Zero Cost  Course Materials
+Details
+Zero Cost Course Materials
+Text Books
+Textbooks
+Low Cost  Course Materials
+Low Cost Course Materials
+
+
+Search by Course #
+Course #
+
+Instruction Mode
+
+Include Days of Week
+Mon
+Tues
+Wed
+Thurs
+Fri
+Sat
+Sun
+Additional Category:
+
+Show Open Classes Only: 
+Expand All Class Sections For Course List < 50: 
+
+
+Course List	
+First 1-58 of 58
+										
+Computer Science
+Library Resources
+Close Section List
+Department URL
+Library Resources
+COMP 100 - COMPTRS/IMPCT-USE ( LEC  3 Units )
+( 3 Sections )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Online Type	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+03
+Textbooks (Follett)
+15787
+ 	
+0
+Closed
+LEC
+JD1105
+MoWe
+10:00am-11:15am
+Bendavid,Cecile S
+ 
+ 
+Details
+1
+04
+Textbooks (Follett)
+15868
+ 	
+0
+Closed
+LEC
+JD1105
+MoWe
+11:30am-12:45pm
+Bendavid,Cecile S
+ 
+ 
+Details
+1
+05
+Textbooks (Follett)
+15793
+Fully Online
+0
+Closed
+LEC
+ONLINE
+TuTh
+10:00am-11:15am
+Bendavid,Cecile S
+ 
+ 
+Close Section List
+COMP 110 - INTRO ALGRTH/PROG ( LEC  3 Units )
+( 7 Sections )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Online Type	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+01
+Textbooks (Follett)
+16014
+ 	
+15
+Open
+LEC
+JD1107
+MoWe
+08:30am-09:45am
+Zartoshty,Bahram
+ 
+ 
+Details
+1
+03
+Textbooks (Follett)
+15798
+Fully Online
+12
+Open
+LEC
+ONLINE
+MoWe
+07:00pm-08:15pm
+Staff
+ 
+ 
+Details
+1
+05
+Textbooks (Follett)
+15952
+ 	
+25
+Open
+LEC
+JD1107
+TuTh
+07:00pm-08:15pm
+Staff
+ 
+ 
+Details
+1
+07
+Textbooks (Follett)
+16161
+Fully Online
+18
+Open
+LEC
+ONLINE
+MoWe
+11:30am-12:45pm
+Staff
+ 
+ 
+Details
+1
+08
+Textbooks (Follett)
+16259
+ 	
+9
+Open
+LEC
+JD2213
+TuTh
+10:00am-11:15am
+Staff
+ 
+ 
+Details
+1
+09
+Textbooks (Follett)
+16615
+ 	
+4
+Open
+LEC
+JD1107
+MoWe
+01:00pm-02:15pm
+Staff
+ 
+ 
+Details
+1
+10
+Textbooks (Follett)
+16622
+Fully Online
+25
+Open
+LEC
+ONLINE
+TuTh
+10:00am-11:15am
+Jalali,Maryam
+ 
+ 
+Close Section List
+COMP 110L - ALGRTH/PROG LAB ( LAB  1 Unit )
+( 8 Sections )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Online Type	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+01
+Textbooks (Follett)
+16013
+ 	
+15
+Open
+LAB
+JD1107
+MoWe
+10:00am-11:15am
+Zartoshty,Bahram
+ 
+ 
+Details
+1
+03
+Textbooks (Follett)
+15799
+Fully Online
+12
+Open
+LAB
+ONLINE
+MoWe
+08:30pm-09:45pm
+Staff
+ 
+ 
+Details
+1
+05
+Textbooks (Follett)
+15953
+ 	
+25
+Open
+LAB
+JD1107
+TuTh
+08:30pm-09:45pm
+Staff
+ 
+ 
+Details
+1
+07
+Textbooks (Follett)
+16162
+Fully Online
+18
+Open
+LAB
+ONLINE
+TuTh
+11:30am-12:45pm
+Staff
+ 
+ 
+Details
+1
+08
+Textbooks (Follett)
+16260
+ 	
+9
+Open
+LAB
+JD2213
+TuTh
+11:30am-12:45pm
+Staff
+ 
+ 
+Details
+1
+09
+Textbooks (Follett)
+16616
+ 	
+4
+Open
+LAB
+JD1107
+MoWe
+02:30pm-03:45pm
+Staff
+ 
+ 
+Details
+1
+10
+Textbooks (Follett)
+16623
+Fully Online
+8
+Open
+LAB
+ONLINE
+TuTh
+11:30am-12:45pm
+Jalali,Maryam
+ 
+ 
+Details
+1
+11
+Textbooks (Follett)
+20843
+Fully Online
+17
+Open
+LAB
+ONLINE
+Fr
+11:30am-02:15pm
+Jalali,Maryam
+ 
+ 
+Close Section List
+COMP 111B - ALGRTH PROG B ( LEC  2 Units )
+( 1 Section )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+01
+Textbooks (Follett)
+16417
+12
+Open
+LEC
+JD1618
+MoWe
+08:30am-09:20am
+Staff
+ 
+Dept
+Close Section List
+COMP 111BL - ALGRTH PROG B LAB ( LAB  1 Unit )
+( 1 Section )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+01
+Textbooks (Follett)
+16415
+12
+Open
+LAB
+JD1618
+MoWe
+09:30am-10:45am
+Staff
+ 
+Dept
+Close Section List
+COMP 122 - COMP ARCH ASSEM ( LEC  3 Units )
+( 4 Sections )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Online Type	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+01
+Textbooks (Follett)
+15802
+ 	
+13
+Open
+LEC
+JD2213
+MoWe
+10:00am-11:15am
+Staff
+ 
+ 
+Details
+1
+03
+Textbooks (Follett)
+16097
+ 	
+14
+Open
+LEC
+JD2213
+TuTh
+02:30pm-03:45pm
+Staff
+ 
+ 
+Details
+1
+04
+Textbooks (Follett)
+16098
+Fully Online
+12
+Open
+LEC
+ONLINE
+MoWe
+06:00pm-07:15pm
+Staff
+ 
+ 
+Details
+1
+10
+Textbooks (Follett)
+20679
+Fully Online
+27
+Open
+LEC
+ONLINE
+TuTh
+10:00am-11:15am
+Ebrahimi,Mahdi
+ 
+ 
+Close Section List
+COMP 122L - COMP ARCH ASSEM ( LAB  1 Unit )
+( 5 Sections )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Online Type	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+01
+Textbooks (Follett)
+15803
+ 	
+13
+Open
+LAB
+JD2213
+MoWe
+11:30am-12:45pm
+Staff
+ 
+ 
+Details
+1
+03
+Textbooks (Follett)
+16099
+ 	
+14
+Open
+LAB
+JD2213
+TuTh
+04:00pm-05:15pm
+Staff
+ 
+ 
+Details
+1
+04
+Textbooks (Follett)
+16100
+Fully Online
+11
+Open
+LAB
+ONLINE
+MoWe
+07:30pm-08:45pm
+Staff
+ 
+ 
+Details
+1
+11
+Textbooks (Follett)
+20680
+Fully Online
+15
+Open
+LAB
+ONLINE
+TuTh
+08:30am-09:45am
+Ebrahimi,Mahdi
+ 
+ 
+Details
+1
+12
+Textbooks (Follett)
+20681
+Fully Online
+13
+Open
+LAB
+ONLINE
+TuTh
+12:00pm-01:15pm
+Ebrahimi,Mahdi
+ 
+ 
+Close Section List
+COMP 182 - DATA STRCT/PR DSG ( LEC  3 Units )
+( 5 Sections )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Online Type	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+01
+Textbooks (Follett)
+15806
+Fully Online
+0
+Closed
+LEC
+ONLINE
+Fr
+01:00pm-03:45pm
+Staff
+ 
+ 
+Details
+1
+02
+Textbooks (Follett)
+15808
+Fully Online
+16
+Open
+LEC
+ONLINE
+Sa
+10:00am-12:45pm
+Staff
+ 
+ 
+Details
+1
+04
+Textbooks (Follett)
+16045
+ 	
+27
+Open
+LEC
+JD1105
+Sa
+10:00am-12:45pm
+Staff
+ 
+ 
+Details
+1
+06
+Textbooks (Follett)
+16267
+ 	
+20
+Open
+LEC
+JD1105
+MoWe
+06:00pm-07:15pm
+Staff
+ 
+ 
+Details
+1
+15
+Textbooks (Follett)
+16360
+ 	
+24
+Open
+LEC
+JD1600
+MoWe
+11:30am-12:45pm
+Zartoshty,Bahram
+ 
+ 
+Close Section List
+COMP 182L - DATA STRUCTURES LAB ( LAB  1 Unit )
+( 6 Sections )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Online Type	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+01
+Textbooks (Follett)
+15807
+Fully Online
+0
+Closed
+LAB
+ONLINE
+Fr
+04:00pm-06:45pm
+Staff
+ 
+ 
+Details
+1
+02
+Textbooks (Follett)
+15809
+Fully Online
+16
+Open
+LAB
+ONLINE
+Sa
+02:00pm-04:45pm
+Staff
+ 
+ 
+Details
+1
+04
+Textbooks (Follett)
+16046
+ 	
+27
+Open
+LAB
+JD1105
+Sa
+02:00pm-04:45pm
+Staff
+ 
+ 
+Details
+1
+06
+Textbooks (Follett)
+16269
+ 	
+20
+Open
+LAB
+JD1105
+MoWe
+07:30pm-08:45pm
+Staff
+ 
+ 
+Details
+1
+15
+Textbooks (Follett)
+16362
+Fully Online
+3
+Open
+LAB
+ONLINE
+MoWe
+02:30pm-03:45pm
+Zartoshty,Bahram
+ 
+ 
+Details
+1
+16
+Textbooks (Follett)
+16363
+Fully Online
+21
+Open
+LAB
+ONLINE
+MoWe
+04:00pm-05:15pm
+Zartoshty,Bahram
+ 
+ 
+Close Section List
+COMP 222 - COMPUTER ORGNZTON ( LEC  3 Units )
+( 5 Sections )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+02
+Textbooks (Follett)
+15811
+28
+Open
+LEC
+JD1618
+Mo
+05:00pm-07:45pm
+Staff
+ 
+ 
+Details
+1
+03
+Textbooks (Follett)
+16324
+11
+Open
+LEC
+JD3510
+TuTh
+02:30pm-03:45pm
+Staff
+ 
+ 
+Details
+1
+04
+Textbooks (Follett)
+16414
+14
+Open
+LEC
+JD3510
+MoWe
+02:30pm-03:45pm
+Staff
+ 
+ 
+Details
+1
+05
+Textbooks (Follett)
+16500
+28
+Open
+LEC
+JD3508
+MoWe
+05:00pm-06:15pm
+Staff
+ 
+ 
+Details
+1
+06
+Textbooks (Follett)
+16501
+10
+Open
+LEC
+JD3508
+Tu
+07:00pm-09:45pm
+McIlhenny,Robert D
+ 
+ 
+Close Section List
+COMP 256 - DISC STRUCT ( LEC  3 Units )
+( 3 Sections )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Online Type	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+01
+Textbooks (Follett)
+16085
+ 	
+18
+Open
+LEC
+JD1600
+TuTh
+10:00am-11:15am
+Tasrin,Tasmia
+ 
+ 
+Details
+1
+02
+Textbooks (Follett)
+16325
+Campus Online
+15
+Open
+LEC
+ONLINE
+TuTh
+10:00am-11:15am
+Mkrtchyan,Katya
+ 
+ 
+Details
+1
+03
+Textbooks (Follett)
+16468
+ 	
+12
+Open
+LEC
+JD1618
+TuTh
+01:00pm-02:15pm
+Staff
+ 
+ 
+Close Section List
+COMP 256L - DISC STRUCT LAB ( LAB  1 Unit )
+( 3 Sections )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Online Type	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+01
+Textbooks (Follett)
+16086
+ 	
+18
+Open
+LAB
+JD1600
+TuTh
+11:30am-12:45pm
+Tasrin,Tasmia
+ 
+ 
+Details
+1
+02
+Textbooks (Follett)
+16326
+Campus Online
+15
+Open
+LAB
+ONLINE
+TuTh
+11:30am-12:45pm
+Mkrtchyan,Katya
+ 
+ 
+Details
+1
+03
+Textbooks (Follett)
+16469
+ 	
+12
+Open
+LAB
+JD1618
+TuTh
+02:30pm-03:45pm
+Staff
+ 
+ 
+Close Section List
+COMP 282 - ADV DATA STRUCT ( LEC  3 Units )
+( 6 Sections )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Online Type	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+01
+Textbooks (Follett)
+15992
+ 	
+19
+Open
+LEC
+JD3520
+MoWe
+02:30pm-03:45pm
+Hsu,Wen Chin
+ 
+ 
+Details
+1
+02
+Textbooks (Follett)
+15813
+ 	
+20
+Open
+LEC
+JD3520
+MoWe
+01:00pm-02:15pm
+Hsu,Wen Chin
+ 
+ 
+Details
+1
+03
+Textbooks (Follett)
+16209
+ 	
+26
+Open
+LEC
+JD1107
+MoWe
+07:00pm-08:15pm
+Staff
+ 
+ 
+Details
+1
+07
+Textbooks (Follett)
+16619
+ 	
+19
+Open
+LEC
+JD3510
+We
+10:00am-12:45pm
+Staff
+ 
+ 
+Details
+1
+08
+Textbooks (Follett)
+16659
+Fully Online
+3
+Open
+LEC
+ONLINE
+Mo
+07:00pm-09:45pm
+Staff
+ 
+ 
+Details
+1
+09
+Textbooks (Follett)
+16660
+Fully Online
+9
+Open
+LEC
+ONLINE
+Fr
+10:00am-12:45pm
+Staff
+ 
+ 
+Close Section List
+COMP 310 - AUTO LANG+COMPUTN ( LEC  3 Units )
+( 7 Sections )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Online Type	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+01
+Textbooks (Follett)
+15814
+ 	
+0
+Closed
+LEC
+JD3508
+MoWe
+11:30am-12:45pm
+Mkrtchyan,Katya
+ 
+ 
+Details
+1
+02
+Textbooks (Follett)
+16001
+ 	
+12
+Open
+LEC
+JD1600
+MoWe
+10:00am-11:15am
+Mkrtchyan,Katya
+ 
+ 
+Details
+1
+04
+Textbooks (Follett)
+16470
+ 	
+21
+Open
+LEC
+JD3510
+Sa
+10:00am-12:45pm
+Noga,John J
+ 
+ 
+Details
+1
+05
+Textbooks (Follett)
+16471
+Campus Online
+4
+Open
+LEC
+ONLINE
+We
+05:00pm-07:45pm
+Staff
+ 
+ 
+Details
+1
+06
+Textbooks (Follett)
+16506
+Fully Online
+0
+Closed
+LEC
+ONLINE
+MoWe
+05:00pm-06:15pm
+Staff
+ 
+ 
+Details
+1
+08
+Textbooks (Follett)
+16624
+ 	
+15
+Open
+LEC
+SG108
+TuTh
+10:00am-11:15am
+Staff
+ 
+ 
+Details
+1
+10
+Textbooks (Follett)
+16695
+ 	
+14
+Open
+LEC
+JD2221
+TuTh
+02:30pm-03:45pm
+Staff
+ 
+ 
+Close Section List
+COMP 322 - INTRO OPRTNG SYST ( LEC  3 Units )
+( 5 Sections )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Online Type	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+03
+Textbooks (Follett)
+16460
+Fully Online
+0
+Closed
+LEC
+ONLINE
+Th
+01:00pm-03:45pm
+Qi,Ruobin
+ 
+ 
+Details
+1
+04
+Textbooks (Follett)
+16620
+ 	
+6
+Open
+LEC
+JD1104
+MoWe
+08:30am-09:45am
+Staff
+ 
+ 
+Details
+1
+05
+Textbooks (Follett)
+16626
+ 	
+0
+Closed
+LEC
+JD1600
+MoWe
+07:00pm-08:15pm
+McIlhenny,Robert D
+ 
+ 
+Details
+1
+06
+Textbooks (Follett)
+16691
+ 	
+0
+Closed
+LEC
+JD1105
+TuTh
+10:00am-11:15am
+Staff
+ 
+ 
+Details
+1
+10
+Textbooks (Follett)
+16286
+Fully Online
+1
+Open
+LEC
+ONLINE
+MoWe
+10:00am-11:15am
+Ebrahimi,Mahdi
+ 
+ 
+Close Section List
+COMP 322L - OPRTNG SYSTMS LAB ( LAB  1 Unit )
+( 6 Sections )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Online Type	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+03
+Textbooks (Follett)
+16461
+Fully Online
+0
+Closed
+LAB
+ONLINE
+Th
+05:00pm-07:45pm
+Qi,Ruobin
+ 
+ 
+Details
+1
+04
+Textbooks (Follett)
+16621
+ 	
+6
+Open
+LAB
+JD1104
+MoWe
+10:00am-11:15am
+Staff
+ 
+ 
+Details
+1
+05
+Textbooks (Follett)
+16627
+ 	
+0
+Closed
+LAB
+JD1600
+MoWe
+08:30pm-09:45pm
+McIlhenny,Robert D
+ 
+ 
+Details
+1
+06
+Textbooks (Follett)
+16692
+ 	
+0
+Closed
+LAB
+JD1105
+TuTh
+11:30am-12:45pm
+Staff
+ 
+ 
+Details
+1
+10
+Textbooks (Follett)
+16272
+Fully Online
+0
+Closed
+LAB
+ONLINE
+MoWe
+08:30am-09:45am
+Ebrahimi,Mahdi
+ 
+ 
+Details
+1
+11
+Textbooks (Follett)
+16287
+Fully Online
+0
+Closed
+LAB
+ONLINE
+MoWe
+12:00pm-01:15pm
+Ebrahimi,Mahdi
+ 
+ 
+Close Section List
+COMP 324 - NETWRKS AND SECURITY ( LEC  3 Units )
+( 6 Sections )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Online Type	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+01
+Textbooks (Follett)
+16583
+Fully Online
+0
+Closed
+LEC
+ONLINE
+Sa
+11:00am-01:45pm
+Staff
+ 
+ 
+Details
+1
+03
+Textbooks (Follett)
+16585
+Fully Online
+0
+Closed
+LEC
+ONLINE
+MoWe
+02:30pm-03:45pm
+Li,Jiacheng
+ 
+ 
+Details
+1
+04
+Textbooks (Follett)
+16586
+ 	
+6
+Open
+LEC
+JD3520
+Mo
+07:00pm-09:45pm
+Li,Jiacheng
+ 
+ 
+Details
+1
+05
+Textbooks (Follett)
+16689
+ 	
+24
+Open
+LEC
+JD1600
+Fr
+07:00pm-09:45pm
+Staff
+ 
+ 
+Details
+1
+06
+Textbooks (Follett)
+20685
+ 	
+14
+Open
+LEC
+JD2216
+Fr
+12:00pm-02:45pm
+Staff
+ 
+ 
+Details
+1
+07
+Textbooks (Follett)
+20686
+ 	
+14
+Open
+LEC
+JD1618
+Tu
+05:00pm-07:45pm
+Staff
+ 
+ 
+Close Section List
+COMP 333 - CONCPTS PROG LANG ( LEC  3 Units )
+( 4 Sections )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+01
+Textbooks (Follett)
+15812
+0
+Closed
+LEC
+JD1107
+MoWe
+11:30am-12:45pm
+Dewey,Kyle T
+ 
+ 
+Details
+1
+03
+Textbooks (Follett)
+16327
+0
+Closed
+LEC
+JD3508
+TuTh
+02:30pm-03:45pm
+Dewey,Kyle T
+ 
+ 
+Details
+1
+05
+Textbooks (Follett)
+16488
+0
+Closed
+LEC
+JD3508
+TuTh
+11:30am-12:45pm
+Dewey,Kyle T
+ 
+ 
+Details
+1
+06
+Textbooks (Follett)
+16508
+21
+Open
+LEC
+JD2213
+Sa
+08:00am-10:45am
+Staff
+ 
+ 
+Close Section List
+COMP 380 - INTRO SE PROJ ( LEC  2 Units )
+( 6 Sections )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Online Type	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+02
+Textbooks (Follett)
+15818
+ 	
+20
+Open
+LEC
+JD3510
+TuTh
+07:30pm-08:20pm
+Wang,Taehyung
+ 
+ 
+Details
+1
+03
+Textbooks (Follett)
+16101
+ 	
+0
+Closed
+LEC
+JD1107
+TuTh
+08:30am-09:20am
+Weerasinghe,Shakthi
+ 
+ 
+Details
+1
+04
+Textbooks (Follett)
+16328
+Fully Online
+0
+Closed
+LEC
+ONLINE
+Mo
+05:00pm-06:40pm
+Staff
+ 
+ 
+Details
+1
+05
+Textbooks (Follett)
+16477
+ 	
+7
+Open
+LEC
+JD3508
+TuTh
+04:30pm-05:20pm
+Staff
+ 
+ 
+Details
+1
+06
+Textbooks (Follett)
+16510
+ 	
+16
+Open
+LEC
+JD2213
+Sa
+12:00pm-01:40pm
+Staff
+ 
+ 
+Details
+1
+10
+Textbooks (Follett)
+16679
+ 	
+0
+Closed
+LEC
+JD1105
+TuTh
+01:00pm-01:50pm
+Weerasinghe,Shakthi
+ 
+ 
+Close Section List
+COMP 380L - SOFTWARE ENGR LAB ( LAB  1 Unit )
+( 6 Sections )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Online Type	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+02
+Textbooks (Follett)
+15819
+ 	
+20
+Open
+LAB
+JD3510
+TuTh
+08:30pm-09:45pm
+Wang,Taehyung
+ 
+ 
+Details
+1
+03
+Textbooks (Follett)
+16102
+ 	
+0
+Closed
+LAB
+JD1107
+TuTh
+09:30am-10:45am
+Weerasinghe,Shakthi
+ 
+ 
+Details
+1
+04
+Textbooks (Follett)
+16330
+Fully Online
+0
+Closed
+LAB
+ONLINE
+Mo
+07:00pm-09:45pm
+Staff
+ 
+ 
+Details
+1
+05
+Textbooks (Follett)
+16478
+ 	
+7
+Open
+LAB
+JD3508
+TuTh
+05:30pm-06:45pm
+Staff
+ 
+ 
+Details
+1
+06
+Textbooks (Follett)
+16512
+ 	
+16
+Open
+LAB
+JD2213
+Sa
+02:00pm-04:45pm
+Staff
+ 
+ 
+Details
+1
+10
+Textbooks (Follett)
+16680
+ 	
+0
+Closed
+LAB
+JD1105
+TuTh
+02:00pm-03:15pm
+Weerasinghe,Shakthi
+ 
+ 
+Close Section List
+COMP 429 - COMP NETWRK SFTWR ( LEC  3 Units )
+( 1 Section )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Online Type	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+03
+Textbooks (Follett)
+16528
+Fully Online
+0
+Closed
+LEC
+ONLINE
+Sa
+10:00am-12:45pm
+Staff
+ 
+ 
+Close Section List
+COMP 430 - LANG DSGN+COMPLRS ( LEC  3 Units )
+( 1 Section )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+01
+Textbooks (Follett)
+16386
+0
+Closed
+LEC
+JD2216
+MoWe
+02:30pm-03:45pm
+Dewey,Kyle T
+ 
+ 
+Close Section List
+COMP 440 - DATABASE DESIGN ( LEC  3 Units )
+( 6 Sections )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Online Type	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+01
+Textbooks (Follett)
+16160
+Fully Online
+15
+Open
+LEC
+ONLINE
+Th
+07:00pm-09:45pm
+Staff
+ 
+ 
+Details
+1
+02
+Textbooks (Follett)
+16246
+ 	
+19
+Open
+LEC
+JD1538
+TuTh
+10:00am-11:15am
+Staff
+ 
+ 
+Details
+1
+03
+Textbooks (Follett)
+16464
+Fully Online
+16
+Open
+LEC
+ONLINE
+Sa
+02:00pm-04:45pm
+Staff
+ 
+ 
+Details
+1
+06
+Textbooks (Follett)
+16662
+Fully Online
+7
+Open
+LEC
+ONLINE
+We
+07:00pm-09:45pm
+Staff
+ 
+ 
+Details
+1
+07
+Textbooks (Follett)
+16663
+Campus Online
+0
+Closed
+LEC
+ONLINE
+TuTh
+02:30pm-03:45pm
+Wiegley,Jeffrey
+ 
+ 
+Details
+1
+08
+Textbooks (Follett)
+16696
+Campus Online
+5
+Open
+LEC
+ONLINE
+Fr
+10:00am-12:45pm
+Wiegley,Jeffrey
+ 
+ 
+Close Section List
+COMP 442 - MACHINE LEARNING ( LEC  3 Units )
+( 2 Sections )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Online Type	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+01
+Textbooks (Follett)
+16675
+Campus Online
+0
+Closed
+LEC
+ONLINE
+Tu
+04:00pm-06:45pm
+Hsu,Wen Chin
+ 
+ 
+Details
+1
+02
+Textbooks (Follett)
+20703
+ 	
+0
+Closed
+LEC
+JD3520
+MoWe
+10:00am-11:15am
+Hsu,Wen Chin
+ 
+ 
+Close Section List
+COMP 467 - MULTIMEDIA SYSTEM ( LEC  3 Units )
+( 1 Section )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Online Type	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+01
+Textbooks (Follett)
+16531
+Fully Online
+0
+Closed
+LEC
+ONLINE
+We
+07:00pm-09:45pm
+Staff
+ 
+ 
+Close Section List
+COMP 482 - ALGORITHM DESIGN ( LEC  3 Units )
+( 5 Sections )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+01
+Textbooks (Follett)
+16337
+12
+Open
+LEC
+JD3510
+TuTh
+08:30am-09:45am
+Staff
+ 
+ 
+Details
+1
+02
+Textbooks (Follett)
+16338
+0
+Closed
+LEC
+JD3520
+TuTh
+11:30am-12:45pm
+Hoque,Misbah Ul
+ 
+ 
+Details
+1
+03
+Textbooks (Follett)
+16407
+4
+Open
+LEC
+JD3508
+TuTh
+10:00am-11:15am
+Hoque,Misbah Ul
+ 
+ 
+Details
+1
+05
+Textbooks (Follett)
+16514
+0
+Closed
+LEC
+JD2216
+TuTh
+02:30pm-03:45pm
+Noga,John J
+ 
+ 
+Details
+1
+06
+Textbooks (Follett)
+16515
+0
+Closed
+LEC
+JD3520
+TuTh
+05:00pm-06:15pm
+Noga,John J
+ 
+ 
+Close Section List
+COMP 484 - WEB ENGR I ( LEC  2 Units )
+( 2 Sections )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+01
+Textbooks (Follett)
+15934
+0
+Closed
+LEC
+JD3520
+MoWe
+04:30pm-05:20pm
+Staff
+ 
+ 
+Details
+1
+02
+Textbooks (Follett)
+16247
+0
+Closed
+LEC
+JD2216
+TuTh
+04:30pm-05:20pm
+Staff
+ 
+ 
+Close Section List
+COMP 484L - WEB ENGR I LAB ( LAB  1 Unit )
+( 2 Sections )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+01
+Textbooks (Follett)
+15959
+0
+Closed
+LAB
+JD3520
+MoWe
+05:30pm-06:45pm
+Staff
+ 
+ 
+Details
+1
+02
+Textbooks (Follett)
+16248
+0
+Closed
+LAB
+JD2216
+TuTh
+05:30pm-06:45pm
+Staff
+ 
+ 
+Close Section List
+COMP 485 - HUM-COMP INTERACT ( LEC  3 Units )
+( 6 Sections )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Online Type	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+02
+Textbooks (Follett)
+16277
+ 	
+12
+Open
+LEC
+JD2221
+TuTh
+11:30am-12:45pm
+Staff
+ 
+ 
+Details
+1
+03
+Textbooks (Follett)
+16332
+Fully Online
+0
+Closed
+LEC
+ONLINE
+Tu
+07:00pm-09:45pm
+Staff
+ 
+ 
+Details
+1
+04
+Textbooks (Follett)
+16344
+Campus Online
+0
+Closed
+LEC
+ONLINE
+Th
+11:30am-02:15pm
+Staff
+ 
+ 
+Details
+1
+07
+Textbooks (Follett)
+16490
+ 	
+0
+Closed
+LEC
+JD1600A
+MoWe
+11:30am-12:45pm
+Staff
+ 
+ 
+Details
+1
+08
+Textbooks (Follett)
+16618
+Fully Online
+0
+Closed
+LEC
+ONLINE
+Fr
+07:00pm-09:45pm
+Staff
+ 
+ 
+Details
+1
+09
+Textbooks (Follett)
+16693
+ 	
+20
+Open
+LEC
+JD3510
+Fr
+01:00pm-03:45pm
+Staff
+ 
+ 
+Close Section List
+COMP 488 - ADV PRAC INFO TECH ( LAB  2 Units )
+( 1 Section )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+01
+Textbooks (Follett)
+16605
+25
+Open
+LAB
+JD1600A
+TuTh
+06:00pm-08:45pm
+Staff
+ 
+ 
+Close Section List
+COMP 491 - SR PROJECT II ( LEC  2 Units )
+( 13 Sections )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Online Type	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+01
+Textbooks (Follett)
+16587
+Fully Online
+1
+Open
+LEC
+ONLINE
+MoWe
+10:00am-10:50am
+Jiang,Xunfei
+ 
+ 
+Details
+1
+02
+Textbooks (Follett)
+16588
+Fully Online
+1
+Open
+LEC
+ONLINE
+We
+08:30am-10:15am
+Liu,Li
+ 
+ 
+Details
+1
+03
+Textbooks (Follett)
+16589
+ 	
+0
+Closed
+LEC
+JD2221
+MoWe
+10:00am-10:50am
+Huang,Enno
+ 
+ 
+Details
+1
+04
+Textbooks (Follett)
+16590
+ 	
+2
+Open
+LEC
+JD2216
+TuTh
+10:00am-10:50am
+Jiang,Xunfei
+ 
+ 
+Details
+1
+05
+Textbooks (Follett)
+16591
+ 	
+5
+Open
+LEC
+JD2221
+MoWe
+01:00pm-01:50pm
+Modarresi,Alex
+ 
+ 
+Details
+1
+06
+Textbooks (Follett)
+16592
+ 	
+4
+Open
+LEC
+JD2217
+TuTh
+02:30pm-03:20pm
+Jalali,Maryam
+ 
+ 
+Details
+1
+07
+Textbooks (Follett)
+16593
+Fully Online
+2
+Open
+LEC
+ONLINE
+MoWe
+06:00pm-06:50pm
+Staff
+ 
+ 
+Details
+1
+08
+Textbooks (Follett)
+16594
+Campus Online
+5
+Open
+LEC
+ONLINE
+TuTh
+07:00pm-07:50pm
+Staff
+ 
+ 
+Details
+1
+09
+Textbooks (Follett)
+16595
+ 	
+1
+Open
+LEC
+JD2217
+MoWe
+04:00pm-04:50pm
+Verma,Abhishek
+ 
+ 
+Details
+1
+10
+Textbooks (Follett)
+16665
+ 	
+1
+Open
+LEC
+JD1600A
+Fr
+11:00am-12:40pm
+Huang,Enno
+ 
+ 
+Details
+1
+11
+Textbooks (Follett)
+16667
+ 	
+3
+Open
+LEC
+JD2221
+MoWe
+06:30pm-07:20pm
+Verma,Abhishek
+ 
+ 
+Details
+1
+12
+Textbooks (Follett)
+16676
+ 	
+0
+Closed
+LEC
+JD2213
+TuTh
+07:00pm-07:50pm
+Staff
+ 
+ 
+Details
+1
+13
+Textbooks (Follett)
+20709
+ 	
+20
+Open
+LEC
+JD1618
+TuTh
+10:00am-10:50am
+Staff
+ 
+ 
+Close Section List
+COMP 491L - SR PROJECT II LAB ( LAB  1 Unit )
+( 13 Sections )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Online Type	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+01
+Textbooks (Follett)
+16596
+Fully Online
+1
+Open
+LAB
+ONLINE
+MoWe
+11:00am-12:15pm
+Jiang,Xunfei
+ 
+ 
+Details
+1
+02
+Textbooks (Follett)
+16597
+Fully Online
+1
+Open
+LAB
+ONLINE
+We
+10:30am-01:05pm
+Liu,Li
+ 
+ 
+Details
+1
+03
+Textbooks (Follett)
+16598
+ 	
+0
+Closed
+LAB
+JD2221
+MoWe
+11:00am-12:15pm
+Huang,Enno
+ 
+ 
+Details
+1
+04
+Textbooks (Follett)
+16599
+ 	
+2
+Open
+LAB
+JD2216
+TuTh
+11:00am-12:15pm
+Jiang,Xunfei
+ 
+ 
+Details
+1
+05
+Textbooks (Follett)
+16600
+ 	
+5
+Open
+LAB
+JD2221
+MoWe
+02:00pm-03:15pm
+Modarresi,Alex
+ 
+ 
+Details
+1
+06
+Textbooks (Follett)
+16601
+ 	
+4
+Open
+LAB
+JD2217
+TuTh
+03:30pm-04:45pm
+Jalali,Maryam
+ 
+ 
+Details
+1
+07
+Textbooks (Follett)
+16602
+Fully Online
+2
+Open
+LAB
+ONLINE
+MoWe
+07:00pm-08:15pm
+Staff
+ 
+ 
+Details
+1
+08
+Textbooks (Follett)
+16603
+Campus Online
+5
+Open
+LAB
+ONLINE
+TuTh
+08:00pm-09:15pm
+Staff
+ 
+ 
+Details
+1
+09
+Textbooks (Follett)
+16604
+ 	
+1
+Open
+LAB
+JD2217
+MoWe
+05:00pm-06:15pm
+Verma,Abhishek
+ 
+ 
+Details
+1
+10
+Textbooks (Follett)
+16666
+ 	
+1
+Open
+LAB
+JD1600A
+Fr
+01:00pm-03:45pm
+Huang,Enno
+ 
+ 
+Details
+1
+11
+Textbooks (Follett)
+16668
+ 	
+3
+Open
+LAB
+JD2221
+MoWe
+07:30pm-08:45pm
+Verma,Abhishek
+ 
+ 
+Details
+1
+12
+Textbooks (Follett)
+16677
+ 	
+0
+Closed
+LAB
+JD2213
+TuTh
+08:00pm-09:15pm
+Staff
+ 
+ 
+Details
+1
+13
+Textbooks (Follett)
+20710
+ 	
+20
+Open
+LAB
+JD1618
+TuTh
+11:00am-12:15pm
+Staff
+ 
+ 
+Close Section List
+COMP 492 - PROJS IN DATA SCI ( LEC  3 Units )
+( 1 Section )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+01
+Textbooks (Follett)
+16714
+15
+Open
+LEC
+JD2217
+Fr
+11:00am-01:45pm
+Staff
+ 
+ 
+Close Section List
+COMP 494A - ACADEMIC INTERN ( SUP  1 Unit )
+( 1 Section )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+01
+Textbooks (Follett)
+15935
+15
+Open
+SUP
+ONCAMP
+ 
+ARR
+Staff
+ 
+Dept
+Close Section List
+COMP 499C - INDEPENDENT STUDY ( SUP  3 Units )
+( 1 Section )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+01
+Textbooks (Follett)
+15825
+5
+Open
+SUP
+ONCAMP
+ 
+ARR
+Kaplan,Adam B
+ 
+Dept
+Close Section List
+COMP 522 - EMBEDDED APPS ( LEC  3 Units )
+( 2 Sections )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+01
+Textbooks (Follett)
+15871
+0
+Closed
+LEC
+JD2217
+TuTh
+11:30am-12:45pm
+Wiegley,Jeffrey
+ 
+ 
+Details
+1
+02
+Textbooks (Follett)
+16525
+0
+Closed
+LEC
+JD3520
+TuTh
+10:00am-11:15am
+Wiegley,Jeffrey
+ 
+ 
+Close Section List
+COMP 524 - CRYPTOGRAPHY SECURTY ( LEC  3 Units )
+( 1 Section )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Online Type	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+01
+Textbooks (Follett)
+20707
+Fully Online
+0
+Closed
+LEC
+ONLINE
+We
+05:00pm-07:45pm
+Li,Jiacheng
+ 
+ 
+Close Section List
+COMP 529 - ADV NETWORK TOP ( SEM  2 Units )
+( 2 Sections )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Online Type	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+01
+Textbooks (Follett)
+16333
+Fully Online
+9
+Open
+SEM
+ONLINE
+TuTh
+07:00pm-07:50pm
+Staff
+ 
+ 
+Details
+1
+02
+Textbooks (Follett)
+16523
+Fully Online
+9
+Open
+SEM
+ONLINE
+MoWe
+07:00pm-07:50pm
+Staff
+ 
+ 
+Close Section List
+COMP 529L - ADV NETWORK LAB ( LAB  1 Unit )
+( 2 Sections )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Online Type	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+01
+Textbooks (Follett)
+16458
+Fully Online
+9
+Open
+LAB
+ONLINE
+TuTh
+08:00pm-09:15pm
+Staff
+ 
+ 
+Details
+1
+02
+Textbooks (Follett)
+16524
+Fully Online
+9
+Open
+LAB
+ONLINE
+MoWe
+08:00pm-09:15pm
+Staff
+ 
+ 
+Close Section List
+COMP 541 - DATA MINING ( SEM  3 Units )
+( 1 Section )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Online Type	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+01
+Textbooks (Follett)
+16193
+Fully Online
+0
+Closed
+SEM
+ONLINE
+Mo
+02:30pm-05:15pm
+Wang,Taehyung
+ 
+ 
+Close Section List
+COMP 542 - MACHINE LEARNING ( LEC  3 Units )
+( 4 Sections )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Online Type	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+01
+Textbooks (Follett)
+16445
+ 	
+24
+Open
+LEC
+JD1618
+We
+05:00pm-07:45pm
+Staff
+ 
+ 
+Details
+1
+02
+Textbooks (Follett)
+16462
+ 	
+13
+Open
+LEC
+JD1538
+We
+07:00pm-09:45pm
+Wang,Taehyung
+ 
+ 
+Details
+1
+03
+Textbooks (Follett)
+16527
+ 	
+13
+Open
+LEC
+JD3520
+Fr
+02:00pm-04:45pm
+Staff
+ 
+ 
+Details
+1
+04
+Textbooks (Follett)
+16713
+Fully Online
+0
+Closed
+LEC
+ONLINE
+Fr
+10:00am-12:45pm
+Qi,Ruobin
+ 
+ 
+Close Section List
+COMP 545 - CLOUD COMPUTING ( LEC  3 Units )
+( 1 Section )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+01
+Textbooks (Follett)
+16715
+0
+Closed
+LEC
+JD2221
+MoWe
+04:00pm-05:15pm
+Modarresi,Alex
+ 
+ 
+Close Section List
+COMP 565 - ADV COMP GRAPHICS ( SEM  3 Units )
+( 2 Sections )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+01
+Textbooks (Follett)
+15937
+18
+Open
+SEM
+JD1618
+Th
+07:00pm-09:45pm
+Staff
+ 
+ 
+Details
+1
+02
+Textbooks (Follett)
+16485
+9
+Open
+SEM
+JD2217
+Mo
+07:00pm-09:45pm
+Staff
+ 
+ 
+Close Section List
+COMP 569 - ARTIFICIAL INTELL ( LEC  3 Units )
+( 1 Section )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+01
+Textbooks (Follett)
+16655
+0
+Closed
+LEC
+JD1538
+Tu
+07:00pm-09:45pm
+Staff
+ 
+ 
+Close Section List
+COMP 583 - SW ENGR MGMT ( LEC  3 Units )
+( 2 Sections )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+02
+Textbooks (Follett)
+16472
+16
+Open
+LEC
+JD1600A
+We
+07:00pm-09:45pm
+Staff
+ 
+ 
+Details
+1
+03
+Textbooks (Follett)
+16741
+11
+Open
+LEC
+JD2221
+Fr
+02:30pm-05:15pm
+Staff
+ 
+ 
+Close Section List
+COMP 584 - ADV WEB ENGR ( SEM  3 Units )
+( 1 Section )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Online Type	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+01
+Textbooks (Follett)
+16084
+Fully Online
+0
+Closed
+SEM
+ONLINE
+Fr
+07:00pm-09:45pm
+Staff
+ 
+ 
+Close Section List
+COMP 585 - GRAPH USRS INTRFC ( SEM  3 Units )
+( 1 Section )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+01
+Textbooks (Follett)
+16117
+21
+Open
+SEM
+JD2217
+Fr
+07:00pm-09:45pm
+Staff
+ 
+ 
+Close Section List
+COMP 586 - OO SOFTWARE DEV ( SEM  3 Units )
+( 1 Section )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+03
+Textbooks (Follett)
+16742
+12
+Open
+SEM
+JD1107
+MoWe
+04:00pm-05:15pm
+Staff
+ 
+ 
+Close Section List
+COMP 589 - SOFTWARE METRICS ( SEM  3 Units )
+( 1 Section )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Online Type	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+01
+Textbooks (Follett)
+16143
+Fully Online
+0
+Closed
+SEM
+ONLINE
+Th
+07:00pm-09:45pm
+Staff
+ 
+ 
+Close Section List
+COMP 610 - DATA STRCT+ALGOR ( SEM  3 Units )
+( 1 Section )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+01
+Textbooks (Follett)
+15821
+25
+Open
+SEM
+JD3508
+TuTh
+01:00pm-02:15pm
+Noga,John J
+ 
+ 
+Close Section List
+COMP 620 - COMP SYST ARCHITE ( SEM  3 Units )
+( 1 Section )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+01
+Textbooks (Follett)
+16457
+25
+Open
+SEM
+JD1105
+Tu
+05:00pm-07:45pm
+Asadinia,Marjan
+ 
+ 
+Close Section List
+COMP 640 - DATABASE SYST DSGN ( LEC  3 Units )
+( 1 Section )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Online Type	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+01
+Textbooks (Follett)
+16716
+Fully Online
+28
+Open
+LEC
+ONLINE
+We
+07:00pm-09:45pm
+Staff
+ 
+ 
+Close Section List
+COMP 641 - FUND DATA SCIENCE ( LEC  3 Units )
+( 1 Section )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Online Type	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+01
+Textbooks (Follett)
+16717
+Fully Online
+28
+Open
+LEC
+ONLINE
+Fr
+10:00am-12:45pm
+Hoque,Misbah Ul
+ 
+ 
+Close Section List
+COMP 643 - DEEP LEARNING ( LEC  3 Units )
+( 1 Section )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+01
+Textbooks (Follett)
+16718
+26
+Open
+LEC
+JD2216
+TuTh
+01:00pm-02:15pm
+Staff
+ 
+ 
+Close Section List
+COMP 646 - GENERATIVE AI ( LEC  3 Units )
+( 1 Section )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+01
+Textbooks (Follett)
+20708
+24
+Open
+LEC
+JD1104
+Tu
+10:00am-12:45pm
+Hasan,Rashida
+ 
+ 
+Close Section List
+COMP 680 - ADV TOPICS SWE ( SEM  3 Units )
+( 1 Section )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+02
+Textbooks (Follett)
+16530
+24
+Open
+SEM
+JD1104
+Mo
+07:00pm-09:45pm
+Staff
+ 
+ 
+Close Section List
+COMP 696C - DIR GRAD RESEARCH ( SUP  3 Units )
+( 13 Sections )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+01
+Textbooks (Follett)
+15828
+2
+Open
+SUP
+ONCAMP
+ 
+ARR
+Wang,Taehyung
+ 
+Dept
+Details
+1
+02
+Textbooks (Follett)
+15891
+4
+Open
+SUP
+ONCAMP
+ 
+ARR
+Asadinia,Marjan
+ 
+Dept
+Details
+1
+03
+Textbooks (Follett)
+15897
+4
+Open
+SUP
+ONCAMP
+ 
+ARR
+Verma,Abhishek
+ 
+Dept
+Details
+1
+04
+Textbooks (Follett)
+15899
+4
+Open
+SUP
+ONCAMP
+ 
+ARR
+Staff
+ 
+Dept
+Details
+1
+05
+Textbooks (Follett)
+15901
+4
+Open
+SUP
+ONCAMP
+ 
+ARR
+Staff
+ 
+Dept
+Details
+1
+06
+Textbooks (Follett)
+16083
+4
+Open
+SUP
+ONCAMP
+ 
+ARR
+Staff
+ 
+Dept
+Details
+1
+07
+Textbooks (Follett)
+16104
+4
+Open
+SUP
+ONCAMP
+ 
+ARR
+Staff
+ 
+Dept
+Details
+1
+08
+Textbooks (Follett)
+16105
+4
+Open
+SUP
+ONCAMP
+ 
+ARR
+Staff
+ 
+Dept
+Details
+1
+09
+Textbooks (Follett)
+16106
+4
+Open
+SUP
+ONCAMP
+ 
+ARR
+Staff
+ 
+Dept
+Details
+1
+12
+Textbooks (Follett)
+16492
+4
+Open
+SUP
+ONCAMP
+ 
+ARR
+Staff
+ 
+Dept
+Details
+1
+13
+Textbooks (Follett)
+16548
+4
+Open
+SUP
+ONCAMP
+ 
+ARR
+Staff
+ 
+Dept
+Details
+1
+14
+Textbooks (Follett)
+16549
+4
+Open
+SUP
+ONCAMP
+ 
+ARR
+Staff
+ 
+Dept
+Details
+1
+15
+Textbooks (Follett)
+16550
+4
+Open
+SUP
+ONCAMP
+ 
+ARR
+Staff
+ 
+Dept
+Close Section List
+COMP 698C - THESIS ( SUP  3 Units )
+( 20 Sections )
+Class Section List
+Detail	Sesn	Sect	 	Class#	Regular
+Seats
+Available	Enrl Stat	Comp	Loc (Map)	Days	Time	Instructor	Cohort	Consent
+Details
+1
+01
+Textbooks (Follett)
+15827
+4
+Open
+SUP
+ONCAMP
+ 
+ARR
+Wang,Taehyung
+ 
+Dept
+Details
+1
+02
+Textbooks (Follett)
+15892
+6
+Open
+SUP
+ONCAMP
+ 
+ARR
+Hasan,Rashida
+ 
+Dept
+Details
+1
+03
+Textbooks (Follett)
+15898
+6
+Open
+SUP
+ONCAMP
+ 
+ARR
+Staff
+ 
+Dept
+Details
+1
+04
+Textbooks (Follett)
+15900
+6
+Open
+SUP
+ONCAMP
+ 
+ARR
+Staff
+ 
+Dept
+Details
+1
+05
+Textbooks (Follett)
+15928
+6
+Open
+SUP
+ONCAMP
+ 
+ARR
+Staff
+ 
+Dept
+Details
+1
+06
+Textbooks (Follett)
+15930
+6
+Open
+SUP
+ONCAMP
+ 
+ARR
+Staff
+ 
+Dept
+Details
+1
+07
+Textbooks (Follett)
+15933
+6
+Open
+SUP
+ONCAMP
+ 
+ARR
+Staff
+ 
+Dept
+Details
+1
+08
+Textbooks (Follett)
+16107
+6
+Open
+SUP
+ONCAMP
+ 
+ARR
+Staff
+ 
+Dept
+Details
+1
+09
+Textbooks (Follett)
+16108
+6
+Open
+SUP
+ONCAMP
+ 
+ARR
+Staff
+ 
+Dept
+Details
+1
+10
+Textbooks (Follett)
+16109
+6
+Open
+SUP
+ONCAMP
+ 
+ARR
+Staff
+ 
+Dept
+Details
+1
+11
+Textbooks (Follett)
+16535
+6
+Open
+SUP
+ONCAMP
+ 
+ARR
+Staff
+ 
+Dept
+Details
+1
+12
+Textbooks (Follett)
+16536
+6
+Open
+SUP
+ONCAMP
+ 
+ARR
+Staff
+ 
+Dept
+Details
+1
+13
+Textbooks (Follett)
+16537
+6
+Open
+SUP
+ONCAMP
+ 
+ARR
+Staff
+ 
+Dept
+Details
+1
+14
+Textbooks (Follett)
+16538
+6
+Open
+SUP
+ONCAMP
+ 
+ARR
+Staff
+ 
+Dept
+Details
+1
+15
+Textbooks (Follett)
+16539
+6
+Open
+SUP
+ONCAMP
+ 
+ARR
+Staff
+ 
+Dept
+Details
+1
+16
+Textbooks (Follett)
+16540
+6
+Open
+SUP
+ONCAMP
+ 
+ARR
+Staff
+ 
+Dept
+Details
+1
+17
+Textbooks (Follett)
+16541
+6
+Open
+SUP
+ONCAMP
+ 
+ARR
+Staff
+ 
+Dept
+Details
+1
+18
+Textbooks (Follett)
+16542
+6
+Open
+SUP
+ONCAMP
+ 
+ARR
+Staff
+ 
+Dept
+Details
+1
+19
+Textbooks (Follett)
+16543
+6
+Open
+SUP
+ONCAMP
+ 
+ARR
+Staff
+ 
+Dept
+Details
+1
+20
+Textbooks (Follett)
+16544
+6
+Open
+SUP
+ONCAMP
+ 
+ARR
+Staff
+ 
+Dept
+View Course Catalog
+GoTo Top of The Page

@@ -1,0 +1,6126 @@
+{
+ "term": "Spring 2027",
+ "source": "CSUN class search (copied text)",
+ "sections": [
+  {
+   "course_id": "COMP 100",
+   "subject": "COMP",
+   "title_abbrev": "COMPTRS/IMPCT-USE",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "03",
+   "class_number": "15787",
+   "online_type": "",
+   "location": "JD1105",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 600,
+     "end_minute": 675
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Bendavid,Cecile S",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 100",
+   "subject": "COMP",
+   "title_abbrev": "COMPTRS/IMPCT-USE",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "04",
+   "class_number": "15868",
+   "online_type": "",
+   "location": "JD1105",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 690,
+     "end_minute": 765
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Bendavid,Cecile S",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 100",
+   "subject": "COMP",
+   "title_abbrev": "COMPTRS/IMPCT-USE",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "05",
+   "class_number": "15793",
+   "online_type": "Fully Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 600,
+     "end_minute": 675
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Bendavid,Cecile S",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 110",
+   "subject": "COMP",
+   "title_abbrev": "INTRO ALGRTH/PROG",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "01",
+   "class_number": "16014",
+   "online_type": "",
+   "location": "JD1107",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 510,
+     "end_minute": 585
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 15,
+   "status": "Open",
+   "instructor": "Zartoshty,Bahram",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 110",
+   "subject": "COMP",
+   "title_abbrev": "INTRO ALGRTH/PROG",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "03",
+   "class_number": "15798",
+   "online_type": "Fully Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 1140,
+     "end_minute": 1215
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 12,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 110",
+   "subject": "COMP",
+   "title_abbrev": "INTRO ALGRTH/PROG",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "05",
+   "class_number": "15952",
+   "online_type": "",
+   "location": "JD1107",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 1140,
+     "end_minute": 1215
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 25,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 110",
+   "subject": "COMP",
+   "title_abbrev": "INTRO ALGRTH/PROG",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "07",
+   "class_number": "16161",
+   "online_type": "Fully Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 690,
+     "end_minute": 765
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 18,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 110",
+   "subject": "COMP",
+   "title_abbrev": "INTRO ALGRTH/PROG",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "08",
+   "class_number": "16259",
+   "online_type": "",
+   "location": "JD2213",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 600,
+     "end_minute": 675
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 9,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 110",
+   "subject": "COMP",
+   "title_abbrev": "INTRO ALGRTH/PROG",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "09",
+   "class_number": "16615",
+   "online_type": "",
+   "location": "JD1107",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 780,
+     "end_minute": 855
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 4,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 110",
+   "subject": "COMP",
+   "title_abbrev": "INTRO ALGRTH/PROG",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "10",
+   "class_number": "16622",
+   "online_type": "Fully Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 600,
+     "end_minute": 675
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 25,
+   "status": "Open",
+   "instructor": "Jalali,Maryam",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 110L",
+   "subject": "COMP",
+   "title_abbrev": "ALGRTH/PROG LAB",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "01",
+   "class_number": "16013",
+   "online_type": "",
+   "location": "JD1107",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 600,
+     "end_minute": 675
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 15,
+   "status": "Open",
+   "instructor": "Zartoshty,Bahram",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 110L",
+   "subject": "COMP",
+   "title_abbrev": "ALGRTH/PROG LAB",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "03",
+   "class_number": "15799",
+   "online_type": "Fully Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 1230,
+     "end_minute": 1305
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 12,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 110L",
+   "subject": "COMP",
+   "title_abbrev": "ALGRTH/PROG LAB",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "05",
+   "class_number": "15953",
+   "online_type": "",
+   "location": "JD1107",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 1230,
+     "end_minute": 1305
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 25,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 110L",
+   "subject": "COMP",
+   "title_abbrev": "ALGRTH/PROG LAB",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "07",
+   "class_number": "16162",
+   "online_type": "Fully Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 690,
+     "end_minute": 765
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 18,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 110L",
+   "subject": "COMP",
+   "title_abbrev": "ALGRTH/PROG LAB",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "08",
+   "class_number": "16260",
+   "online_type": "",
+   "location": "JD2213",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 690,
+     "end_minute": 765
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 9,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 110L",
+   "subject": "COMP",
+   "title_abbrev": "ALGRTH/PROG LAB",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "09",
+   "class_number": "16616",
+   "online_type": "",
+   "location": "JD1107",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 870,
+     "end_minute": 945
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 4,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 110L",
+   "subject": "COMP",
+   "title_abbrev": "ALGRTH/PROG LAB",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "10",
+   "class_number": "16623",
+   "online_type": "Fully Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 690,
+     "end_minute": 765
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 8,
+   "status": "Open",
+   "instructor": "Jalali,Maryam",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 110L",
+   "subject": "COMP",
+   "title_abbrev": "ALGRTH/PROG LAB",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "11",
+   "class_number": "20843",
+   "online_type": "Fully Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Fri"
+     ],
+     "start_minute": 690,
+     "end_minute": 855
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 17,
+   "status": "Open",
+   "instructor": "Jalali,Maryam",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 111B",
+   "subject": "COMP",
+   "title_abbrev": "ALGRTH PROG B",
+   "component": "LEC",
+   "units": 2.0,
+   "section_number": "01",
+   "class_number": "16417",
+   "online_type": "",
+   "location": "JD1618",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 510,
+     "end_minute": 560
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 12,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": "Dept"
+  },
+  {
+   "course_id": "COMP 111BL",
+   "subject": "COMP",
+   "title_abbrev": "ALGRTH PROG B LAB",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "01",
+   "class_number": "16415",
+   "online_type": "",
+   "location": "JD1618",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 570,
+     "end_minute": 645
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 12,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": "Dept"
+  },
+  {
+   "course_id": "COMP 122",
+   "subject": "COMP",
+   "title_abbrev": "COMP ARCH ASSEM",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "01",
+   "class_number": "15802",
+   "online_type": "",
+   "location": "JD2213",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 600,
+     "end_minute": 675
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 13,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 122",
+   "subject": "COMP",
+   "title_abbrev": "COMP ARCH ASSEM",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "03",
+   "class_number": "16097",
+   "online_type": "",
+   "location": "JD2213",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 870,
+     "end_minute": 945
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 14,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 122",
+   "subject": "COMP",
+   "title_abbrev": "COMP ARCH ASSEM",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "04",
+   "class_number": "16098",
+   "online_type": "Fully Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 1080,
+     "end_minute": 1155
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 12,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 122",
+   "subject": "COMP",
+   "title_abbrev": "COMP ARCH ASSEM",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "10",
+   "class_number": "20679",
+   "online_type": "Fully Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 600,
+     "end_minute": 675
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 27,
+   "status": "Open",
+   "instructor": "Ebrahimi,Mahdi",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 122L",
+   "subject": "COMP",
+   "title_abbrev": "COMP ARCH ASSEM",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "01",
+   "class_number": "15803",
+   "online_type": "",
+   "location": "JD2213",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 690,
+     "end_minute": 765
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 13,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 122L",
+   "subject": "COMP",
+   "title_abbrev": "COMP ARCH ASSEM",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "03",
+   "class_number": "16099",
+   "online_type": "",
+   "location": "JD2213",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 960,
+     "end_minute": 1035
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 14,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 122L",
+   "subject": "COMP",
+   "title_abbrev": "COMP ARCH ASSEM",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "04",
+   "class_number": "16100",
+   "online_type": "Fully Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 1170,
+     "end_minute": 1245
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 11,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 122L",
+   "subject": "COMP",
+   "title_abbrev": "COMP ARCH ASSEM",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "11",
+   "class_number": "20680",
+   "online_type": "Fully Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 510,
+     "end_minute": 585
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 15,
+   "status": "Open",
+   "instructor": "Ebrahimi,Mahdi",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 122L",
+   "subject": "COMP",
+   "title_abbrev": "COMP ARCH ASSEM",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "12",
+   "class_number": "20681",
+   "online_type": "Fully Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 720,
+     "end_minute": 795
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 13,
+   "status": "Open",
+   "instructor": "Ebrahimi,Mahdi",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 182",
+   "subject": "COMP",
+   "title_abbrev": "DATA STRCT/PR DSG",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "01",
+   "class_number": "15806",
+   "online_type": "Fully Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Fri"
+     ],
+     "start_minute": 780,
+     "end_minute": 945
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 182",
+   "subject": "COMP",
+   "title_abbrev": "DATA STRCT/PR DSG",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "02",
+   "class_number": "15808",
+   "online_type": "Fully Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Sat"
+     ],
+     "start_minute": 600,
+     "end_minute": 765
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 16,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 182",
+   "subject": "COMP",
+   "title_abbrev": "DATA STRCT/PR DSG",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "04",
+   "class_number": "16045",
+   "online_type": "",
+   "location": "JD1105",
+   "meetings": [
+    {
+     "days": [
+      "Sat"
+     ],
+     "start_minute": 600,
+     "end_minute": 765
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 27,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 182",
+   "subject": "COMP",
+   "title_abbrev": "DATA STRCT/PR DSG",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "06",
+   "class_number": "16267",
+   "online_type": "",
+   "location": "JD1105",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 1080,
+     "end_minute": 1155
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 20,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 182",
+   "subject": "COMP",
+   "title_abbrev": "DATA STRCT/PR DSG",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "15",
+   "class_number": "16360",
+   "online_type": "",
+   "location": "JD1600",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 690,
+     "end_minute": 765
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 24,
+   "status": "Open",
+   "instructor": "Zartoshty,Bahram",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 182L",
+   "subject": "COMP",
+   "title_abbrev": "DATA STRUCTURES LAB",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "01",
+   "class_number": "15807",
+   "online_type": "Fully Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Fri"
+     ],
+     "start_minute": 960,
+     "end_minute": 1125
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 182L",
+   "subject": "COMP",
+   "title_abbrev": "DATA STRUCTURES LAB",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "02",
+   "class_number": "15809",
+   "online_type": "Fully Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Sat"
+     ],
+     "start_minute": 840,
+     "end_minute": 1005
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 16,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 182L",
+   "subject": "COMP",
+   "title_abbrev": "DATA STRUCTURES LAB",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "04",
+   "class_number": "16046",
+   "online_type": "",
+   "location": "JD1105",
+   "meetings": [
+    {
+     "days": [
+      "Sat"
+     ],
+     "start_minute": 840,
+     "end_minute": 1005
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 27,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 182L",
+   "subject": "COMP",
+   "title_abbrev": "DATA STRUCTURES LAB",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "06",
+   "class_number": "16269",
+   "online_type": "",
+   "location": "JD1105",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 1170,
+     "end_minute": 1245
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 20,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 182L",
+   "subject": "COMP",
+   "title_abbrev": "DATA STRUCTURES LAB",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "15",
+   "class_number": "16362",
+   "online_type": "Fully Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 870,
+     "end_minute": 945
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 3,
+   "status": "Open",
+   "instructor": "Zartoshty,Bahram",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 182L",
+   "subject": "COMP",
+   "title_abbrev": "DATA STRUCTURES LAB",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "16",
+   "class_number": "16363",
+   "online_type": "Fully Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 960,
+     "end_minute": 1035
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 21,
+   "status": "Open",
+   "instructor": "Zartoshty,Bahram",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 222",
+   "subject": "COMP",
+   "title_abbrev": "COMPUTER ORGNZTON",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "02",
+   "class_number": "15811",
+   "online_type": "",
+   "location": "JD1618",
+   "meetings": [
+    {
+     "days": [
+      "Mon"
+     ],
+     "start_minute": 1020,
+     "end_minute": 1185
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 28,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 222",
+   "subject": "COMP",
+   "title_abbrev": "COMPUTER ORGNZTON",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "03",
+   "class_number": "16324",
+   "online_type": "",
+   "location": "JD3510",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 870,
+     "end_minute": 945
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 11,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 222",
+   "subject": "COMP",
+   "title_abbrev": "COMPUTER ORGNZTON",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "04",
+   "class_number": "16414",
+   "online_type": "",
+   "location": "JD3510",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 870,
+     "end_minute": 945
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 14,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 222",
+   "subject": "COMP",
+   "title_abbrev": "COMPUTER ORGNZTON",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "05",
+   "class_number": "16500",
+   "online_type": "",
+   "location": "JD3508",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 1020,
+     "end_minute": 1095
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 28,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 222",
+   "subject": "COMP",
+   "title_abbrev": "COMPUTER ORGNZTON",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "06",
+   "class_number": "16501",
+   "online_type": "",
+   "location": "JD3508",
+   "meetings": [
+    {
+     "days": [
+      "Tue"
+     ],
+     "start_minute": 1140,
+     "end_minute": 1305
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 10,
+   "status": "Open",
+   "instructor": "McIlhenny,Robert D",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 256",
+   "subject": "COMP",
+   "title_abbrev": "DISC STRUCT",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "01",
+   "class_number": "16085",
+   "online_type": "",
+   "location": "JD1600",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 600,
+     "end_minute": 675
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 18,
+   "status": "Open",
+   "instructor": "Tasrin,Tasmia",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 256",
+   "subject": "COMP",
+   "title_abbrev": "DISC STRUCT",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "02",
+   "class_number": "16325",
+   "online_type": "Campus Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 600,
+     "end_minute": 675
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 15,
+   "status": "Open",
+   "instructor": "Mkrtchyan,Katya",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 256",
+   "subject": "COMP",
+   "title_abbrev": "DISC STRUCT",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "03",
+   "class_number": "16468",
+   "online_type": "",
+   "location": "JD1618",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 780,
+     "end_minute": 855
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 12,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 256L",
+   "subject": "COMP",
+   "title_abbrev": "DISC STRUCT LAB",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "01",
+   "class_number": "16086",
+   "online_type": "",
+   "location": "JD1600",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 690,
+     "end_minute": 765
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 18,
+   "status": "Open",
+   "instructor": "Tasrin,Tasmia",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 256L",
+   "subject": "COMP",
+   "title_abbrev": "DISC STRUCT LAB",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "02",
+   "class_number": "16326",
+   "online_type": "Campus Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 690,
+     "end_minute": 765
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 15,
+   "status": "Open",
+   "instructor": "Mkrtchyan,Katya",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 256L",
+   "subject": "COMP",
+   "title_abbrev": "DISC STRUCT LAB",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "03",
+   "class_number": "16469",
+   "online_type": "",
+   "location": "JD1618",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 870,
+     "end_minute": 945
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 12,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 282",
+   "subject": "COMP",
+   "title_abbrev": "ADV DATA STRUCT",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "01",
+   "class_number": "15992",
+   "online_type": "",
+   "location": "JD3520",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 870,
+     "end_minute": 945
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 19,
+   "status": "Open",
+   "instructor": "Hsu,Wen Chin",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 282",
+   "subject": "COMP",
+   "title_abbrev": "ADV DATA STRUCT",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "02",
+   "class_number": "15813",
+   "online_type": "",
+   "location": "JD3520",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 780,
+     "end_minute": 855
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 20,
+   "status": "Open",
+   "instructor": "Hsu,Wen Chin",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 282",
+   "subject": "COMP",
+   "title_abbrev": "ADV DATA STRUCT",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "03",
+   "class_number": "16209",
+   "online_type": "",
+   "location": "JD1107",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 1140,
+     "end_minute": 1215
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 26,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 282",
+   "subject": "COMP",
+   "title_abbrev": "ADV DATA STRUCT",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "07",
+   "class_number": "16619",
+   "online_type": "",
+   "location": "JD3510",
+   "meetings": [
+    {
+     "days": [
+      "Wed"
+     ],
+     "start_minute": 600,
+     "end_minute": 765
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 19,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 282",
+   "subject": "COMP",
+   "title_abbrev": "ADV DATA STRUCT",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "08",
+   "class_number": "16659",
+   "online_type": "Fully Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Mon"
+     ],
+     "start_minute": 1140,
+     "end_minute": 1305
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 3,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 282",
+   "subject": "COMP",
+   "title_abbrev": "ADV DATA STRUCT",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "09",
+   "class_number": "16660",
+   "online_type": "Fully Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Fri"
+     ],
+     "start_minute": 600,
+     "end_minute": 765
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 9,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 310",
+   "subject": "COMP",
+   "title_abbrev": "AUTO LANG+COMPUTN",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "01",
+   "class_number": "15814",
+   "online_type": "",
+   "location": "JD3508",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 690,
+     "end_minute": 765
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Mkrtchyan,Katya",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 310",
+   "subject": "COMP",
+   "title_abbrev": "AUTO LANG+COMPUTN",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "02",
+   "class_number": "16001",
+   "online_type": "",
+   "location": "JD1600",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 600,
+     "end_minute": 675
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 12,
+   "status": "Open",
+   "instructor": "Mkrtchyan,Katya",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 310",
+   "subject": "COMP",
+   "title_abbrev": "AUTO LANG+COMPUTN",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "04",
+   "class_number": "16470",
+   "online_type": "",
+   "location": "JD3510",
+   "meetings": [
+    {
+     "days": [
+      "Sat"
+     ],
+     "start_minute": 600,
+     "end_minute": 765
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 21,
+   "status": "Open",
+   "instructor": "Noga,John J",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 310",
+   "subject": "COMP",
+   "title_abbrev": "AUTO LANG+COMPUTN",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "05",
+   "class_number": "16471",
+   "online_type": "Campus Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Wed"
+     ],
+     "start_minute": 1020,
+     "end_minute": 1185
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 4,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 310",
+   "subject": "COMP",
+   "title_abbrev": "AUTO LANG+COMPUTN",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "06",
+   "class_number": "16506",
+   "online_type": "Fully Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 1020,
+     "end_minute": 1095
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 310",
+   "subject": "COMP",
+   "title_abbrev": "AUTO LANG+COMPUTN",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "08",
+   "class_number": "16624",
+   "online_type": "",
+   "location": "SG108",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 600,
+     "end_minute": 675
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 15,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 310",
+   "subject": "COMP",
+   "title_abbrev": "AUTO LANG+COMPUTN",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "10",
+   "class_number": "16695",
+   "online_type": "",
+   "location": "JD2221",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 870,
+     "end_minute": 945
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 14,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 322",
+   "subject": "COMP",
+   "title_abbrev": "INTRO OPRTNG SYST",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "03",
+   "class_number": "16460",
+   "online_type": "Fully Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Thu"
+     ],
+     "start_minute": 780,
+     "end_minute": 945
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Qi,Ruobin",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 322",
+   "subject": "COMP",
+   "title_abbrev": "INTRO OPRTNG SYST",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "04",
+   "class_number": "16620",
+   "online_type": "",
+   "location": "JD1104",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 510,
+     "end_minute": 585
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 6,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 322",
+   "subject": "COMP",
+   "title_abbrev": "INTRO OPRTNG SYST",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "05",
+   "class_number": "16626",
+   "online_type": "",
+   "location": "JD1600",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 1140,
+     "end_minute": 1215
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "McIlhenny,Robert D",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 322",
+   "subject": "COMP",
+   "title_abbrev": "INTRO OPRTNG SYST",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "06",
+   "class_number": "16691",
+   "online_type": "",
+   "location": "JD1105",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 600,
+     "end_minute": 675
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 322",
+   "subject": "COMP",
+   "title_abbrev": "INTRO OPRTNG SYST",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "10",
+   "class_number": "16286",
+   "online_type": "Fully Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 600,
+     "end_minute": 675
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 1,
+   "status": "Open",
+   "instructor": "Ebrahimi,Mahdi",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 322L",
+   "subject": "COMP",
+   "title_abbrev": "OPRTNG SYSTMS LAB",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "03",
+   "class_number": "16461",
+   "online_type": "Fully Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Thu"
+     ],
+     "start_minute": 1020,
+     "end_minute": 1185
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Qi,Ruobin",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 322L",
+   "subject": "COMP",
+   "title_abbrev": "OPRTNG SYSTMS LAB",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "04",
+   "class_number": "16621",
+   "online_type": "",
+   "location": "JD1104",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 600,
+     "end_minute": 675
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 6,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 322L",
+   "subject": "COMP",
+   "title_abbrev": "OPRTNG SYSTMS LAB",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "05",
+   "class_number": "16627",
+   "online_type": "",
+   "location": "JD1600",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 1230,
+     "end_minute": 1305
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "McIlhenny,Robert D",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 322L",
+   "subject": "COMP",
+   "title_abbrev": "OPRTNG SYSTMS LAB",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "06",
+   "class_number": "16692",
+   "online_type": "",
+   "location": "JD1105",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 690,
+     "end_minute": 765
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 322L",
+   "subject": "COMP",
+   "title_abbrev": "OPRTNG SYSTMS LAB",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "10",
+   "class_number": "16272",
+   "online_type": "Fully Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 510,
+     "end_minute": 585
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Ebrahimi,Mahdi",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 322L",
+   "subject": "COMP",
+   "title_abbrev": "OPRTNG SYSTMS LAB",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "11",
+   "class_number": "16287",
+   "online_type": "Fully Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 720,
+     "end_minute": 795
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Ebrahimi,Mahdi",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 324",
+   "subject": "COMP",
+   "title_abbrev": "NETWRKS AND SECURITY",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "01",
+   "class_number": "16583",
+   "online_type": "Fully Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Sat"
+     ],
+     "start_minute": 660,
+     "end_minute": 825
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 324",
+   "subject": "COMP",
+   "title_abbrev": "NETWRKS AND SECURITY",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "03",
+   "class_number": "16585",
+   "online_type": "Fully Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 870,
+     "end_minute": 945
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Li,Jiacheng",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 324",
+   "subject": "COMP",
+   "title_abbrev": "NETWRKS AND SECURITY",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "04",
+   "class_number": "16586",
+   "online_type": "",
+   "location": "JD3520",
+   "meetings": [
+    {
+     "days": [
+      "Mon"
+     ],
+     "start_minute": 1140,
+     "end_minute": 1305
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 6,
+   "status": "Open",
+   "instructor": "Li,Jiacheng",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 324",
+   "subject": "COMP",
+   "title_abbrev": "NETWRKS AND SECURITY",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "05",
+   "class_number": "16689",
+   "online_type": "",
+   "location": "JD1600",
+   "meetings": [
+    {
+     "days": [
+      "Fri"
+     ],
+     "start_minute": 1140,
+     "end_minute": 1305
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 24,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 324",
+   "subject": "COMP",
+   "title_abbrev": "NETWRKS AND SECURITY",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "06",
+   "class_number": "20685",
+   "online_type": "",
+   "location": "JD2216",
+   "meetings": [
+    {
+     "days": [
+      "Fri"
+     ],
+     "start_minute": 720,
+     "end_minute": 885
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 14,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 324",
+   "subject": "COMP",
+   "title_abbrev": "NETWRKS AND SECURITY",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "07",
+   "class_number": "20686",
+   "online_type": "",
+   "location": "JD1618",
+   "meetings": [
+    {
+     "days": [
+      "Tue"
+     ],
+     "start_minute": 1020,
+     "end_minute": 1185
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 14,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 333",
+   "subject": "COMP",
+   "title_abbrev": "CONCPTS PROG LANG",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "01",
+   "class_number": "15812",
+   "online_type": "",
+   "location": "JD1107",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 690,
+     "end_minute": 765
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Dewey,Kyle T",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 333",
+   "subject": "COMP",
+   "title_abbrev": "CONCPTS PROG LANG",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "03",
+   "class_number": "16327",
+   "online_type": "",
+   "location": "JD3508",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 870,
+     "end_minute": 945
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Dewey,Kyle T",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 333",
+   "subject": "COMP",
+   "title_abbrev": "CONCPTS PROG LANG",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "05",
+   "class_number": "16488",
+   "online_type": "",
+   "location": "JD3508",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 690,
+     "end_minute": 765
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Dewey,Kyle T",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 333",
+   "subject": "COMP",
+   "title_abbrev": "CONCPTS PROG LANG",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "06",
+   "class_number": "16508",
+   "online_type": "",
+   "location": "JD2213",
+   "meetings": [
+    {
+     "days": [
+      "Sat"
+     ],
+     "start_minute": 480,
+     "end_minute": 645
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 21,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 380",
+   "subject": "COMP",
+   "title_abbrev": "INTRO SE PROJ",
+   "component": "LEC",
+   "units": 2.0,
+   "section_number": "02",
+   "class_number": "15818",
+   "online_type": "",
+   "location": "JD3510",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 1170,
+     "end_minute": 1220
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 20,
+   "status": "Open",
+   "instructor": "Wang,Taehyung",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 380",
+   "subject": "COMP",
+   "title_abbrev": "INTRO SE PROJ",
+   "component": "LEC",
+   "units": 2.0,
+   "section_number": "03",
+   "class_number": "16101",
+   "online_type": "",
+   "location": "JD1107",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 510,
+     "end_minute": 560
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Weerasinghe,Shakthi",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 380",
+   "subject": "COMP",
+   "title_abbrev": "INTRO SE PROJ",
+   "component": "LEC",
+   "units": 2.0,
+   "section_number": "04",
+   "class_number": "16328",
+   "online_type": "Fully Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Mon"
+     ],
+     "start_minute": 1020,
+     "end_minute": 1120
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 380",
+   "subject": "COMP",
+   "title_abbrev": "INTRO SE PROJ",
+   "component": "LEC",
+   "units": 2.0,
+   "section_number": "05",
+   "class_number": "16477",
+   "online_type": "",
+   "location": "JD3508",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 990,
+     "end_minute": 1040
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 7,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 380",
+   "subject": "COMP",
+   "title_abbrev": "INTRO SE PROJ",
+   "component": "LEC",
+   "units": 2.0,
+   "section_number": "06",
+   "class_number": "16510",
+   "online_type": "",
+   "location": "JD2213",
+   "meetings": [
+    {
+     "days": [
+      "Sat"
+     ],
+     "start_minute": 720,
+     "end_minute": 820
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 16,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 380",
+   "subject": "COMP",
+   "title_abbrev": "INTRO SE PROJ",
+   "component": "LEC",
+   "units": 2.0,
+   "section_number": "10",
+   "class_number": "16679",
+   "online_type": "",
+   "location": "JD1105",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 780,
+     "end_minute": 830
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Weerasinghe,Shakthi",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 380L",
+   "subject": "COMP",
+   "title_abbrev": "SOFTWARE ENGR LAB",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "02",
+   "class_number": "15819",
+   "online_type": "",
+   "location": "JD3510",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 1230,
+     "end_minute": 1305
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 20,
+   "status": "Open",
+   "instructor": "Wang,Taehyung",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 380L",
+   "subject": "COMP",
+   "title_abbrev": "SOFTWARE ENGR LAB",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "03",
+   "class_number": "16102",
+   "online_type": "",
+   "location": "JD1107",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 570,
+     "end_minute": 645
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Weerasinghe,Shakthi",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 380L",
+   "subject": "COMP",
+   "title_abbrev": "SOFTWARE ENGR LAB",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "04",
+   "class_number": "16330",
+   "online_type": "Fully Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Mon"
+     ],
+     "start_minute": 1140,
+     "end_minute": 1305
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 380L",
+   "subject": "COMP",
+   "title_abbrev": "SOFTWARE ENGR LAB",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "05",
+   "class_number": "16478",
+   "online_type": "",
+   "location": "JD3508",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 1050,
+     "end_minute": 1125
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 7,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 380L",
+   "subject": "COMP",
+   "title_abbrev": "SOFTWARE ENGR LAB",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "06",
+   "class_number": "16512",
+   "online_type": "",
+   "location": "JD2213",
+   "meetings": [
+    {
+     "days": [
+      "Sat"
+     ],
+     "start_minute": 840,
+     "end_minute": 1005
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 16,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 380L",
+   "subject": "COMP",
+   "title_abbrev": "SOFTWARE ENGR LAB",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "10",
+   "class_number": "16680",
+   "online_type": "",
+   "location": "JD1105",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 840,
+     "end_minute": 915
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Weerasinghe,Shakthi",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 429",
+   "subject": "COMP",
+   "title_abbrev": "COMP NETWRK SFTWR",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "03",
+   "class_number": "16528",
+   "online_type": "Fully Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Sat"
+     ],
+     "start_minute": 600,
+     "end_minute": 765
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 430",
+   "subject": "COMP",
+   "title_abbrev": "LANG DSGN+COMPLRS",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "01",
+   "class_number": "16386",
+   "online_type": "",
+   "location": "JD2216",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 870,
+     "end_minute": 945
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Dewey,Kyle T",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 440",
+   "subject": "COMP",
+   "title_abbrev": "DATABASE DESIGN",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "01",
+   "class_number": "16160",
+   "online_type": "Fully Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Thu"
+     ],
+     "start_minute": 1140,
+     "end_minute": 1305
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 15,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 440",
+   "subject": "COMP",
+   "title_abbrev": "DATABASE DESIGN",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "02",
+   "class_number": "16246",
+   "online_type": "",
+   "location": "JD1538",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 600,
+     "end_minute": 675
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 19,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 440",
+   "subject": "COMP",
+   "title_abbrev": "DATABASE DESIGN",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "03",
+   "class_number": "16464",
+   "online_type": "Fully Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Sat"
+     ],
+     "start_minute": 840,
+     "end_minute": 1005
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 16,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 440",
+   "subject": "COMP",
+   "title_abbrev": "DATABASE DESIGN",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "06",
+   "class_number": "16662",
+   "online_type": "Fully Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Wed"
+     ],
+     "start_minute": 1140,
+     "end_minute": 1305
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 7,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 440",
+   "subject": "COMP",
+   "title_abbrev": "DATABASE DESIGN",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "07",
+   "class_number": "16663",
+   "online_type": "Campus Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 870,
+     "end_minute": 945
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Wiegley,Jeffrey",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 440",
+   "subject": "COMP",
+   "title_abbrev": "DATABASE DESIGN",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "08",
+   "class_number": "16696",
+   "online_type": "Campus Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Fri"
+     ],
+     "start_minute": 600,
+     "end_minute": 765
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 5,
+   "status": "Open",
+   "instructor": "Wiegley,Jeffrey",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 442",
+   "subject": "COMP",
+   "title_abbrev": "MACHINE LEARNING",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "01",
+   "class_number": "16675",
+   "online_type": "Campus Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Tue"
+     ],
+     "start_minute": 960,
+     "end_minute": 1125
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Hsu,Wen Chin",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 442",
+   "subject": "COMP",
+   "title_abbrev": "MACHINE LEARNING",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "02",
+   "class_number": "20703",
+   "online_type": "",
+   "location": "JD3520",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 600,
+     "end_minute": 675
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Hsu,Wen Chin",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 467",
+   "subject": "COMP",
+   "title_abbrev": "MULTIMEDIA SYSTEM",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "01",
+   "class_number": "16531",
+   "online_type": "Fully Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Wed"
+     ],
+     "start_minute": 1140,
+     "end_minute": 1305
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 482",
+   "subject": "COMP",
+   "title_abbrev": "ALGORITHM DESIGN",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "01",
+   "class_number": "16337",
+   "online_type": "",
+   "location": "JD3510",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 510,
+     "end_minute": 585
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 12,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 482",
+   "subject": "COMP",
+   "title_abbrev": "ALGORITHM DESIGN",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "02",
+   "class_number": "16338",
+   "online_type": "",
+   "location": "JD3520",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 690,
+     "end_minute": 765
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Hoque,Misbah Ul",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 482",
+   "subject": "COMP",
+   "title_abbrev": "ALGORITHM DESIGN",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "03",
+   "class_number": "16407",
+   "online_type": "",
+   "location": "JD3508",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 600,
+     "end_minute": 675
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 4,
+   "status": "Open",
+   "instructor": "Hoque,Misbah Ul",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 482",
+   "subject": "COMP",
+   "title_abbrev": "ALGORITHM DESIGN",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "05",
+   "class_number": "16514",
+   "online_type": "",
+   "location": "JD2216",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 870,
+     "end_minute": 945
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Noga,John J",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 482",
+   "subject": "COMP",
+   "title_abbrev": "ALGORITHM DESIGN",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "06",
+   "class_number": "16515",
+   "online_type": "",
+   "location": "JD3520",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 1020,
+     "end_minute": 1095
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Noga,John J",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 484",
+   "subject": "COMP",
+   "title_abbrev": "WEB ENGR I",
+   "component": "LEC",
+   "units": 2.0,
+   "section_number": "01",
+   "class_number": "15934",
+   "online_type": "",
+   "location": "JD3520",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 990,
+     "end_minute": 1040
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 484",
+   "subject": "COMP",
+   "title_abbrev": "WEB ENGR I",
+   "component": "LEC",
+   "units": 2.0,
+   "section_number": "02",
+   "class_number": "16247",
+   "online_type": "",
+   "location": "JD2216",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 990,
+     "end_minute": 1040
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 484L",
+   "subject": "COMP",
+   "title_abbrev": "WEB ENGR I LAB",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "01",
+   "class_number": "15959",
+   "online_type": "",
+   "location": "JD3520",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 1050,
+     "end_minute": 1125
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 484L",
+   "subject": "COMP",
+   "title_abbrev": "WEB ENGR I LAB",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "02",
+   "class_number": "16248",
+   "online_type": "",
+   "location": "JD2216",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 1050,
+     "end_minute": 1125
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 485",
+   "subject": "COMP",
+   "title_abbrev": "HUM-COMP INTERACT",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "02",
+   "class_number": "16277",
+   "online_type": "",
+   "location": "JD2221",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 690,
+     "end_minute": 765
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 12,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 485",
+   "subject": "COMP",
+   "title_abbrev": "HUM-COMP INTERACT",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "03",
+   "class_number": "16332",
+   "online_type": "Fully Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Tue"
+     ],
+     "start_minute": 1140,
+     "end_minute": 1305
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 485",
+   "subject": "COMP",
+   "title_abbrev": "HUM-COMP INTERACT",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "04",
+   "class_number": "16344",
+   "online_type": "Campus Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Thu"
+     ],
+     "start_minute": 690,
+     "end_minute": 855
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 485",
+   "subject": "COMP",
+   "title_abbrev": "HUM-COMP INTERACT",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "07",
+   "class_number": "16490",
+   "online_type": "",
+   "location": "JD1600A",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 690,
+     "end_minute": 765
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 485",
+   "subject": "COMP",
+   "title_abbrev": "HUM-COMP INTERACT",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "08",
+   "class_number": "16618",
+   "online_type": "Fully Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Fri"
+     ],
+     "start_minute": 1140,
+     "end_minute": 1305
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 485",
+   "subject": "COMP",
+   "title_abbrev": "HUM-COMP INTERACT",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "09",
+   "class_number": "16693",
+   "online_type": "",
+   "location": "JD3510",
+   "meetings": [
+    {
+     "days": [
+      "Fri"
+     ],
+     "start_minute": 780,
+     "end_minute": 945
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 20,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 488",
+   "subject": "COMP",
+   "title_abbrev": "ADV PRAC INFO TECH",
+   "component": "LAB",
+   "units": 2.0,
+   "section_number": "01",
+   "class_number": "16605",
+   "online_type": "",
+   "location": "JD1600A",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 1080,
+     "end_minute": 1245
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 25,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 491",
+   "subject": "COMP",
+   "title_abbrev": "SR PROJECT II",
+   "component": "LEC",
+   "units": 2.0,
+   "section_number": "01",
+   "class_number": "16587",
+   "online_type": "Fully Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 600,
+     "end_minute": 650
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 1,
+   "status": "Open",
+   "instructor": "Jiang,Xunfei",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 491",
+   "subject": "COMP",
+   "title_abbrev": "SR PROJECT II",
+   "component": "LEC",
+   "units": 2.0,
+   "section_number": "02",
+   "class_number": "16588",
+   "online_type": "Fully Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Wed"
+     ],
+     "start_minute": 510,
+     "end_minute": 615
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 1,
+   "status": "Open",
+   "instructor": "Liu,Li",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 491",
+   "subject": "COMP",
+   "title_abbrev": "SR PROJECT II",
+   "component": "LEC",
+   "units": 2.0,
+   "section_number": "03",
+   "class_number": "16589",
+   "online_type": "",
+   "location": "JD2221",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 600,
+     "end_minute": 650
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Huang,Enno",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 491",
+   "subject": "COMP",
+   "title_abbrev": "SR PROJECT II",
+   "component": "LEC",
+   "units": 2.0,
+   "section_number": "04",
+   "class_number": "16590",
+   "online_type": "",
+   "location": "JD2216",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 600,
+     "end_minute": 650
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 2,
+   "status": "Open",
+   "instructor": "Jiang,Xunfei",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 491",
+   "subject": "COMP",
+   "title_abbrev": "SR PROJECT II",
+   "component": "LEC",
+   "units": 2.0,
+   "section_number": "05",
+   "class_number": "16591",
+   "online_type": "",
+   "location": "JD2221",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 780,
+     "end_minute": 830
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 5,
+   "status": "Open",
+   "instructor": "Modarresi,Alex",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 491",
+   "subject": "COMP",
+   "title_abbrev": "SR PROJECT II",
+   "component": "LEC",
+   "units": 2.0,
+   "section_number": "06",
+   "class_number": "16592",
+   "online_type": "",
+   "location": "JD2217",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 870,
+     "end_minute": 920
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 4,
+   "status": "Open",
+   "instructor": "Jalali,Maryam",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 491",
+   "subject": "COMP",
+   "title_abbrev": "SR PROJECT II",
+   "component": "LEC",
+   "units": 2.0,
+   "section_number": "07",
+   "class_number": "16593",
+   "online_type": "Fully Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 1080,
+     "end_minute": 1130
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 2,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 491",
+   "subject": "COMP",
+   "title_abbrev": "SR PROJECT II",
+   "component": "LEC",
+   "units": 2.0,
+   "section_number": "08",
+   "class_number": "16594",
+   "online_type": "Campus Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 1140,
+     "end_minute": 1190
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 5,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 491",
+   "subject": "COMP",
+   "title_abbrev": "SR PROJECT II",
+   "component": "LEC",
+   "units": 2.0,
+   "section_number": "09",
+   "class_number": "16595",
+   "online_type": "",
+   "location": "JD2217",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 960,
+     "end_minute": 1010
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 1,
+   "status": "Open",
+   "instructor": "Verma,Abhishek",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 491",
+   "subject": "COMP",
+   "title_abbrev": "SR PROJECT II",
+   "component": "LEC",
+   "units": 2.0,
+   "section_number": "10",
+   "class_number": "16665",
+   "online_type": "",
+   "location": "JD1600A",
+   "meetings": [
+    {
+     "days": [
+      "Fri"
+     ],
+     "start_minute": 660,
+     "end_minute": 760
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 1,
+   "status": "Open",
+   "instructor": "Huang,Enno",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 491",
+   "subject": "COMP",
+   "title_abbrev": "SR PROJECT II",
+   "component": "LEC",
+   "units": 2.0,
+   "section_number": "11",
+   "class_number": "16667",
+   "online_type": "",
+   "location": "JD2221",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 1110,
+     "end_minute": 1160
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 3,
+   "status": "Open",
+   "instructor": "Verma,Abhishek",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 491",
+   "subject": "COMP",
+   "title_abbrev": "SR PROJECT II",
+   "component": "LEC",
+   "units": 2.0,
+   "section_number": "12",
+   "class_number": "16676",
+   "online_type": "",
+   "location": "JD2213",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 1140,
+     "end_minute": 1190
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 491",
+   "subject": "COMP",
+   "title_abbrev": "SR PROJECT II",
+   "component": "LEC",
+   "units": 2.0,
+   "section_number": "13",
+   "class_number": "20709",
+   "online_type": "",
+   "location": "JD1618",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 600,
+     "end_minute": 650
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 20,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 491L",
+   "subject": "COMP",
+   "title_abbrev": "SR PROJECT II LAB",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "01",
+   "class_number": "16596",
+   "online_type": "Fully Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 660,
+     "end_minute": 735
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 1,
+   "status": "Open",
+   "instructor": "Jiang,Xunfei",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 491L",
+   "subject": "COMP",
+   "title_abbrev": "SR PROJECT II LAB",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "02",
+   "class_number": "16597",
+   "online_type": "Fully Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Wed"
+     ],
+     "start_minute": 630,
+     "end_minute": 785
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 1,
+   "status": "Open",
+   "instructor": "Liu,Li",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 491L",
+   "subject": "COMP",
+   "title_abbrev": "SR PROJECT II LAB",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "03",
+   "class_number": "16598",
+   "online_type": "",
+   "location": "JD2221",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 660,
+     "end_minute": 735
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Huang,Enno",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 491L",
+   "subject": "COMP",
+   "title_abbrev": "SR PROJECT II LAB",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "04",
+   "class_number": "16599",
+   "online_type": "",
+   "location": "JD2216",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 660,
+     "end_minute": 735
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 2,
+   "status": "Open",
+   "instructor": "Jiang,Xunfei",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 491L",
+   "subject": "COMP",
+   "title_abbrev": "SR PROJECT II LAB",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "05",
+   "class_number": "16600",
+   "online_type": "",
+   "location": "JD2221",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 840,
+     "end_minute": 915
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 5,
+   "status": "Open",
+   "instructor": "Modarresi,Alex",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 491L",
+   "subject": "COMP",
+   "title_abbrev": "SR PROJECT II LAB",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "06",
+   "class_number": "16601",
+   "online_type": "",
+   "location": "JD2217",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 930,
+     "end_minute": 1005
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 4,
+   "status": "Open",
+   "instructor": "Jalali,Maryam",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 491L",
+   "subject": "COMP",
+   "title_abbrev": "SR PROJECT II LAB",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "07",
+   "class_number": "16602",
+   "online_type": "Fully Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 1140,
+     "end_minute": 1215
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 2,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 491L",
+   "subject": "COMP",
+   "title_abbrev": "SR PROJECT II LAB",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "08",
+   "class_number": "16603",
+   "online_type": "Campus Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 1200,
+     "end_minute": 1275
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 5,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 491L",
+   "subject": "COMP",
+   "title_abbrev": "SR PROJECT II LAB",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "09",
+   "class_number": "16604",
+   "online_type": "",
+   "location": "JD2217",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 1020,
+     "end_minute": 1095
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 1,
+   "status": "Open",
+   "instructor": "Verma,Abhishek",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 491L",
+   "subject": "COMP",
+   "title_abbrev": "SR PROJECT II LAB",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "10",
+   "class_number": "16666",
+   "online_type": "",
+   "location": "JD1600A",
+   "meetings": [
+    {
+     "days": [
+      "Fri"
+     ],
+     "start_minute": 780,
+     "end_minute": 945
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 1,
+   "status": "Open",
+   "instructor": "Huang,Enno",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 491L",
+   "subject": "COMP",
+   "title_abbrev": "SR PROJECT II LAB",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "11",
+   "class_number": "16668",
+   "online_type": "",
+   "location": "JD2221",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 1170,
+     "end_minute": 1245
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 3,
+   "status": "Open",
+   "instructor": "Verma,Abhishek",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 491L",
+   "subject": "COMP",
+   "title_abbrev": "SR PROJECT II LAB",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "12",
+   "class_number": "16677",
+   "online_type": "",
+   "location": "JD2213",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 1200,
+     "end_minute": 1275
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 491L",
+   "subject": "COMP",
+   "title_abbrev": "SR PROJECT II LAB",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "13",
+   "class_number": "20710",
+   "online_type": "",
+   "location": "JD1618",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 660,
+     "end_minute": 735
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 20,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 492",
+   "subject": "COMP",
+   "title_abbrev": "PROJS IN DATA SCI",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "01",
+   "class_number": "16714",
+   "online_type": "",
+   "location": "JD2217",
+   "meetings": [
+    {
+     "days": [
+      "Fri"
+     ],
+     "start_minute": 660,
+     "end_minute": 825
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 15,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 494A",
+   "subject": "COMP",
+   "title_abbrev": "ACADEMIC INTERN",
+   "component": "SUP",
+   "units": 1.0,
+   "section_number": "01",
+   "class_number": "15935",
+   "online_type": "",
+   "location": "ONCAMP",
+   "meetings": [],
+   "time_arranged": true,
+   "seats_available": 15,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": "Dept"
+  },
+  {
+   "course_id": "COMP 499C",
+   "subject": "COMP",
+   "title_abbrev": "INDEPENDENT STUDY",
+   "component": "SUP",
+   "units": 3.0,
+   "section_number": "01",
+   "class_number": "15825",
+   "online_type": "",
+   "location": "ONCAMP",
+   "meetings": [],
+   "time_arranged": true,
+   "seats_available": 5,
+   "status": "Open",
+   "instructor": "Kaplan,Adam B",
+   "instructor_is_staff": false,
+   "consent": "Dept"
+  },
+  {
+   "course_id": "COMP 522",
+   "subject": "COMP",
+   "title_abbrev": "EMBEDDED APPS",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "01",
+   "class_number": "15871",
+   "online_type": "",
+   "location": "JD2217",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 690,
+     "end_minute": 765
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Wiegley,Jeffrey",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 522",
+   "subject": "COMP",
+   "title_abbrev": "EMBEDDED APPS",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "02",
+   "class_number": "16525",
+   "online_type": "",
+   "location": "JD3520",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 600,
+     "end_minute": 675
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Wiegley,Jeffrey",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 524",
+   "subject": "COMP",
+   "title_abbrev": "CRYPTOGRAPHY SECURTY",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "01",
+   "class_number": "20707",
+   "online_type": "Fully Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Wed"
+     ],
+     "start_minute": 1020,
+     "end_minute": 1185
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Li,Jiacheng",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 529",
+   "subject": "COMP",
+   "title_abbrev": "ADV NETWORK TOP",
+   "component": "SEM",
+   "units": 2.0,
+   "section_number": "01",
+   "class_number": "16333",
+   "online_type": "Fully Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 1140,
+     "end_minute": 1190
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 9,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 529",
+   "subject": "COMP",
+   "title_abbrev": "ADV NETWORK TOP",
+   "component": "SEM",
+   "units": 2.0,
+   "section_number": "02",
+   "class_number": "16523",
+   "online_type": "Fully Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 1140,
+     "end_minute": 1190
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 9,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 529L",
+   "subject": "COMP",
+   "title_abbrev": "ADV NETWORK LAB",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "01",
+   "class_number": "16458",
+   "online_type": "Fully Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 1200,
+     "end_minute": 1275
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 9,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 529L",
+   "subject": "COMP",
+   "title_abbrev": "ADV NETWORK LAB",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "02",
+   "class_number": "16524",
+   "online_type": "Fully Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 1200,
+     "end_minute": 1275
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 9,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 541",
+   "subject": "COMP",
+   "title_abbrev": "DATA MINING",
+   "component": "SEM",
+   "units": 3.0,
+   "section_number": "01",
+   "class_number": "16193",
+   "online_type": "Fully Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Mon"
+     ],
+     "start_minute": 870,
+     "end_minute": 1035
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Wang,Taehyung",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 542",
+   "subject": "COMP",
+   "title_abbrev": "MACHINE LEARNING",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "01",
+   "class_number": "16445",
+   "online_type": "",
+   "location": "JD1618",
+   "meetings": [
+    {
+     "days": [
+      "Wed"
+     ],
+     "start_minute": 1020,
+     "end_minute": 1185
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 24,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 542",
+   "subject": "COMP",
+   "title_abbrev": "MACHINE LEARNING",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "02",
+   "class_number": "16462",
+   "online_type": "",
+   "location": "JD1538",
+   "meetings": [
+    {
+     "days": [
+      "Wed"
+     ],
+     "start_minute": 1140,
+     "end_minute": 1305
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 13,
+   "status": "Open",
+   "instructor": "Wang,Taehyung",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 542",
+   "subject": "COMP",
+   "title_abbrev": "MACHINE LEARNING",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "03",
+   "class_number": "16527",
+   "online_type": "",
+   "location": "JD3520",
+   "meetings": [
+    {
+     "days": [
+      "Fri"
+     ],
+     "start_minute": 840,
+     "end_minute": 1005
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 13,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 542",
+   "subject": "COMP",
+   "title_abbrev": "MACHINE LEARNING",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "04",
+   "class_number": "16713",
+   "online_type": "Fully Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Fri"
+     ],
+     "start_minute": 600,
+     "end_minute": 765
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Qi,Ruobin",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 545",
+   "subject": "COMP",
+   "title_abbrev": "CLOUD COMPUTING",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "01",
+   "class_number": "16715",
+   "online_type": "",
+   "location": "JD2221",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 960,
+     "end_minute": 1035
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Modarresi,Alex",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 565",
+   "subject": "COMP",
+   "title_abbrev": "ADV COMP GRAPHICS",
+   "component": "SEM",
+   "units": 3.0,
+   "section_number": "01",
+   "class_number": "15937",
+   "online_type": "",
+   "location": "JD1618",
+   "meetings": [
+    {
+     "days": [
+      "Thu"
+     ],
+     "start_minute": 1140,
+     "end_minute": 1305
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 18,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 565",
+   "subject": "COMP",
+   "title_abbrev": "ADV COMP GRAPHICS",
+   "component": "SEM",
+   "units": 3.0,
+   "section_number": "02",
+   "class_number": "16485",
+   "online_type": "",
+   "location": "JD2217",
+   "meetings": [
+    {
+     "days": [
+      "Mon"
+     ],
+     "start_minute": 1140,
+     "end_minute": 1305
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 9,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 569",
+   "subject": "COMP",
+   "title_abbrev": "ARTIFICIAL INTELL",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "01",
+   "class_number": "16655",
+   "online_type": "",
+   "location": "JD1538",
+   "meetings": [
+    {
+     "days": [
+      "Tue"
+     ],
+     "start_minute": 1140,
+     "end_minute": 1305
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 583",
+   "subject": "COMP",
+   "title_abbrev": "SW ENGR MGMT",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "02",
+   "class_number": "16472",
+   "online_type": "",
+   "location": "JD1600A",
+   "meetings": [
+    {
+     "days": [
+      "Wed"
+     ],
+     "start_minute": 1140,
+     "end_minute": 1305
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 16,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 583",
+   "subject": "COMP",
+   "title_abbrev": "SW ENGR MGMT",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "03",
+   "class_number": "16741",
+   "online_type": "",
+   "location": "JD2221",
+   "meetings": [
+    {
+     "days": [
+      "Fri"
+     ],
+     "start_minute": 870,
+     "end_minute": 1035
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 11,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 584",
+   "subject": "COMP",
+   "title_abbrev": "ADV WEB ENGR",
+   "component": "SEM",
+   "units": 3.0,
+   "section_number": "01",
+   "class_number": "16084",
+   "online_type": "Fully Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Fri"
+     ],
+     "start_minute": 1140,
+     "end_minute": 1305
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 585",
+   "subject": "COMP",
+   "title_abbrev": "GRAPH USRS INTRFC",
+   "component": "SEM",
+   "units": 3.0,
+   "section_number": "01",
+   "class_number": "16117",
+   "online_type": "",
+   "location": "JD2217",
+   "meetings": [
+    {
+     "days": [
+      "Fri"
+     ],
+     "start_minute": 1140,
+     "end_minute": 1305
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 21,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 586",
+   "subject": "COMP",
+   "title_abbrev": "OO SOFTWARE DEV",
+   "component": "SEM",
+   "units": 3.0,
+   "section_number": "03",
+   "class_number": "16742",
+   "online_type": "",
+   "location": "JD1107",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 960,
+     "end_minute": 1035
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 12,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 589",
+   "subject": "COMP",
+   "title_abbrev": "SOFTWARE METRICS",
+   "component": "SEM",
+   "units": 3.0,
+   "section_number": "01",
+   "class_number": "16143",
+   "online_type": "Fully Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Thu"
+     ],
+     "start_minute": 1140,
+     "end_minute": 1305
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 610",
+   "subject": "COMP",
+   "title_abbrev": "DATA STRCT+ALGOR",
+   "component": "SEM",
+   "units": 3.0,
+   "section_number": "01",
+   "class_number": "15821",
+   "online_type": "",
+   "location": "JD3508",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 780,
+     "end_minute": 855
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 25,
+   "status": "Open",
+   "instructor": "Noga,John J",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 620",
+   "subject": "COMP",
+   "title_abbrev": "COMP SYST ARCHITE",
+   "component": "SEM",
+   "units": 3.0,
+   "section_number": "01",
+   "class_number": "16457",
+   "online_type": "",
+   "location": "JD1105",
+   "meetings": [
+    {
+     "days": [
+      "Tue"
+     ],
+     "start_minute": 1020,
+     "end_minute": 1185
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 25,
+   "status": "Open",
+   "instructor": "Asadinia,Marjan",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 640",
+   "subject": "COMP",
+   "title_abbrev": "DATABASE SYST DSGN",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "01",
+   "class_number": "16716",
+   "online_type": "Fully Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Wed"
+     ],
+     "start_minute": 1140,
+     "end_minute": 1305
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 28,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 641",
+   "subject": "COMP",
+   "title_abbrev": "FUND DATA SCIENCE",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "01",
+   "class_number": "16717",
+   "online_type": "Fully Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Fri"
+     ],
+     "start_minute": 600,
+     "end_minute": 765
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 28,
+   "status": "Open",
+   "instructor": "Hoque,Misbah Ul",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 643",
+   "subject": "COMP",
+   "title_abbrev": "DEEP LEARNING",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "01",
+   "class_number": "16718",
+   "online_type": "",
+   "location": "JD2216",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 780,
+     "end_minute": 855
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 26,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 646",
+   "subject": "COMP",
+   "title_abbrev": "GENERATIVE AI",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "01",
+   "class_number": "20708",
+   "online_type": "",
+   "location": "JD1104",
+   "meetings": [
+    {
+     "days": [
+      "Tue"
+     ],
+     "start_minute": 600,
+     "end_minute": 765
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 24,
+   "status": "Open",
+   "instructor": "Hasan,Rashida",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 680",
+   "subject": "COMP",
+   "title_abbrev": "ADV TOPICS SWE",
+   "component": "SEM",
+   "units": 3.0,
+   "section_number": "02",
+   "class_number": "16530",
+   "online_type": "",
+   "location": "JD1104",
+   "meetings": [
+    {
+     "days": [
+      "Mon"
+     ],
+     "start_minute": 1140,
+     "end_minute": 1305
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 24,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "COMP 696C",
+   "subject": "COMP",
+   "title_abbrev": "DIR GRAD RESEARCH",
+   "component": "SUP",
+   "units": 3.0,
+   "section_number": "01",
+   "class_number": "15828",
+   "online_type": "",
+   "location": "ONCAMP",
+   "meetings": [],
+   "time_arranged": true,
+   "seats_available": 2,
+   "status": "Open",
+   "instructor": "Wang,Taehyung",
+   "instructor_is_staff": false,
+   "consent": "Dept"
+  },
+  {
+   "course_id": "COMP 696C",
+   "subject": "COMP",
+   "title_abbrev": "DIR GRAD RESEARCH",
+   "component": "SUP",
+   "units": 3.0,
+   "section_number": "02",
+   "class_number": "15891",
+   "online_type": "",
+   "location": "ONCAMP",
+   "meetings": [],
+   "time_arranged": true,
+   "seats_available": 4,
+   "status": "Open",
+   "instructor": "Asadinia,Marjan",
+   "instructor_is_staff": false,
+   "consent": "Dept"
+  },
+  {
+   "course_id": "COMP 696C",
+   "subject": "COMP",
+   "title_abbrev": "DIR GRAD RESEARCH",
+   "component": "SUP",
+   "units": 3.0,
+   "section_number": "03",
+   "class_number": "15897",
+   "online_type": "",
+   "location": "ONCAMP",
+   "meetings": [],
+   "time_arranged": true,
+   "seats_available": 4,
+   "status": "Open",
+   "instructor": "Verma,Abhishek",
+   "instructor_is_staff": false,
+   "consent": "Dept"
+  },
+  {
+   "course_id": "COMP 696C",
+   "subject": "COMP",
+   "title_abbrev": "DIR GRAD RESEARCH",
+   "component": "SUP",
+   "units": 3.0,
+   "section_number": "04",
+   "class_number": "15899",
+   "online_type": "",
+   "location": "ONCAMP",
+   "meetings": [],
+   "time_arranged": true,
+   "seats_available": 4,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": "Dept"
+  },
+  {
+   "course_id": "COMP 696C",
+   "subject": "COMP",
+   "title_abbrev": "DIR GRAD RESEARCH",
+   "component": "SUP",
+   "units": 3.0,
+   "section_number": "05",
+   "class_number": "15901",
+   "online_type": "",
+   "location": "ONCAMP",
+   "meetings": [],
+   "time_arranged": true,
+   "seats_available": 4,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": "Dept"
+  },
+  {
+   "course_id": "COMP 696C",
+   "subject": "COMP",
+   "title_abbrev": "DIR GRAD RESEARCH",
+   "component": "SUP",
+   "units": 3.0,
+   "section_number": "06",
+   "class_number": "16083",
+   "online_type": "",
+   "location": "ONCAMP",
+   "meetings": [],
+   "time_arranged": true,
+   "seats_available": 4,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": "Dept"
+  },
+  {
+   "course_id": "COMP 696C",
+   "subject": "COMP",
+   "title_abbrev": "DIR GRAD RESEARCH",
+   "component": "SUP",
+   "units": 3.0,
+   "section_number": "07",
+   "class_number": "16104",
+   "online_type": "",
+   "location": "ONCAMP",
+   "meetings": [],
+   "time_arranged": true,
+   "seats_available": 4,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": "Dept"
+  },
+  {
+   "course_id": "COMP 696C",
+   "subject": "COMP",
+   "title_abbrev": "DIR GRAD RESEARCH",
+   "component": "SUP",
+   "units": 3.0,
+   "section_number": "08",
+   "class_number": "16105",
+   "online_type": "",
+   "location": "ONCAMP",
+   "meetings": [],
+   "time_arranged": true,
+   "seats_available": 4,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": "Dept"
+  },
+  {
+   "course_id": "COMP 696C",
+   "subject": "COMP",
+   "title_abbrev": "DIR GRAD RESEARCH",
+   "component": "SUP",
+   "units": 3.0,
+   "section_number": "09",
+   "class_number": "16106",
+   "online_type": "",
+   "location": "ONCAMP",
+   "meetings": [],
+   "time_arranged": true,
+   "seats_available": 4,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": "Dept"
+  },
+  {
+   "course_id": "COMP 696C",
+   "subject": "COMP",
+   "title_abbrev": "DIR GRAD RESEARCH",
+   "component": "SUP",
+   "units": 3.0,
+   "section_number": "12",
+   "class_number": "16492",
+   "online_type": "",
+   "location": "ONCAMP",
+   "meetings": [],
+   "time_arranged": true,
+   "seats_available": 4,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": "Dept"
+  },
+  {
+   "course_id": "COMP 696C",
+   "subject": "COMP",
+   "title_abbrev": "DIR GRAD RESEARCH",
+   "component": "SUP",
+   "units": 3.0,
+   "section_number": "13",
+   "class_number": "16548",
+   "online_type": "",
+   "location": "ONCAMP",
+   "meetings": [],
+   "time_arranged": true,
+   "seats_available": 4,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": "Dept"
+  },
+  {
+   "course_id": "COMP 696C",
+   "subject": "COMP",
+   "title_abbrev": "DIR GRAD RESEARCH",
+   "component": "SUP",
+   "units": 3.0,
+   "section_number": "14",
+   "class_number": "16549",
+   "online_type": "",
+   "location": "ONCAMP",
+   "meetings": [],
+   "time_arranged": true,
+   "seats_available": 4,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": "Dept"
+  },
+  {
+   "course_id": "COMP 696C",
+   "subject": "COMP",
+   "title_abbrev": "DIR GRAD RESEARCH",
+   "component": "SUP",
+   "units": 3.0,
+   "section_number": "15",
+   "class_number": "16550",
+   "online_type": "",
+   "location": "ONCAMP",
+   "meetings": [],
+   "time_arranged": true,
+   "seats_available": 4,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": "Dept"
+  },
+  {
+   "course_id": "COMP 698C",
+   "subject": "COMP",
+   "title_abbrev": "THESIS",
+   "component": "SUP",
+   "units": 3.0,
+   "section_number": "01",
+   "class_number": "15827",
+   "online_type": "",
+   "location": "ONCAMP",
+   "meetings": [],
+   "time_arranged": true,
+   "seats_available": 4,
+   "status": "Open",
+   "instructor": "Wang,Taehyung",
+   "instructor_is_staff": false,
+   "consent": "Dept"
+  },
+  {
+   "course_id": "COMP 698C",
+   "subject": "COMP",
+   "title_abbrev": "THESIS",
+   "component": "SUP",
+   "units": 3.0,
+   "section_number": "02",
+   "class_number": "15892",
+   "online_type": "",
+   "location": "ONCAMP",
+   "meetings": [],
+   "time_arranged": true,
+   "seats_available": 6,
+   "status": "Open",
+   "instructor": "Hasan,Rashida",
+   "instructor_is_staff": false,
+   "consent": "Dept"
+  },
+  {
+   "course_id": "COMP 698C",
+   "subject": "COMP",
+   "title_abbrev": "THESIS",
+   "component": "SUP",
+   "units": 3.0,
+   "section_number": "03",
+   "class_number": "15898",
+   "online_type": "",
+   "location": "ONCAMP",
+   "meetings": [],
+   "time_arranged": true,
+   "seats_available": 6,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": "Dept"
+  },
+  {
+   "course_id": "COMP 698C",
+   "subject": "COMP",
+   "title_abbrev": "THESIS",
+   "component": "SUP",
+   "units": 3.0,
+   "section_number": "04",
+   "class_number": "15900",
+   "online_type": "",
+   "location": "ONCAMP",
+   "meetings": [],
+   "time_arranged": true,
+   "seats_available": 6,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": "Dept"
+  },
+  {
+   "course_id": "COMP 698C",
+   "subject": "COMP",
+   "title_abbrev": "THESIS",
+   "component": "SUP",
+   "units": 3.0,
+   "section_number": "05",
+   "class_number": "15928",
+   "online_type": "",
+   "location": "ONCAMP",
+   "meetings": [],
+   "time_arranged": true,
+   "seats_available": 6,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": "Dept"
+  },
+  {
+   "course_id": "COMP 698C",
+   "subject": "COMP",
+   "title_abbrev": "THESIS",
+   "component": "SUP",
+   "units": 3.0,
+   "section_number": "06",
+   "class_number": "15930",
+   "online_type": "",
+   "location": "ONCAMP",
+   "meetings": [],
+   "time_arranged": true,
+   "seats_available": 6,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": "Dept"
+  },
+  {
+   "course_id": "COMP 698C",
+   "subject": "COMP",
+   "title_abbrev": "THESIS",
+   "component": "SUP",
+   "units": 3.0,
+   "section_number": "07",
+   "class_number": "15933",
+   "online_type": "",
+   "location": "ONCAMP",
+   "meetings": [],
+   "time_arranged": true,
+   "seats_available": 6,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": "Dept"
+  },
+  {
+   "course_id": "COMP 698C",
+   "subject": "COMP",
+   "title_abbrev": "THESIS",
+   "component": "SUP",
+   "units": 3.0,
+   "section_number": "08",
+   "class_number": "16107",
+   "online_type": "",
+   "location": "ONCAMP",
+   "meetings": [],
+   "time_arranged": true,
+   "seats_available": 6,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": "Dept"
+  },
+  {
+   "course_id": "COMP 698C",
+   "subject": "COMP",
+   "title_abbrev": "THESIS",
+   "component": "SUP",
+   "units": 3.0,
+   "section_number": "09",
+   "class_number": "16108",
+   "online_type": "",
+   "location": "ONCAMP",
+   "meetings": [],
+   "time_arranged": true,
+   "seats_available": 6,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": "Dept"
+  },
+  {
+   "course_id": "COMP 698C",
+   "subject": "COMP",
+   "title_abbrev": "THESIS",
+   "component": "SUP",
+   "units": 3.0,
+   "section_number": "10",
+   "class_number": "16109",
+   "online_type": "",
+   "location": "ONCAMP",
+   "meetings": [],
+   "time_arranged": true,
+   "seats_available": 6,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": "Dept"
+  },
+  {
+   "course_id": "COMP 698C",
+   "subject": "COMP",
+   "title_abbrev": "THESIS",
+   "component": "SUP",
+   "units": 3.0,
+   "section_number": "11",
+   "class_number": "16535",
+   "online_type": "",
+   "location": "ONCAMP",
+   "meetings": [],
+   "time_arranged": true,
+   "seats_available": 6,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": "Dept"
+  },
+  {
+   "course_id": "COMP 698C",
+   "subject": "COMP",
+   "title_abbrev": "THESIS",
+   "component": "SUP",
+   "units": 3.0,
+   "section_number": "12",
+   "class_number": "16536",
+   "online_type": "",
+   "location": "ONCAMP",
+   "meetings": [],
+   "time_arranged": true,
+   "seats_available": 6,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": "Dept"
+  },
+  {
+   "course_id": "COMP 698C",
+   "subject": "COMP",
+   "title_abbrev": "THESIS",
+   "component": "SUP",
+   "units": 3.0,
+   "section_number": "13",
+   "class_number": "16537",
+   "online_type": "",
+   "location": "ONCAMP",
+   "meetings": [],
+   "time_arranged": true,
+   "seats_available": 6,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": "Dept"
+  },
+  {
+   "course_id": "COMP 698C",
+   "subject": "COMP",
+   "title_abbrev": "THESIS",
+   "component": "SUP",
+   "units": 3.0,
+   "section_number": "14",
+   "class_number": "16538",
+   "online_type": "",
+   "location": "ONCAMP",
+   "meetings": [],
+   "time_arranged": true,
+   "seats_available": 6,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": "Dept"
+  },
+  {
+   "course_id": "COMP 698C",
+   "subject": "COMP",
+   "title_abbrev": "THESIS",
+   "component": "SUP",
+   "units": 3.0,
+   "section_number": "15",
+   "class_number": "16539",
+   "online_type": "",
+   "location": "ONCAMP",
+   "meetings": [],
+   "time_arranged": true,
+   "seats_available": 6,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": "Dept"
+  },
+  {
+   "course_id": "COMP 698C",
+   "subject": "COMP",
+   "title_abbrev": "THESIS",
+   "component": "SUP",
+   "units": 3.0,
+   "section_number": "16",
+   "class_number": "16540",
+   "online_type": "",
+   "location": "ONCAMP",
+   "meetings": [],
+   "time_arranged": true,
+   "seats_available": 6,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": "Dept"
+  },
+  {
+   "course_id": "COMP 698C",
+   "subject": "COMP",
+   "title_abbrev": "THESIS",
+   "component": "SUP",
+   "units": 3.0,
+   "section_number": "17",
+   "class_number": "16541",
+   "online_type": "",
+   "location": "ONCAMP",
+   "meetings": [],
+   "time_arranged": true,
+   "seats_available": 6,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": "Dept"
+  },
+  {
+   "course_id": "COMP 698C",
+   "subject": "COMP",
+   "title_abbrev": "THESIS",
+   "component": "SUP",
+   "units": 3.0,
+   "section_number": "18",
+   "class_number": "16542",
+   "online_type": "",
+   "location": "ONCAMP",
+   "meetings": [],
+   "time_arranged": true,
+   "seats_available": 6,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": "Dept"
+  },
+  {
+   "course_id": "COMP 698C",
+   "subject": "COMP",
+   "title_abbrev": "THESIS",
+   "component": "SUP",
+   "units": 3.0,
+   "section_number": "19",
+   "class_number": "16543",
+   "online_type": "",
+   "location": "ONCAMP",
+   "meetings": [],
+   "time_arranged": true,
+   "seats_available": 6,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": "Dept"
+  },
+  {
+   "course_id": "COMP 698C",
+   "subject": "COMP",
+   "title_abbrev": "THESIS",
+   "component": "SUP",
+   "units": 3.0,
+   "section_number": "20",
+   "class_number": "16544",
+   "online_type": "",
+   "location": "ONCAMP",
+   "meetings": [],
+   "time_arranged": true,
+   "seats_available": 6,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": "Dept"
+  },
+  {
+   "course_id": "CIT 101",
+   "subject": "CIT",
+   "title_abbrev": "CIT FUNDAMENTALS",
+   "component": "LEC",
+   "units": 2.0,
+   "section_number": "01",
+   "class_number": "16036",
+   "online_type": "",
+   "location": "JD1538",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 510,
+     "end_minute": 560
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 6,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "CIT 101",
+   "subject": "CIT",
+   "title_abbrev": "CIT FUNDAMENTALS",
+   "component": "LEC",
+   "units": 2.0,
+   "section_number": "02",
+   "class_number": "16166",
+   "online_type": "",
+   "location": "JD1538",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 510,
+     "end_minute": 560
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 8,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "CIT 101L",
+   "subject": "CIT",
+   "title_abbrev": "CIT FUND LAB",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "01",
+   "class_number": "16037",
+   "online_type": "",
+   "location": "JD1600B",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 570,
+     "end_minute": 645
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 6,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "CIT 101L",
+   "subject": "CIT",
+   "title_abbrev": "CIT FUND LAB",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "02",
+   "class_number": "16167",
+   "online_type": "",
+   "location": "JD1600B",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 570,
+     "end_minute": 645
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 8,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "CIT 160",
+   "subject": "CIT",
+   "title_abbrev": "INTERNET TECH",
+   "component": "LEC",
+   "units": 2.0,
+   "section_number": "10",
+   "class_number": "16387",
+   "online_type": "",
+   "location": "JD1600",
+   "meetings": [
+    {
+     "days": [
+      "Mon"
+     ],
+     "start_minute": 1020,
+     "end_minute": 1120
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 11,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "CIT 160L",
+   "subject": "CIT",
+   "title_abbrev": "INTERNET TECH LAB",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "10",
+   "class_number": "16388",
+   "online_type": "",
+   "location": "JD1602",
+   "meetings": [
+    {
+     "days": [
+      "Mon"
+     ],
+     "start_minute": 1140,
+     "end_minute": 1305
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "CIT 160L",
+   "subject": "CIT",
+   "title_abbrev": "INTERNET TECH LAB",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "11",
+   "class_number": "16389",
+   "online_type": "",
+   "location": "JD1602",
+   "meetings": [
+    {
+     "days": [
+      "Wed"
+     ],
+     "start_minute": 1020,
+     "end_minute": 1185
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 11,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "CIT 210",
+   "subject": "CIT",
+   "title_abbrev": "OP SYS MANAG",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "05",
+   "class_number": "16289",
+   "online_type": "",
+   "location": "JD1600",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 870,
+     "end_minute": 945
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "CIT 210L",
+   "subject": "CIT",
+   "title_abbrev": "OP SYS MANAG LAB",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "05",
+   "class_number": "16290",
+   "online_type": "",
+   "location": "JD1600A",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 960,
+     "end_minute": 1035
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "CIT 256",
+   "subject": "CIT",
+   "title_abbrev": "DISC STRUCT INFOTECH",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "01",
+   "class_number": "16712",
+   "online_type": "Campus Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Fri"
+     ],
+     "start_minute": 570,
+     "end_minute": 735
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Tasrin,Tasmia",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "CIT 270",
+   "subject": "CIT",
+   "title_abbrev": "INTEGRATIVE PROG",
+   "component": "LEC",
+   "units": 3.0,
+   "section_number": "07",
+   "class_number": "20847",
+   "online_type": "",
+   "location": "SG100",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 690,
+     "end_minute": 765
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Modarresi,Alex",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "CIT 270L",
+   "subject": "CIT",
+   "title_abbrev": "INTG PROG LAB",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "07",
+   "class_number": "16294",
+   "online_type": "",
+   "location": "BB1206",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 780,
+     "end_minute": 855
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 2,
+   "status": "Open",
+   "instructor": "Modarresi,Alex",
+   "instructor_is_staff": false,
+   "consent": ""
+  },
+  {
+   "course_id": "CIT 360",
+   "subject": "CIT",
+   "title_abbrev": "CIT SYS MGMT",
+   "component": "LEC",
+   "units": 2.0,
+   "section_number": "15",
+   "class_number": "16465",
+   "online_type": "",
+   "location": "JD1600",
+   "meetings": [
+    {
+     "days": [
+      "Fri"
+     ],
+     "start_minute": 1020,
+     "end_minute": 1120
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "CIT 360L",
+   "subject": "CIT",
+   "title_abbrev": "CIT SYS MGMT LAB",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "15",
+   "class_number": "16466",
+   "online_type": "",
+   "location": "JD1602",
+   "meetings": [
+    {
+     "days": [
+      "Fri"
+     ],
+     "start_minute": 1140,
+     "end_minute": 1305
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "CIT 360L",
+   "subject": "CIT",
+   "title_abbrev": "CIT SYS MGMT LAB",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "16",
+   "class_number": "16467",
+   "online_type": "",
+   "location": "JD1602",
+   "meetings": [
+    {
+     "days": [
+      "Sat"
+     ],
+     "start_minute": 480,
+     "end_minute": 645
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "CIT 384",
+   "subject": "CIT",
+   "title_abbrev": "WEB DEV AND HOSTING",
+   "component": "LEC",
+   "units": 2.0,
+   "section_number": "01",
+   "class_number": "20675",
+   "online_type": "Fully Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 1140,
+     "end_minute": 1190
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 1,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "CIT 384L",
+   "subject": "CIT",
+   "title_abbrev": "WEB DEV AND HOST LAB",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "01",
+   "class_number": "20677",
+   "online_type": "Fully Online",
+   "location": "ONLINE",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 1200,
+     "end_minute": 1275
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 1,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "CIT 425",
+   "subject": "CIT",
+   "title_abbrev": "INFO SYS SEC",
+   "component": "LEC",
+   "units": 2.0,
+   "section_number": "01",
+   "class_number": "16384",
+   "online_type": "",
+   "location": "JD1602",
+   "meetings": [
+    {
+     "days": [
+      "Sat"
+     ],
+     "start_minute": 720,
+     "end_minute": 820
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "CIT 425L",
+   "subject": "CIT",
+   "title_abbrev": "INFO SYS SEC LAB",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "01",
+   "class_number": "16385",
+   "online_type": "",
+   "location": "JD1602",
+   "meetings": [
+    {
+     "days": [
+      "Sat"
+     ],
+     "start_minute": 840,
+     "end_minute": 1005
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "CIT 481",
+   "subject": "CIT",
+   "title_abbrev": "CIT DESIGN II",
+   "component": "LEC",
+   "units": 2.0,
+   "section_number": "01",
+   "class_number": "16179",
+   "online_type": "",
+   "location": "JD2217",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 600,
+     "end_minute": 650
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "CIT 481",
+   "subject": "CIT",
+   "title_abbrev": "CIT DESIGN II",
+   "component": "LEC",
+   "units": 2.0,
+   "section_number": "02",
+   "class_number": "16278",
+   "online_type": "",
+   "location": "JD1104",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 1140,
+     "end_minute": 1190
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 5,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "CIT 481",
+   "subject": "CIT",
+   "title_abbrev": "CIT DESIGN II",
+   "component": "LEC",
+   "units": 2.0,
+   "section_number": "03",
+   "class_number": "16334",
+   "online_type": "",
+   "location": "JD2213",
+   "meetings": [
+    {
+     "days": [
+      "Fri"
+     ],
+     "start_minute": 780,
+     "end_minute": 880
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "CIT 481L",
+   "subject": "CIT",
+   "title_abbrev": "CIT DESIGN II LAB",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "01",
+   "class_number": "16180",
+   "online_type": "",
+   "location": "JD2217",
+   "meetings": [
+    {
+     "days": [
+      "Mon",
+      "Wed"
+     ],
+     "start_minute": 660,
+     "end_minute": 735
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "CIT 481L",
+   "subject": "CIT",
+   "title_abbrev": "CIT DESIGN II LAB",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "02",
+   "class_number": "16279",
+   "online_type": "",
+   "location": "JD1104",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 1200,
+     "end_minute": 1275
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 5,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "CIT 481L",
+   "subject": "CIT",
+   "title_abbrev": "CIT DESIGN II LAB",
+   "component": "LAB",
+   "units": 1.0,
+   "section_number": "03",
+   "class_number": "16335",
+   "online_type": "",
+   "location": "JD2213",
+   "meetings": [
+    {
+     "days": [
+      "Fri"
+     ],
+     "start_minute": 900,
+     "end_minute": 1065
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 0,
+   "status": "Closed",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  },
+  {
+   "course_id": "CIT 488",
+   "subject": "CIT",
+   "title_abbrev": "ADV PRAC INFO TECH",
+   "component": "LEC",
+   "units": 2.0,
+   "section_number": "01",
+   "class_number": "16582",
+   "online_type": "",
+   "location": "JD1600A",
+   "meetings": [
+    {
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start_minute": 1080,
+     "end_minute": 1245
+    }
+   ],
+   "time_arranged": false,
+   "seats_available": 18,
+   "status": "Open",
+   "instructor": "Staff",
+   "instructor_is_staff": true,
+   "consent": ""
+  }
+ ]
+}
