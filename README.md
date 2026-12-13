@@ -1,5 +1,7 @@
 
 
+[![CI](https://github.com/israel7970/cecs-advisor/actions/workflows/ci.yml/badge.svg)](https://github.com/israel7970/cecs-advisor/actions/workflows/ci.yml)
+
 ## Known limitations
 - Student profiles are synthetic, generated from the real CSUN catalog. The recommender and its evaluation reflect that synthetic data, not real student behavior.
 - The 50-item benchmark was written by the author. It measures retrieval and guardrails, not the wording of the language model's answers.
