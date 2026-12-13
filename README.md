@@ -52,6 +52,7 @@ See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for how the pieces fit together
 - Unit tests cover the parsers, solver, guardrails, GE logic and recommender.
 - The 50-item benchmark (35 standard, 15 adversarial) scores 50/50 in retrieval-only mode and with the local LLM. It measures retrieval and guardrails, not answer wording.
 - The recommender is evaluated on held-out synthetic students against random and popularity baselines, with its weights tuned on a separate validation split. It matches the popularity baseline, because the synthetic data contains no patterns beyond course level and prerequisites.
+- An ablation study ([docs/ABLATION.md](docs/ABLATION.md)) isolates each component: BM25, dense, hybrid fusion, reranking, exact-match retrieval, CRAG and guardrails. Reproduce it with `PYTHONPATH=. python -m src.ablation --with-llm`.
 
 ## Data
 - Catalog: CSUN 2026-2027 catalog pages (courses, programs, GE plan), processed into JSON files in data/.
