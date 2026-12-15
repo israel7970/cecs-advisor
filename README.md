@@ -19,6 +19,8 @@ GE requirement tracking, skipping areas the major already covers:
 
 The demo student shown is synthetic, not a real student.
 
+Full write-up: [Final project report (PDF)](docs/Final_Report.pdf).
+
 ## Setup
 Requires Python 3.11+ and [Ollama](https://ollama.com).
 
